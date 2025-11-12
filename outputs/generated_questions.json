@@ -1,0 +1,736 @@
+[
+  {
+    "core_id": "DL001",
+    "question": "What is the difference between a perceptron and a multilayer perceptron (MLP)?",
+    "answer": "A perceptron is a single-layer neural network that can only handle linearly separable data, while an MLP has multiple layers and can learn complex, non-linear relationships.",
+    "type": "theoretical",
+    "concept_tag": "architecture_basics",
+    "difficulty": "easy"
+  },
+  {
+    "core_id": "DL002",
+    "question": "Why is the ReLU activation function preferred over sigmoid in deep neural networks?",
+    "answer": "ReLU helps mitigate the vanishing gradient problem and allows faster training, while sigmoid suffers from saturation for large positive or negative inputs.",
+    "type": "conceptual",
+    "concept_tag": "activation_functions",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 64 input neurons and 32 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 64,
+      "output_units": 32
+    },
+    "answer": 2048.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 64 input neurons and 64 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 64,
+      "output_units": 64
+    },
+    "answer": 4096.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 64 input neurons and 128 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 64,
+      "output_units": 128
+    },
+    "answer": 8192.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 128 input neurons and 32 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 128,
+      "output_units": 32
+    },
+    "answer": 4096.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 128 input neurons and 64 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 128,
+      "output_units": 64
+    },
+    "answer": 8192.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 128 input neurons and 128 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 128,
+      "output_units": 128
+    },
+    "answer": 16384.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 256 input neurons and 32 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 256,
+      "output_units": 32
+    },
+    "answer": 8192.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 256 input neurons and 64 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 256,
+      "output_units": 64
+    },
+    "answer": 16384.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL003",
+    "question": "Compute the number of parameters in a fully connected layer with 256 input neurons and 128 output neurons (excluding biases).",
+    "variables": {
+      "input_units": 256,
+      "output_units": 128
+    },
+    "answer": 32768.0,
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL004",
+    "question": "What happens during the backpropagation process in neural networks?",
+    "answer": "Backpropagation calculates the gradient of the loss function with respect to each weight by applying the chain rule, and then updates the weights using an optimization algorithm.",
+    "type": "theoretical",
+    "concept_tag": "training_process",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 1, and output channels 8, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 1,
+      "output_channels": 8
+    },
+    "answer": 72.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 1, and output channels 16, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 1,
+      "output_channels": 16
+    },
+    "answer": 144.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 1, and output channels 32, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 1,
+      "output_channels": 32
+    },
+    "answer": 288.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 3, and output channels 8, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 3,
+      "output_channels": 8
+    },
+    "answer": 216.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 3, and output channels 16, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 3,
+      "output_channels": 16
+    },
+    "answer": 432.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 3, and output channels 32, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 3,
+      "output_channels": 32
+    },
+    "answer": 864.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 16, and output channels 8, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 16,
+      "output_channels": 8
+    },
+    "answer": 1152.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 16, and output channels 16, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 16,
+      "output_channels": 16
+    },
+    "answer": 2304.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 3, input channels 16, and output channels 32, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 3,
+      "input_channels": 16,
+      "output_channels": 32
+    },
+    "answer": 4608.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 1, and output channels 8, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 1,
+      "output_channels": 8
+    },
+    "answer": 200.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 1, and output channels 16, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 1,
+      "output_channels": 16
+    },
+    "answer": 400.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 1, and output channels 32, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 1,
+      "output_channels": 32
+    },
+    "answer": 800.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 3, and output channels 8, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 3,
+      "output_channels": 8
+    },
+    "answer": 600.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 3, and output channels 16, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 3,
+      "output_channels": 16
+    },
+    "answer": 1200.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 3, and output channels 32, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 3,
+      "output_channels": 32
+    },
+    "answer": 2400.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 16, and output channels 8, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 16,
+      "output_channels": 8
+    },
+    "answer": 3200.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 16, and output channels 16, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 16,
+      "output_channels": 16
+    },
+    "answer": 6400.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL005",
+    "question": "For a convolutional layer with kernel size 5, input channels 16, and output channels 32, compute the number of parameters (excluding bias).",
+    "variables": {
+      "kernel_size": 5,
+      "input_channels": 16,
+      "output_channels": 32
+    },
+    "answer": 12800.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "difficulty": "hard"
+  },
+  {
+    "core_id": "DL006",
+    "question": "Explain why vanishing gradients occur in deep networks.",
+    "answer": "Vanishing gradients occur when gradients become extremely small during backpropagation through many layers, especially with sigmoid/tanh activations, causing early layers to learn very slowly.",
+    "type": "conceptual",
+    "concept_tag": "optimization_issues",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 3, padding 0, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 3,
+      "padding": 0,
+      "stride": 1
+    },
+    "answer": 30.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 3, padding 0, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 3,
+      "padding": 0,
+      "stride": 2
+    },
+    "answer": 15.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 3, padding 1, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 3,
+      "padding": 1,
+      "stride": 1
+    },
+    "answer": 32.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 3, padding 1, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 3,
+      "padding": 1,
+      "stride": 2
+    },
+    "answer": 16.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 3, padding 2, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 3,
+      "padding": 2,
+      "stride": 1
+    },
+    "answer": 34.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 3, padding 2, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 3,
+      "padding": 2,
+      "stride": 2
+    },
+    "answer": 17.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 5, padding 0, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 5,
+      "padding": 0,
+      "stride": 1
+    },
+    "answer": 28.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 5, padding 0, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 5,
+      "padding": 0,
+      "stride": 2
+    },
+    "answer": 14.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 5, padding 1, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 5,
+      "padding": 1,
+      "stride": 1
+    },
+    "answer": 30.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 5, padding 1, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 5,
+      "padding": 1,
+      "stride": 2
+    },
+    "answer": 15.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 5, padding 2, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 5,
+      "padding": 2,
+      "stride": 1
+    },
+    "answer": 32.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 32, kernel size 5, padding 2, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 32,
+      "kernel_size": 5,
+      "padding": 2,
+      "stride": 2
+    },
+    "answer": 16.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 3, padding 0, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 3,
+      "padding": 0,
+      "stride": 1
+    },
+    "answer": 62.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 3, padding 0, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 3,
+      "padding": 0,
+      "stride": 2
+    },
+    "answer": 31.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 3, padding 1, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 3,
+      "padding": 1,
+      "stride": 1
+    },
+    "answer": 64.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 3, padding 1, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 3,
+      "padding": 1,
+      "stride": 2
+    },
+    "answer": 32.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 3, padding 2, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 3,
+      "padding": 2,
+      "stride": 1
+    },
+    "answer": 66.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 3, padding 2, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 3,
+      "padding": 2,
+      "stride": 2
+    },
+    "answer": 33.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 5, padding 0, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 5,
+      "padding": 0,
+      "stride": 1
+    },
+    "answer": 60.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 5, padding 0, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 5,
+      "padding": 0,
+      "stride": 2
+    },
+    "answer": 30.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 5, padding 1, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 5,
+      "padding": 1,
+      "stride": 1
+    },
+    "answer": 62.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 5, padding 1, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 5,
+      "padding": 1,
+      "stride": 2
+    },
+    "answer": 31.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 5, padding 2, and stride 1. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 5,
+      "padding": 2,
+      "stride": 1
+    },
+    "answer": 64.0,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL007",
+    "question": "Compute the output dimension of a convolutional layer given input size 64, kernel size 5, padding 2, and stride 2. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "variables": {
+      "input_size": 64,
+      "kernel_size": 5,
+      "padding": 2,
+      "stride": 2
+    },
+    "answer": 32.5,
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL008",
+    "question": "What is the role of dropout layers in deep neural networks?",
+    "answer": "Dropout randomly deactivates a subset of neurons during training to prevent overfitting and encourage redundancy in feature learning.",
+    "type": "conceptual",
+    "concept_tag": "regularization",
+    "difficulty": "easy"
+  },
+  {
+    "core_id": "DL009",
+    "question": "Compare batch normalization and layer normalization.",
+    "answer": "Batch normalization normalizes inputs across a batch, while layer normalization normalizes across features for each sample individually. Batch norm depends on batch statistics; layer norm does not.",
+    "type": "theoretical",
+    "concept_tag": "normalization",
+    "difficulty": "medium"
+  },
+  {
+    "core_id": "DL010",
+    "question": "In an LSTM cell, what is the role of the forget gate?",
+    "answer": "The forget gate determines which information from the previous cell state should be retained or discarded, helping control long-term dependencies.",
+    "type": "conceptual",
+    "concept_tag": "rnn_lstm",
+    "difficulty": "medium"
+  }
+]
