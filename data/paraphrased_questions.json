@@ -1,0 +1,212 @@
+[
+  {
+    "core_id": "DL001",
+    "original_stem": "What is the difference between a perceptron and a multilayer perceptron (MLP)?",
+    "paraphrased_versions": [
+      "How does a multilayer perceptron (MLP) differ from a traditional perceptron?",
+      "Explain the key distinction between a perceptron and a multilayer perceptron (MLP) in the context of artificial neural networks.",
+      "Imagine you are designing a neural network model; how would you decide which type of perceptron, perceptron or multilayer perceptron (MLP), to use?",
+      "The use of a multilayer perceptron (MLP) is distinguished from that of a perceptron in artificial neural networks.",
+      "A perceptron is similar to a ______________ perceptron, but it lacks the ability to perform complex calculations through multiple layers, resulting in limited functionality."
+    ],
+    "difficulty": "easy",
+    "type": "theoretical",
+    "concept_tag": "architecture_basics",
+    "quality_metrics": {
+      "original": "What is the difference between a perceptron and a multilayer perceptron (MLP)?",
+      "total_variants": 5,
+      "avg_similarity": 0.437
+    }
+  },
+  {
+    "core_id": "DL002",
+    "original_stem": "Why is the ReLU activation function preferred over sigmoid in deep neural networks?",
+    "paraphrased_versions": [
+      "[",
+      "{\"type\": \"direct_rewording\", \"text\": \"What makes ReLU preferable to sigmoid in deep neural networks?\"},",
+      "{\"type\": \"instructional\", \"text\": \"Explain why ReLU is a more popular choice than sigmoid for deep neural networks.\"},",
+      "{\"type\": \"scenario_based\", \"text\": \"In a scenario where you need to choose between ReLU and sigmoid, what factors would lead you to prefer ReLU?\"},",
+      "]",
+      "{\"type\": \"passive_voice\", \"It is generally considered that ______________ (five blank spaces) ReLU is more suitable for deep neural networks than sigmoid.\"},",
+      "Why is ______ function preferred over sigmoid in deep neural networks?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual",
+    "concept_tag": "activation_functions",
+    "quality_metrics": {
+      "original": "Why is the ReLU activation function preferred over sigmoid in deep neural networks?",
+      "total_variants": 7,
+      "avg_similarity": 0.349
+    }
+  },
+  {
+    "core_id": "DL003",
+    "original_stem": "Compute the number of parameters in a fully connected layer with {{input_units}} input neurons and {{output_units}} output neurons (excluding biases).",
+    "paraphrased_versions": [
+      "Determine the number of parameters in a fully connected layer with {{input_units}} inputs and {{output_units}} outputs, disregarding biases.",
+      "To find the number of parameters in a fully connected layer with {{input_units}} input neurons and {{output_units}} output neurons, you need to exclude the biases.",
+      "A neural network designer wants to calculate the number of parameters in a fully connected layer with {{input_units}} inputs and {{output_units}} outputs. What should they do?",
+      "The number of parameters in a fully connected layer with {{input_units}} input neurons and {{output_units}} output neurons is computed by excluding biases.",
+      "In a fully connected layer with {{input_units}} input neurons and {{output_units}} output neurons, the total number of parameters is calculated by multiplying the number of input neurons by the number of output neurons and _______________ one.",
+      "Compute the ______ in a fully connected layer with {{input_units}} input neurons and {{output_units}} output neurons (excluding biases)."
+    ],
+    "difficulty": "medium",
+    "type": "mathematical",
+    "concept_tag": "parameters_calculation",
+    "quality_metrics": {
+      "original": "Compute the number of parameters in a fully connected layer with {{input_units}} input neurons and {{output_units}} output neurons (excluding biases).",
+      "total_variants": 6,
+      "avg_similarity": 0.799
+    }
+  },
+  {
+    "core_id": "DL004",
+    "original_stem": "What happens during the backpropagation process in neural networks?",
+    "paraphrased_versions": [
+      "What occurs during the backpropagation process in neural networks?",
+      "In neural networks, what is calculated during the backpropagation process?",
+      "Imagine you are building a neural network; what events occur during the backpropagation process?",
+      "The backpropagation process in neural networks involves _____.",
+      "What happens during ______ in neural networks?"
+    ],
+    "difficulty": "medium",
+    "type": "theoretical",
+    "concept_tag": "training_process",
+    "quality_metrics": {
+      "original": "What happens during the backpropagation process in neural networks?",
+      "total_variants": 5,
+      "avg_similarity": 0.689
+    }
+  },
+  {
+    "core_id": "DL005",
+    "original_stem": "For a convolutional layer with kernel size {{kernel_size}}, input channels {{input_channels}}, and output channels {{output_channels}}, compute the number of parameters (excluding bias).",
+    "paraphrased_versions": [
+      "Calculate the number of parameters in a convolutional layer with a specified kernel size, input and output channels, while excluding bias terms.",
+      "To determine the number of parameters in a convolutional layer, we need to consider its kernel size, input channels, and output channels, and then calculate the total number of weights, excluding bias terms.",
+      "Imagine you are designing a deep learning model with a convolutional layer. You need to calculate the number of parameters in this layer, given its kernel size, input channels, and output channels. How would you approach this problem?",
+      "The number of parameters in a convolutional layer is computed by considering its kernel size, input channels, and output channels, and then calculating the total number of weights, excluding bias terms.",
+      "To find the number of parameters in a convolutional layer, we must determine the total number of _______________ (_______) in the layer's weights, excluding bias terms, given the kernel size {{kernel_size}}, input channels {{input_channels}}, and output channels {{output_channels}}.",
+      "For a convolutional layer with kernel size {{kernel_size}}, input channels {{input_channels}}, and output channels {{output_channels}}, compute the ______ (excluding bias)."
+    ],
+    "difficulty": "hard",
+    "type": "mathematical",
+    "concept_tag": "cnn_parameters",
+    "quality_metrics": {
+      "original": "For a convolutional layer with kernel size {{kernel_size}}, input channels {{input_channels}}, and output channels {{output_channels}}, compute the number of parameters (excluding bias).",
+      "total_variants": 6,
+      "avg_similarity": 0.455
+    }
+  },
+  {
+    "core_id": "DL006",
+    "original_stem": "Explain why vanishing gradients occur in deep networks.",
+    "paraphrased_versions": [
+      "Describe the phenomenon of vanishing gradients in deep neural networks.",
+      "What is the cause of the issue known as vanishing gradients in a deep network's training process?",
+      "Consider a scenario where you are training a deep network. How would you explain the occurrence of vanishing gradients in this setup?",
+      "Vanishing gradients have been found to occur in deep networks due to ________________."
+    ],
+    "difficulty": "medium",
+    "type": "conceptual",
+    "concept_tag": "optimization_issues",
+    "quality_metrics": {
+      "original": "Explain why vanishing gradients occur in deep networks.",
+      "total_variants": 4,
+      "avg_similarity": 0.54
+    }
+  },
+  {
+    "core_id": "DL007",
+    "original_stem": "Compute the output dimension of a convolutional layer given input size {{input_size}}, kernel size {{kernel_size}}, padding {{padding}}, and stride {{stride}}. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+    "paraphrased_versions": [
+      "Determine the output dimension of a convolutional layer using input size, kernel size, padding, and stride.",
+      "To calculate the output dimension of a convolutional layer, apply the formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+      "A convolutional layer is being implemented, given an input size of {{input_size}}, kernel size of {{kernel_size}}, padding of {{padding}}, and stride of {{stride}}; what would be the output dimension?",
+      "The output dimension of a convolutional layer is calculated by applying the formula ((input_size - kernel_size + 2*padding)/stride) + 1.",
+      "The output dimension of a convolutional layer is computed using the formula: ((input_size - kernel_size + 2*_padding_)/stride) + 1",
+      "Compute the ______ of a convolutional layer given input size {{input_size}}, kernel size {{kernel_size}}, padding {{padding}}, and stride {{stride}}. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+      "Compute the ______ of a convolutional layer given input size {{input_size}}, kernel size {{kernel_size}}, padding {{padding}}, and stride {{stride}}. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1"
+    ],
+    "difficulty": "medium",
+    "type": "mathematical",
+    "concept_tag": "cnn_output_size",
+    "quality_metrics": {
+      "original": "Compute the output dimension of a convolutional layer given input size {{input_size}}, kernel size {{kernel_size}}, padding {{padding}}, and stride {{stride}}. Use formula: ((input_size - kernel_size + 2*padding)/stride) + 1",
+      "total_variants": 7,
+      "avg_similarity": 0.652
+    }
+  },
+  {
+    "core_id": "DL008",
+    "original_stem": "What is the role of dropout layers in deep neural networks?",
+    "paraphrased_versions": [
+      "{",
+      "\"type\": \"direct_rewording\",",
+      "\"text\": \"What is the function of dropout layers in deep neural network architecture?\"",
+      "}",
+      "{",
+      "\"type\": \"instructional\",",
+      "\"text\": \"To better understand neural networks, it's essential to learn about the purpose of dropout layers.\"",
+      "}",
+      "{",
+      "\"type\": \"scenario_based\",",
+      "\"text\": \"Imagine you're working on a deep learning project and need to reduce overfitting – what role would dropout layers play in this scenario?\"",
+      "}",
+      "{",
+      "\"type\": \"passive_voice\",",
+      "\"text\": \"Dropout layers are used in deep neural networks for the purpose of preventing overfitting.\"",
+      "}",
+      "{",
+      "\"type\": \"fill_in_the_blank\",",
+      "\"text\": \"Dropout layers serve to prevent _______________ by randomly dropping out neurons during training, thereby improving the network's ability to generalize _______________ {input_units} _______________ {output_units}.\"",
+      "}"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual",
+    "concept_tag": "regularization",
+    "quality_metrics": {
+      "original": "What is the role of dropout layers in deep neural networks?",
+      "total_variants": 20,
+      "avg_similarity": 0.144
+    }
+  },
+  {
+    "core_id": "DL009",
+    "original_stem": "Compare batch normalization and layer normalization.",
+    "paraphrased_versions": [
+      "Explain the differences between batch normalization and layer normalization.",
+      "To better understand machine learning, compare the techniques of batch normalization and layer normalization.",
+      "A researcher is trying to decide which normalization method, batch normalization or layer normalization, is more suitable for a certain model. How would they go about comparing these two techniques?",
+      "Batch normalization and layer normalization are being compared in this discussion.",
+      "To improve the performance of neural networks, it is essential to understand the trade-offs between _____ normalization, which uses mini-batches, and _____ normalization, which uses individual layers.",
+      "Compare ______ and layer normalization."
+    ],
+    "difficulty": "medium",
+    "type": "theoretical",
+    "concept_tag": "normalization",
+    "quality_metrics": {
+      "original": "Compare batch normalization and layer normalization.",
+      "total_variants": 6,
+      "avg_similarity": 0.554
+    }
+  },
+  {
+    "core_id": "DL010",
+    "original_stem": "In an LSTM cell, what is the role of the forget gate?",
+    "paraphrased_versions": [
+      "What is the purpose of the forget gate in an LSTM cell?",
+      "Explain the function of the forget gate within the context of an LSTM cell.",
+      "In a scenario where an LSTM cell is processing sequential data, what does the forget gate contribute to the learning process?",
+      "The forget gate in an LSTM cell is utilized for _______."
+    ],
+    "difficulty": "medium",
+    "type": "conceptual",
+    "concept_tag": "rnn_lstm",
+    "quality_metrics": {
+      "original": "In an LSTM cell, what is the role of the forget gate?",
+      "total_variants": 4,
+      "avg_similarity": 0.486
+    }
+  }
+]
