@@ -1,7 +1,7 @@
 # paraphrase_manager.py
 import json
 import time
-from paraphasing_engine import generate_paraphrases_groq
+from paraphasing_engine import generate_paraphrases_groq,generate_paraphrases_gemini
 from paraphase_utils import map_difficulty_to_complexity, evaluate_paraphrase_quality
 
 def load_core_questions(path):
@@ -35,7 +35,7 @@ def paraphrase_all_questions(core_path, output_path, n_variants=5):
         complexity = map_difficulty_to_complexity(q['difficulty'])
         
         # Generate paraphrases
-        paraphrases = generate_paraphrases_groq(
+        paraphrases = generate_paraphrases_gemini(
             q["stem"],
             n_variants=n_variants,
             tone="neutral",
@@ -61,12 +61,12 @@ def paraphrase_all_questions(core_path, output_path, n_variants=5):
 
     # Save results
     save_paraphrased_questions(output_path, paraphrased_dataset)
-    print(f"✅ Done! Saved {len(paraphrased_dataset)} questions to {output_path}")
+    print(f" Done! Saved {len(paraphrased_dataset)} questions to {output_path}")
 
 if __name__ == "__main__":
-    # Just call the function - that's it!
+    
     paraphrase_all_questions(
-        core_path="../data/core.json",
-        output_path="../data/paraphrased_questions.json",
+        core_path="../../data/final_check.json", #input path for core questions to generate paraphrases
+        output_path="../../data/final_questions_gemini.json", #output path for paraphrased questions
         n_variants=5
     )

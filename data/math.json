@@ -1,0 +1,203 @@
+[
+  {
+    "core_id": "MATH001",
+    "stem": "Find the derivative of f(x) = {{coefficient}}x^2 + {{constant}} with respect to x.",
+    "answer_formula": "2*{{coefficient}}*x",
+    "variables": {
+      "coefficient": [2, 3, 5],
+      "constant": [1, 4, 7]
+    },
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "derivatives"
+  },
+  {
+    "core_id": "MATH002", 
+    "stem": "Compute the definite integral of {{a}}x^2 from 0 to {{b}}.",
+    "answer_formula": "({{a}} * {{b}}^3) / 3",
+    "variables": {
+      "a": [1, 2, 3],
+      "b": [2, 3, 4]
+    },
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "integration"
+  },
+  {
+    "core_id": "MATH003",
+    "stem": "Find the anti-derivative of {{k}}e^x + {{c}}.",
+    "answer_formula": "{{k}}e^x + {{c}}x + C",
+    "variables": {
+      "k": [2, 3, 5],
+      "c": [1, 4, 6]
+    },
+    "type": "mathematical", 
+    "difficulty": "easy",
+    "concept_tag": "anti_derivatives"
+  },
+  {
+    "core_id": "PHY001",
+    "stem": "A ball is thrown horizontally from a height of {{height}} m with initial velocity {{velocity}} m/s. Calculate the time it takes to hit the ground.",
+    "answer_formula": "sqrt(2*{{height}}/9.8)",
+    "variables": {
+      "height": [10, 20, 45, 78.4],
+      "velocity": [5, 10, 15]
+    },
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "projectile_motion"
+  },
+  {
+    "core_id": "PHY002",
+    "stem": "What is the work done by a force of {{force}} N acting on an object that moves {{distance}} m in the direction of the force?",
+    "answer_formula": "{{force}} * {{distance}}",
+    "variables": {
+      "force": [10, 25, 50, 100],
+      "distance": [2, 5, 10, 15]
+    },
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "work_energy"
+  },
+  {
+    "core_id": "PHY003",
+    "stem": "A car accelerates uniformly from rest to {{velocity}} m/s in {{time}} seconds. What is its acceleration?",
+    "answer_formula": "{{velocity}} / {{time}}",
+    "variables": {
+      "velocity": [20, 30, 60, 90],
+      "time": [5, 8, 10, 15]
+    },
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "kinematics"
+  },
+  {
+    "core_id": "PHY004",
+    "stem": "Calculate the gravitational force between two masses {{m1}} kg and {{m2}} kg separated by {{distance}} meters. (G = 6.674 × 10^-11 N·m²/kg²)",
+    "answer_formula": "(6.674e-11 * {{m1}} * {{m2}}) / ({{distance}} * {{distance}})",
+    "variables": {
+      "m1": [1000, 5000, 10000],
+      "m2": [2000, 8000, 15000],
+      "distance": [10, 50, 100]
+    },
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "gravitation"
+  },
+  {
+    "core_id": "PHY005",
+    "stem": "What is the pressure at depth {{depth}} m below the surface of water? (Density of water = 1000 kg/m³, g = 9.8 m/s²)",
+    "answer_formula": "1000 * 9.8 * {{depth}}",
+    "variables": {
+      "depth": [5, 10, 20, 50]
+    },
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "fluid_mechanics"
+  },
+  {
+    "core_id": "PHY006",
+    "stem": "A {{mass}} kg object is lifted to a height of {{height}} m. What is its potential energy? (g = 9.8 m/s²)",
+    "answer_formula": "{{mass}} * 9.8 * {{height}}",
+    "variables": {
+      "mass": [2, 5, 10, 20],
+      "height": [5, 10, 15, 25]
+    },
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "energy"
+  },
+  {
+    "core_id": "PHY007",
+    "stem": "Explain the difference between elastic and inelastic collisions.",
+    "answer": "In elastic collisions, both momentum and kinetic energy are conserved. In inelastic collisions, momentum is conserved but kinetic energy is not conserved.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "collisions"
+  },
+  {
+    "core_id": "PHY008",
+    "stem": "What is the principle of conservation of energy and how does it apply to mechanical systems?",
+    "answer": "The principle states that energy cannot be created or destroyed, only transformed from one form to another. In mechanical systems, the total mechanical energy (kinetic + potential) remains constant when only conservative forces act.",
+    "type": "theoretical",
+    "difficulty": "medium",
+    "concept_tag": "energy_conservation"
+  },
+  {
+    "core_id": "PHY009",
+    "stem": "Calculate the centripetal force required to keep a {{mass}} kg object moving in a circle of radius {{radius}} m at velocity {{velocity}} m/s.",
+    "answer_formula": "({{mass}} * {{velocity}} * {{velocity}}) / {{radius}}",
+    "variables": {
+      "mass": [2, 5, 10],
+      "radius": [5, 10, 20],
+      "velocity": [4, 8, 12]
+    },
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "circular_motion"
+  },
+  {
+    "core_id": "PHY010",
+    "stem": "What is the heat energy required to raise the temperature of {{mass}} kg of water by {{temp_change}} °C? (Specific heat capacity of water = 4186 J/kg·°C)",
+    "answer_formula": "{{mass}} * 4186 * {{temp_change}}",
+    "variables": {
+      "mass": [0.5, 1, 2, 5],
+      "temp_change": [10, 20, 50, 80]
+    },
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "thermodynamics"
+  },
+  {
+    "core_id": "PHY011",
+    "stem": "A lens has focal length {{focal_length}} cm. Where will the image form for an object placed {{object_distance}} cm from the lens? Use lens formula: 1/f = 1/v - 1/u",
+    "answer_formula": "1 / ((1 / {{focal_length}}) + (1 / {{object_distance}}))",
+    "variables": {
+      "focal_length": [10, 15, 20],
+      "object_distance": [30, 40, 50]
+    },
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "optics"
+  },
+  {
+    "core_id": "PHY012",
+    "stem": "What is Ohm's Law and how is it expressed mathematically?",
+    "answer": "Ohm's Law states that the current through a conductor between two points is directly proportional to the voltage across the two points and inversely proportional to the resistance between them. Mathematically: V = I × R",
+    "type": "theoretical",
+    "difficulty": "easy",
+    "concept_tag": "electricity"
+  },
+  {
+    "core_id": "PHY013",
+    "stem": "Calculate the resistance of a wire with resistivity {{resistivity}} Ω·m, length {{length}} m, and cross-sectional area {{area}} m².",
+    "answer_formula": "({{resistivity}} * {{length}}) / {{area}}",
+    "variables": {
+      "resistivity": [1.68e-8, 2.82e-8, 1.0e-7],
+      "length": [10, 50, 100],
+      "area": [1e-6, 2e-6, 5e-6]
+    },
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "electrical_resistance"
+  },
+  {
+    "core_id": "PHY014",
+    "stem": "Explain the photoelectric effect and its significance in quantum physics.",
+    "answer": "The photoelectric effect is the emission of electrons when light shines on a material. It demonstrated the particle nature of light (photons) and showed that energy is quantized, which was crucial for the development of quantum mechanics.",
+    "type": "conceptual",
+    "difficulty": "hard",
+    "concept_tag": "quantum_physics"
+  },
+  {
+    "core_id": "PHY015",
+    "stem": "What is the de Broglie wavelength of an electron with kinetic energy {{energy}} eV? (h = 6.626 × 10^-34 J·s, m_e = 9.109 × 10^-31 kg, 1 eV = 1.602 × 10^-19 J)",
+    "answer_formula": "6.626e-34 / sqrt(2 * 9.109e-31 * {{energy}} * 1.602e-19)",
+    "variables": {
+      "energy": [10, 50, 100, 500]
+    },
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "quantum_mechanics"
+  }
+]

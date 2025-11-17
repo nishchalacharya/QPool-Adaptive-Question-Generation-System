@@ -1,8 +1,8 @@
 # src/main.py
 import json
-from src.template_engine import render_template
-from src.combinator import generate_combinations_of_data as generate_combinations
-from src.formula_evaluator import evaluate_Formula as evaluate_formula
+from app.template_generation.template_engine import render_template
+from app.template_generation.combinator import generate_combinations_of_data as generate_combinations
+from app.template_generation.formula_evaluator import evaluate_Formula as evaluate_formula
 
 def load_templates(file_path):
     with open(file_path, "r", encoding="utf-8") as f:
