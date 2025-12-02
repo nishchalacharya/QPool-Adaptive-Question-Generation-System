@@ -1,0 +1,572 @@
+[
+  {
+    "core_id": 2,
+    "original_stem": "A sensor network uses a matrix A to represent signal transformations. If the rank of A is less than the number of sensors, what does this imply?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's patient monitoring system uses a matrix to represent vital sign transformations across different wards. If the rank of this matrix is less than the number of wards, what does this imply?",
+      "An educational institution's grading system utilizes a matrix to represent score transformations across various subjects. If the rank of this matrix is less than the number of subjects, what does this imply?",
+      "A financial firm's risk assessment model uses a matrix to represent asset value transformations across different markets. If the rank of this matrix is less than the number of markets, what does this imply?",
+      "A hospital's medical imaging department uses a matrix to represent image transformations across different modalities. If the rank of this matrix is less than the number of modalities, what does this imply?",
+      "A financial analyst's portfolio optimization model uses a matrix to represent return transformations across different asset classes. If the rank of this matrix is less than the number of asset classes, what does this imply?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 3,
+    "original_stem": "A 3D graphics programmer is calculating the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst is creating a 3D visualization of stock market trends and needs to calculate the diffuse reflection of light from a surface, which involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+      "An educational institution is developing an interactive 3D graphics tool for students to learn about light reflection. In this context, if the projection of the light vector onto the surface normal is the zero vector, what can be inferred about the light's interaction with the surface?",
+      "A hospital is designing a virtual reality system for patient therapy, which includes realistic lighting effects. If the projection of the light vector onto the surface normal in this system is the zero vector, what does this mean for the lighting simulation?",
+      "A financial modeling firm is building a 3D simulation of economic trends, incorporating lighting effects to enhance visualization. If the projection of the light vector onto the surface normal in this simulation is the zero vector, what implication does this have for the model's lighting?",
+      "An education software company is creating interactive 3D graphics for teaching physics, including simulations of light reflection. If the projection of the light vector onto the surface normal in one of these simulations is the zero vector, what does this indicate about the reflection?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 4,
+    "original_stem": "Eigenvectors of a matrix represent:",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's financial analysis, eigenvectors of a matrix are used to represent the direction of greatest variability in patient treatment costs. What do these eigenvectors generally represent in this context?",
+      "A university's education research department uses eigenvectors of a matrix to analyze student performance data. What do these eigenvectors typically signify in this educational setting?",
+      "A financial analyst uses eigenvectors of a matrix to identify the primary directions of stock price movements. What is the general representation of these eigenvectors in finance?",
+      "In a hospital's administrative office, eigenvectors of a matrix are utilized to understand the underlying patterns in patient flow and resource allocation. What do these eigenvectors represent in this healthcare management context?",
+      "An education policy institute employs eigenvectors of a matrix to examine the relationships between different educational indicators. What do these eigenvectors represent in the context of educational data analysis?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 5,
+    "original_stem": "A sensor's readings are known to have a linear relationship with the actual values, but with some noise. You have a set of measured data points (xi​,y,​) and want to find the best-fit line y=mx+c to calibrate the sensor. What is the goal of using least squares in this context?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital is calibrating a new medical device that measures patient vital signs, and the readings have a linear relationship with the actual values but are affected by some noise. What is the goal of using least squares to find the best-fit line for this device?",
+      "In a finance company, a linear model is used to predict stock prices based on historical data, but the data points are noisy. What is the purpose of applying least squares to determine the best-fit line for this prediction model?",
+      "An educational institution is developing an online platform to grade student assignments, and the grading system has a linear relationship with the actual scores but is subject to some errors. What is the objective of using least squares to find the best-fit line for this grading system?",
+      "A hospital's administrative department is analyzing the linear relationship between the number of patients and the cost of treatment, but the data is noisy. What is the goal of using least squares to determine the best-fit line for this cost analysis?",
+      "A financial analyst is creating a model to predict investment returns based on a linear relationship with a set of economic indicators, but the data points are affected by some noise. What is the purpose of applying least squares to find the best-fit line for this investment model?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 7,
+    "original_stem": "During the training of a neural network, you use gradient descent to minimize a loss function. What does this process involve?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's medical research department, a team is training a neural network to predict patient outcomes based on various factors. During this process, they use an optimization technique to minimize a loss function. What does this process involve?",
+      "An educational institution is developing an AI-powered adaptive learning system, which relies on training a neural network. To improve the system's accuracy, the developers use a method to minimize a loss function. What does this process involve?",
+      "A financial services company is creating a neural network to forecast stock prices. To optimize the network's performance, the team applies a technique to minimize a loss function. What does this process involve?",
+      "A hospital's administration is building a neural network to analyze patient flow and optimize resource allocation. During the training phase, they employ a method to minimize a loss function. What does this process involve?",
+      "A financial analyst is using a neural network to predict credit risk for loan applicants. To refine the model's predictions, the analyst uses an optimization technique to minimize a loss function. What does this process involve?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 9,
+    "original_stem": "A rain gauge measures the rainfall rate r(t)= 2*t mm/hour, where t is time in hours. What is the total rainfall (in mm) from t=0 to t=3 hours?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst tracks the rate of stock price change r(t) = 2*t dollars/hour. What is the total stock price change from t=0 to t=3 hours?",
+      "An educational institution monitors the rate of student enrollment r(t) = 2*t students/hour. What is the total number of students enrolled from t=0 to t=3 hours?",
+      "A hospital administrator assesses the rate of patient admission r(t) = 2*t patients/hour. What is the total number of patients admitted from t=0 to t=3 hours?",
+      "A financial institution observes the rate of money transfer r(t) = 2*t dollars/hour. What is the total amount of money transferred from t=0 to t=3 hours?",
+      "An educational researcher studies the rate of test score increase r(t) = 2*t points/hour. What is the total test score increase from t=0 to t=3 hours?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 10,
+    "original_stem": "In a certain locality, 6% of men have diabetes and 3% of women have diabetes. The total population is divided in the ratio 3:2 in favour of women. If a person is selected at random from among all those with diabetes, what is the probability that the person is a man?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient database, 6% of male patients and 3% of female patients have a specific disease. The hospital's patient population is divided in the ratio 3:2 in favour of women. If a patient with the disease is selected at random, what is the probability that the patient is a man?",
+      "A financial institution's customer base has 6% of male customers and 3% of female customers with a certain credit issue. The customer population is divided in the ratio 3:2 in favour of women. If a customer with the credit issue is chosen at random, what is the probability that the customer is a man?",
+      "In an educational setting, 6% of male students and 3% of female students require special assistance. The student population is divided in the ratio 3:2 in favour of women. If a student requiring special assistance is selected at random, what is the probability that the student is a man?",
+      "A bank's loan applicants have a 6% rate of men and 3% rate of women being high-risk borrowers. The loan applicants are divided in the ratio 3:2 in favour of women. If a high-risk borrower is chosen at random, what is the probability that the borrower is a man?",
+      "In a university's alumni database, 6% of male alumni and 3% of female alumni have achieved a certain level of success. The alumni population is divided in the ratio 3:2 in favour of women. If a successful alumnus is selected at random, what is the probability that the alumnus is a man?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 11,
+    "original_stem": "A spam filter uses Bayes' Theorem to classify emails. Given the probability of an email being spam and the filter's accuracy, how does it update its belief about an email being spam after analyzing its content?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's patient feedback system uses Bayes' Theorem to classify comments as positive or negative. Given the probability of a comment being negative and the system's accuracy, how does it update its belief about a comment being negative after analyzing its content?",
+      "An education platform uses Bayes' Theorem to classify student responses as correct or incorrect. Given the probability of a response being incorrect and the platform's accuracy, how does it update its belief about a response being incorrect after analyzing its content?",
+      "A finance company uses Bayes' Theorem to classify transactions as fraudulent or legitimate. Given the probability of a transaction being fraudulent and the company's accuracy, how does it update its belief about a transaction being fraudulent after analyzing its details?",
+      "A hospital's insurance claims system uses Bayes' Theorem to classify claims as valid or invalid. Given the probability of a claim being invalid and the system's accuracy, how does it update its belief about a claim being invalid after analyzing its content?",
+      "A university's grading system uses Bayes' Theorem to classify assignments as passed or failed. Given the probability of an assignment being failed and the system's accuracy, how does it update its belief about an assignment being failed after analyzing its content?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 13,
+    "original_stem": "A lottery ticket costs $2. There's a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. Let X be the random variable representing your profit. What is the expected profit from buying one ticket?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst is considering investing in a new stock with a 1% chance of earning a 50-fold return, a 5% chance of earning a 5-fold return, and a 94% chance of losing the investment. If the investment costs $2, what is the expected profit?",
+      "A university's endowment fund is exploring investment opportunities, including a lottery-like investment with a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. If one ticket costs $2, what is the expected profit from buying one ticket?",
+      "A hospital's fundraising campaign involves selling raffle tickets for $2 each, with a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. What is the expected profit from selling one ticket?",
+      "An educational institution is offering a financial literacy course, including a simulation of a $2 investment with a 1% chance of earning $100, a 5% chance of earning $10, and a 94% chance of earning nothing. What is the expected profit from this investment?",
+      "A finance company is evaluating the potential return on investment for a $2 lottery ticket with a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. What is the expected profit from buying one ticket?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 14,
+    "original_stem": "What’s the Standard deviation for the following sample data 2,4,6,8,10 and 12",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst is tasked with calculating the volatility of a stock's daily returns, which are 2, 4, 6, 8, 10, and 12 percent. What is the standard deviation of these returns?",
+      "In a hospital setting, the number of patients admitted daily for a specific treatment is recorded as 2, 4, 6, 8, 10, and 12. What is the standard deviation of these admission numbers?",
+      "An educational institution tracks the scores of students on a series of tests, which are 2, 4, 6, 8, 10, and 12. What is the standard deviation of these scores?",
+      "A financial institution monitors the daily transactions of a specific account, which are $2, $4, $6, $8, $10, and $12. What is the standard deviation of these transactions?",
+      "In a university's finance department, the daily fluctuations in a stock's price are recorded as 2, 4, 6, 8, 10, and 12 dollars. What is the standard deviation of these price changes?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 15,
+    "original_stem": "A manufacturing process produces items with varying dimensions. The Central Limit Theorem is used to analyze the distribution of sample means. Why is this useful?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital tracks the average length of patient stays across different wards. By applying the Central Limit Theorem to the distribution of sample means, why is this statistical approach useful for understanding patient stay durations?",
+      "An educational institution analyzes the average scores of students in various classes. The Central Limit Theorem is used to examine the distribution of sample means. What is the benefit of using this theorem in this context?",
+      "A financial analyst studies the average returns on investment for a portfolio of stocks. By using the Central Limit Theorem to analyze the distribution of sample means, what advantage does this provide for understanding portfolio performance?",
+      "A hospital evaluates the average cost of treatments for different patient groups. The Central Limit Theorem is applied to the distribution of sample means. Why is this statistical method useful for assessing treatment costs?",
+      "A university examines the average GPA of students across different departments. The Central Limit Theorem is used to analyze the distribution of sample means. What is the usefulness of this approach for understanding student performance?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 16,
+    "original_stem": "If X and Y are uncorrelated variable then this implies:",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's financial analysis, if the number of patients and the amount of medication used are uncorrelated variables, what does this imply about their relationship?",
+      "An educational institution's research finds that the amount of funding and the number of students enrolled are uncorrelated variables, what does this imply about their connection?",
+      "A financial analyst discovers that the stock prices of two companies are uncorrelated variables, what does this imply about their market behavior?",
+      "In a hospital's administrative study, if the number of staff and the patient satisfaction ratings are uncorrelated variables, what does this imply about their interaction?",
+      "A university's financial aid office finds that the students' GPA and the amount of financial aid received are uncorrelated variables, what does this imply about their relationship?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 17,
+    "original_stem": "A software company is running an A/B test to compare two versions of their homepage: Version A (current design) and Version B (new design). After conducting the test with a sample of users, they calculate a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital is comparing the effectiveness of two different patient education brochures: Version A (current design) and Version B (new design). After conducting a study with a sample of patients, they calculate a p-value of 0.02. What does this p-value indicate about the results of the study?",
+      "A financial institution is running an A/B test to compare two versions of their investment website: Version A (current design) and Version B (new design). After conducting the test with a sample of users, they calculate a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+      "An educational platform is comparing the outcomes of two different teaching methods: Version A (current method) and Version B (new method). After conducting an experiment with a sample of students, they calculate a p-value of 0.02. What does this p-value indicate about the results of the experiment?",
+      "A hospital is evaluating the impact of two different medication regimens: Version A (current regimen) and Version B (new regimen). After conducting a clinical trial with a sample of patients, they calculate a p-value of 0.02. What does this p-value indicate about the results of the trial?",
+      "A university is comparing the effectiveness of two different online courses: Version A (current design) and Version B (new design). After conducting a study with a sample of students, they calculate a p-value of 0.02. What does this p-value indicate about the results of the study?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 18,
+    "original_stem": "Which of the following are keywords in python ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system built with Python, which words are reserved and cannot be used as variable names?",
+      "A finance company is developing a Python application for stock market analysis. What are the keywords in Python that have special meanings and cannot be used as identifiers?",
+      "An educational institution is creating a Python programming course. What are the keywords in Python that are used to define the structure and syntax of the language?",
+      "A hospital's medical records system is being migrated to a Python-based platform. What are the reserved words in Python that have specific functions and cannot be used as variable or function names?",
+      "A financial analyst is building a Python script to analyze stock prices. What are the keywords in Python that are used to control the flow of the program and cannot be used as identifiers?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 19,
+    "original_stem": "Suppose d = {“Ben”:40, “Ten”:45}. To obtain the number of entries in the dictionary, which command do we use?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system, a dictionary is used to store patient names and their corresponding ages, such as d = {\"John\":35, \"Emma\":42}. To obtain the number of patient entries in the dictionary, which command do we use?",
+      "A university's education portal uses a dictionary to store student names and their grades, like d = {\"Oliver\":85, \"Ava\":90}. To find the total number of student entries in the dictionary, which command is used?",
+      "In a financial application, a dictionary is created to store customer names and their account balances, for example, d = {\"William\":1000, \"Sophia\":500}. To determine the number of customer entries in the dictionary, which command do we use?",
+      "A hospital's finance department uses a dictionary to store employee names and their salaries, such as d = {\"Mason\":60000, \"Isabella\":65000}. To obtain the number of employee entries in the dictionary, which command do we use?",
+      "An educational institution's database stores teacher names and their subjects in a dictionary, like d = {\"Ethan\":\"Math\", \"Mia\":\"Science\"}. To find the total number of teacher entries in the dictionary, which command is used?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 21,
+    "original_stem": "You are designing a system with different types of sensors. Using Object-Oriented Programming (OOP) principles, how would you best represent these sensors?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital setting, various medical devices such as heart rate monitors, blood pressure sensors, and oxygen level sensors are used. Using Object-Oriented Programming (OOP) principles, how would you best represent these different types of sensors in a system?",
+      "An educational institution is developing a simulation platform that includes different types of virtual sensors, such as temperature, motion, and light sensors, to teach students about the Internet of Things (IoT). How would you use OOP principles to represent these sensors in the simulation?",
+      "A financial trading platform uses real-time data from various market sensors, including stock price sensors, currency exchange sensors, and commodity price sensors. Using OOP principles, how would you represent these different types of sensors in the trading platform's system?",
+      "A hospital is designing a patient monitoring system that includes different types of sensors, such as ECG, EEG, and blood glucose sensors. How would you apply OOP principles to represent these sensors and ensure seamless integration with the monitoring system?",
+      "An online educational platform is creating a virtual lab that simulates different financial scenarios using sensors that mimic real-world market data, such as stock prices and trading volumes. Using OOP principles, how would you represent these virtual sensors in the platform's system?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 23,
+    "original_stem": "You want to extract all email addresses from a webpage's HTML content. What Python module is most suitable for this task?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's patient registration system needs to extract email addresses from its webpage's HTML content to send medical reports. What Python module is most suitable for this task?",
+      "An educational institution wants to collect email addresses from its website's HTML content for sending newsletters. What Python module is most suitable for this task?",
+      "A finance company needs to extract email addresses from its webpage's HTML content for marketing purposes. What Python module is most suitable for this task?",
+      "A hospital's administration department wants to scrape email addresses from its website's HTML content to contact patients. What Python module is most suitable for this task?",
+      "A financial advisory firm needs to extract email addresses from its website's HTML content to send financial updates. What Python module is most suitable for this task?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 24,
+    "original_stem": "If Z is a NumPy array, What does the following code do? Z[(4 < Z) & (Z < 8)] *= -1",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's financial department, a NumPy array X represents patient bill amounts. What does the code X[(4 < X) & (X < 8)] *= -1 do to the bill amounts?",
+      "A school uses a NumPy array Y to store student test scores. What is the effect of the code Y[(4 < Y) & (Y < 8)] *= -1 on the scores?",
+      "A financial analyst uses a NumPy array Z to store stock prices. What does the code Z[(4 < Z) & (Z < 8)] *= -1 do to the prices?",
+      "In a university's finance office, a NumPy array W represents tuition fees. What does the code W[(4 < W) & (W < 8)] *= -1 do to the fees?",
+      "A hospital's administration uses a NumPy array V to store employee salaries. What is the effect of the code V[(4 < V) & (V < 8)] *= -1 on the salaries?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 25,
+    "original_stem": "You have a large dataset in a CSV file and need to calculate the average sales per product category. Which Pandas function would you use?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst has a large dataset in a CSV file containing stock prices and needs to calculate the average stock price per sector. Which Pandas function would be used?",
+      "An education researcher collects data on student performance in a CSV file and wants to calculate the average score per subject category. Which Pandas function is most suitable?",
+      "A hospital administrator gathers data on patient outcomes in a CSV file and needs to calculate the average recovery rate per diagnosis category. Which Pandas function would be applied?",
+      "A financial institution stores customer transaction data in a CSV file and wants to calculate the average transaction amount per account type. Which Pandas function is appropriate?",
+      "An educational institution tracks student enrollment data in a CSV file and needs to calculate the average enrollment rate per department category. Which Pandas function would be used?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 26,
+    "original_stem": "What command implies that we are making two figures side-by-side ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a finance report, what command is used to create two charts side-by-side to compare quarterly profits?",
+      "A hospital is creating an educational presentation and wants to show two images of patient scans side-by-side, what command should they use?",
+      "To illustrate the difference in stock prices, a financial analyst wants to create two figures side-by-side in a report, what command implies this action?",
+      "In an educational setting, a teacher wants to compare two graphs side-by-side to explain a financial concept, what command would achieve this?",
+      "A financial magazine is designing a layout to show two economic models side-by-side, what command is typically used for this purpose?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 27,
+    "original_stem": "Which of the following commands would you use to save the version of all the modules installed in your current environment ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's IT department, which command would you use to save the version of all the modules installed in the current Python environment for a medical records management system?",
+      "A finance company uses Python for data analysis and wants to ensure reproducibility of results. Which command would you use to save the version of all the modules installed in the current environment for auditing purposes?",
+      "An educational institution is developing an online learning platform using Python and needs to track the versions of all installed modules. Which command would you use to save the version of all the modules in the current environment for future reference?",
+      "A hospital's research team is working on a project that involves data analysis using Python and needs to save the current environment's module versions for collaboration. Which command would you use to achieve this?",
+      "In a financial data analysis project, which command would you use to save the version of all the modules installed in the current Python environment to ensure consistent results across different machines?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 28,
+    "original_stem": "What is the space complexity for deleting a linked list?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's patient management system uses a linked list to store medical records. When a patient is discharged, their record is deleted from the list. What is the space complexity for deleting a linked list in this scenario?",
+      "An educational platform utilizes a linked list to manage student enrollments. When a student withdraws from a course, their enrollment is deleted from the list. What is the space complexity for deleting a linked list in this context?",
+      "A financial institution employs a linked list to track transactions. When a transaction is reversed, its record is deleted from the list. What is the space complexity for deleting a linked list in this financial application?",
+      "A university's administrative system uses a linked list to manage employee records. When an employee leaves the institution, their record is deleted from the list. What is the space complexity for deleting a linked list in this administrative setting?",
+      "A bank's customer management system utilizes a linked list to store customer accounts. When a customer closes their account, their record is deleted from the list. What is the space complexity for deleting a linked list in this banking scenario?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 29,
+    "original_stem": "Which of the following algorithm always manages to reach the final goal state with the least cost path?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's financial management system, which algorithm can ensure the most cost-effective treatment plan is always chosen, guaranteeing the least expensive path to patient recovery?",
+      "A university's education planning tool needs to find the most efficient way to allocate resources for a new course, minimizing costs while achieving the desired learning outcomes; which algorithm will always provide the least costly path?",
+      "A financial institution's investment platform aims to optimize investment portfolios by finding the shortest path to maximum returns; which algorithm can consistently deliver the least costly path to the desired financial goal?",
+      "In a hospital's operational management, which algorithm can be used to determine the most efficient staffing schedule, ensuring the least costly path to providing quality patient care?",
+      "A financial advisory firm uses a planning tool to help clients achieve their financial goals; which algorithm can be used to find the least costly investment strategy, ensuring the client reaches their target with minimal expense?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 30,
+    "original_stem": "A web browser maintains a history of pages visited by the user. When the user clicks the \"Back\" button, the browser loads the most recently visited page. Which data structure would be best suited to implement this functionality?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's electronic health record system maintains a history of patient interactions, such as doctor visits and medication prescriptions. When a doctor clicks the 'Previous Interactions' button, the system loads the most recent interaction. Which data structure would be best suited to implement this functionality?",
+      "An online learning platform keeps a record of courses visited by a student. When the student clicks the 'Previous Course' button, the platform loads the most recently visited course. Which data structure would be best suited to implement this functionality?",
+      "A financial trading platform maintains a history of stock prices and transactions. When a trader clicks the 'Previous Transaction' button, the platform loads the most recent transaction. Which data structure would be best suited to implement this functionality?",
+      "A university's digital library system keeps a history of research papers and articles visited by a researcher. When the researcher clicks the 'Previous Paper' button, the system loads the most recently visited paper. Which data structure would be best suited to implement this functionality?",
+      "A bank's online account management system maintains a history of customer account activities, such as transactions and payments. When a customer clicks the 'Previous Activity' button, the system loads the most recent activity. Which data structure would be best suited to implement this functionality?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 31,
+    "original_stem": "You need to efficiently find a specific record in a large sorted database. Which algorithm would you use?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's patient management system contains a large sorted database of medical records. To efficiently find a specific patient's file, which algorithm would be most suitable?",
+      "In a university's education management system, student records are stored in a large sorted database. To quickly locate a particular student's information, which algorithm would be the best choice?",
+      "A financial institution's database of customer accounts is sorted and very large. To find a specific customer's account details efficiently, which algorithm should be used?",
+      "A hospital's billing department has a large sorted database of patient invoices. To quickly locate a specific invoice, which algorithm would be the most efficient?",
+      "A university's finance office maintains a large sorted database of student tuition payments. To efficiently find a specific payment record, which algorithm would be the best option?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 32,
+    "original_stem": "In git, which of the following commands (in sequence) are used when we want to reflect a change of file from the local working directory to the staging area and finally to the repository?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's software development team, a programmer wants to update the medical records management system by adding a new feature. Which sequence of git commands should be used to move the updated code from the local working directory to the staging area and finally to the repository?",
+      "A university's education department is developing an online platform for students using git for version control. To reflect changes made to the platform's code in the local working directory, which commands should be used in sequence to move the changes to the staging area and then to the repository?",
+      "A finance company's development team is working on a project to create a new trading platform, and they are using git for version control. When a developer makes changes to the code in the local working directory, which sequence of git commands should be used to add the changes to the staging area and finally commit them to the repository?",
+      "In a hospital's IT department, a developer is updating the patient billing system, which is managed using git. To move the updated code from the local working directory to the staging area and then to the repository, which sequence of git commands should be used?",
+      "An educational institution is developing an online course platform, and the development team is using git for version control. When a team member makes changes to the platform's code in the local working directory, which sequence of git commands should be used to move the changes to the staging area and finally to the repository?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 33,
+    "original_stem": "In which phase of SDLC, the cost of changes is least?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's IT department is developing a new patient management system. In which phase of the Software Development Life Cycle (SDLC) can changes be made with the least cost?",
+      "An educational institution is creating an online learning platform. At what stage of the SDLC can modifications be implemented with minimal expense?",
+      "A finance company is building a new trading application. During which phase of the SDLC are changes least expensive to make?",
+      "A hospital is upgrading its existing healthcare information system. In which SDLC phase are alterations to the system's design or requirements least costly?",
+      "A financial services firm is designing a new mobile banking app. At what point in the SDLC can changes be made with the lowest cost?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 34,
+    "original_stem": "When designing a relational database, what is the primary purpose of defining a \"primary key\"?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system, what is the main reason for assigning a unique identifier to each patient's record, and what is its role in the database design?",
+      "When creating a student information system for a school, what is the primary purpose of defining a unique identifier for each student's record, and how does it relate to the database structure?",
+      "A financial institution is designing a database to store customer account information. What is the key purpose of assigning a primary identifier to each account, and how does it impact data management?",
+      "In an education platform, what is the primary function of designating a unique identifier for each course, and how does it contribute to the overall database organization?",
+      "For a hospital's billing system, what is the main advantage of defining a primary key for each patient's billing record, and how does it facilitate data retrieval and management?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 36,
+    "original_stem": "GPUs have 100s of smaller cores that enable it to process a large amount of data in parallel. Which of the following parallel paradigms does it follow ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial institution processes a large amount of transaction data in parallel using GPUs with 100s of smaller cores. Which parallel paradigm does this processing follow?",
+      "In a hospital's medical imaging department, GPUs with numerous smaller cores are used to process large medical images in parallel. What parallel paradigm is utilized in this process?",
+      "An educational institution uses GPUs with 100s of smaller cores to simulate complex scientific models in parallel. Which parallel paradigm does this simulation follow?",
+      "A finance company uses GPUs with multiple smaller cores to analyze large financial datasets in parallel. What parallel paradigm is employed in this analysis?",
+      "In an educational data analysis project, GPUs with 100s of smaller cores are used to process large amounts of student performance data in parallel. Which parallel paradigm does this processing follow?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 37,
+    "original_stem": "What is the next number in this sequence of numbers: 21,13,34,47,71,18, ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst is studying a sequence of stock prices: 21, 13, 34, 47, 71, 18, and needs to predict the next number in the sequence to make an informed investment decision. What is the next number?",
+      "In a hospital's patient monitoring system, a sequence of vital sign readings is recorded as follows: 21, 13, 34, 47, 71, 18. What is the next expected reading in this sequence?",
+      "An educational institution is analyzing a sequence of test scores: 21, 13, 34, 47, 71, 18, to identify trends in student performance. What is the next number in this sequence of scores?",
+      "A financial institution is reviewing a sequence of transaction amounts: 21, 13, 34, 47, 71, 18, to detect any anomalies. What is the next number in this sequence of transactions?",
+      "In an educational research study, a sequence of numbers is used to represent the number of students enrolled in a particular course each semester: 21, 13, 34, 47, 71, 18. What is the next number in this enrollment sequence?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 38,
+    "original_stem": "We present a novel neural architecture, Sparse Attentive Feature Aggregation (SAFA), designed to enhance feature representation in high-dimensional image data. SAFA utilizes a sparse attention mechanism, focusing on salient image regions while minimizing computational overhead. This is achieved through a learnable gating function that dynamically selects relevant feature channels. By applying a localized attention kernel, SAFA aggregates contextual information within these salient regions, leading to improved object detection and segmentation performance. Experiments on benchmark datasets demonstrate that SAFA outperforms existing attention mechanisms, particularly in scenarios with complex object occlusions and varying illumination conditions.How does SAFA minimize computational overhead?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital implements a novel medical imaging analysis system, utilizing a neural architecture called Sparse Attentive Feature Aggregation (SAFA), to enhance feature representation in high-dimensional image data. How does SAFA minimize computational overhead in this context?",
+      "An educational institution develops an AI-powered learning platform that incorporates SAFA to improve image-based learning materials. What method does SAFA use to reduce computational overhead, making it more efficient for the platform?",
+      "A financial services company creates a system to analyze high-dimensional financial data, including images of financial documents, using SAFA. How does SAFA achieve minimal computational overhead in this application?",
+      "A hospital's research department applies SAFA to analyze medical images from various departments, aiming to enhance object detection and segmentation. What technique does SAFA employ to minimize computational overhead during this analysis?",
+      "An education technology firm integrates SAFA into its image recognition software for automated grading and feedback. How does SAFA reduce computational overhead, ensuring the software runs efficiently on various hardware configurations?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 42,
+    "original_stem": "Which function overloads the > operator?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system, which function is used to compare and prioritize patient treatments based on their urgency, overloading the > operator?",
+      "An educational platform uses a custom sorting system to rank students based on their grades, which function overloads the > operator to compare student performances?",
+      "A financial institution's trading platform relies on a specific function to compare stock prices, overloading the > operator to determine which stocks have higher values, what is this function?",
+      "In a hospital's billing system, which function overloads the > operator to compare and prioritize patient bills based on their amounts?",
+      "A finance company's investment analysis tool uses a function to compare investment returns, overloading the > operator to determine which investments have higher yields, what is this function?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 43,
+    "original_stem": "A company wants to determine if a new website design increases conversion rates. What statistical tool is most appropriate for this analysis?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital wants to determine if a new patient portal design increases the number of patients who schedule appointments online. What statistical tool is most appropriate for this analysis?",
+      "A finance company wants to know if a new mobile app design increases the number of users who complete loan applications. What statistical tool is most appropriate for this analysis?",
+      "An educational institution wants to find out if a new online course platform design increases student enrollment rates. What statistical tool is most appropriate for this analysis?",
+      "A hospital's finance department wants to determine if a new online billing system design increases the number of patients who pay their bills on time. What statistical tool is most appropriate for this analysis?",
+      "A financial services company in a hospital setting wants to know if a new website design for medical billing increases the number of patients who pay their bills online. What statistical tool is most appropriate for this analysis?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 44,
+    "original_stem": "Given: a = [1,2,3,4,5,6]. Here, which of the following will remove element 4 from the list?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system, a list of patient IDs is stored as a = [1,2,3,4,5,6]. To remove a patient with ID 4 from the list, which operation should be performed?",
+      "A financial institution uses a list a = [1,2,3,4,5,6] to represent account numbers. To delete account number 4, which method should be applied to the list?",
+      "An educational platform stores a list of student IDs as a = [1,2,3,4,5,6]. To remove a student with ID 4 from the list, which action should be taken?",
+      "In a hospital's billing system, a list of invoice numbers is represented as a = [1,2,3,4,5,6]. To remove invoice number 4 from the list, which operation is required?",
+      "A university's finance department uses a list a = [1,2,3,4,5,6] to track budget allocations. To remove allocation 4 from the list, which method should be used?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 45,
+    "original_stem": "The list all_numbers contains numbers from 1 to 100. Which of the following code creates a new list even_numbers that contains all even numbers filtered from the list all_numbers.",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial institution has a list of transaction amounts from 1 to 100 dollars. Which code creates a new list of even transaction amounts filtered from the original list?",
+      "An educational platform has a list of scores from 1 to 100. To create a new list of even scores, which code should be used to filter the original list?",
+      "A hospital has a list of patient ages from 1 to 100 years. Which code creates a new list of even ages filtered from the original list of patient ages?",
+      "A financial analyst has a list of stock prices from 1 to 100 dollars. To create a new list of even stock prices, which code should be used to filter the original list?",
+      "An educational researcher has a list of test scores from 1 to 100. Which code creates a new list of even scores filtered from the original list of test scores?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 48,
+    "original_stem": "In a recommendation system, users and items can be represented as nodes in a graph, and their interactions (e.g., ratings, purchases) as edges. Which graph algorithm approach could be used to find similar items for a given user?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system, doctors and treatments can be represented as nodes in a graph, and their interactions as edges. Which graph algorithm approach could be used to find similar treatment options for a given doctor?",
+      "A financial institution's customer and product database can be modeled as a graph, where customers and products are nodes, and their transactions are edges. Which graph algorithm approach could be used to find similar products for a given customer?",
+      "An educational platform's student and course database can be represented as a graph, where students and courses are nodes, and their enrollments are edges. Which graph algorithm approach could be used to find similar courses for a given student?",
+      "A hospital's disease and medication database can be viewed as a graph, where diseases and medications are nodes, and their relationships are edges. Which graph algorithm approach could be used to find similar medications for a given disease?",
+      "A financial advisory firm's client and investment database can be modeled as a graph, where clients and investments are nodes, and their transactions are edges. Which graph algorithm approach could be used to find similar investment options for a given client?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 49,
+    "original_stem": "Consider a sentence from an ML paper: “Our approach circumvents the pitfalls of conventional gradient descent by adaptively modulating the learning rate.” What does “circumvents” imply in this context?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital administrator is reviewing a new medical billing system that avoids common errors in insurance claims by adaptively adjusting the payment processing rate. What does 'avoids' imply in this context?",
+      "An educational institution is implementing a novel approach to student loan financing that circumvents traditional interest rate calculations by adaptively modulating the repayment terms. What does 'circumvents' imply in this context?",
+      "A financial analyst is evaluating a new investment strategy that sidesteps the pitfalls of conventional portfolio management by adaptively adjusting the asset allocation. What does 'sidesteps' imply in this context?",
+      "A hospital is considering a new staffing system that evades the common pitfalls of traditional scheduling methods by adaptively modulating the nurse-to-patient ratio. What does 'evades' imply in this context?",
+      "A university is developing a new online course platform that bypasses the limitations of conventional learning management systems by adaptively adjusting the course content delivery. What does 'bypasses' imply in this context?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 50,
+    "original_stem": "\"Three individuals, X, Y, and Z, are standing in a line, facing forward. Each is wearing a hat that is either red or blue. They cannot see their own hat. Someone announces, 'At least one of you is wearing a red hat.' X says, 'I do not know the color of my hat.' Y says, 'I do not know the color of my hat.' Z then says, 'I know the color of my hat.' What color is Z's hat?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "Three financial analysts, A, B, and C, are attending a meeting, facing a presentation screen. Each is wearing a badge that is either a red 'buyer' or blue 'seller' indicator. They cannot see their own badge. Someone announces, 'At least one of you is a buyer.' A says, 'I do not know my role.' B says, 'I do not know my role.' C then says, 'I know my role.' What role is C?",
+      "In a hospital, three doctors, P, Q, and R, are standing in a line, facing forward. Each is wearing a scrub cap that is either red or blue. They cannot see their own cap. Someone announces, 'At least one of you is wearing a red cap.' P says, 'I do not know the color of my cap.' Q says, 'I do not know the color of my cap.' R then says, 'I know the color of my cap.' What color is R's cap?",
+      "Three educators, M, N, and O, are standing in a line, facing forward. Each is wearing a name tag that is either red or blue. They cannot see their own tag. Someone announces, 'At least one of you is wearing a red tag.' M says, 'I do not know the color of my tag.' N says, 'I do not know the color of my tag.' O then says, 'I know the color of my tag.' What color is O's tag?",
+      "In a finance company, three employees, S, T, and U, are standing in a line, facing forward. Each is wearing a badge that is either a red 'team lead' or blue 'team member' indicator. They cannot see their own badge. Someone announces, 'At least one of you is a team lead.' S says, 'I do not know my designation.' T says, 'I do not know my designation.' U then says, 'I know my designation.' What designation is U?",
+      "Three hospital administrators, D, E, and F, are standing in a line, facing forward. Each is wearing a lanyard that is either red or blue. They cannot see their own lanyard. Someone announces, 'At least one of you is wearing a red lanyard.' D says, 'I do not know the color of my lanyard.' E says, 'I do not know the color of my lanyard.' F then says, 'I know the color of my lanyard.' What color is F's lanyard?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  }
+]

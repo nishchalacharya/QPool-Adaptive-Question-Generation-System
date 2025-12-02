@@ -1,0 +1,32 @@
+[
+  {
+    "core_id": "Q1",
+    "original_stem": "What is the time complexity of the binary search algorithm in a sorted dataset?",
+    "original_answer": "O(log n)",
+    "scenerio_based_questions": [],
+    "difficulty": "moderate",
+    "type": "MCQ"
+  },
+  {
+    "core_id": "Q2",
+    "original_stem": "How do you calculate the net present value (NPV) of a project?",
+    "original_answer": "NPV = ∑ (Cash Flow / (1 + r)^t) - Initial Investment",
+    "scenerio_based_questions": [],
+    "difficulty": "moderate",
+    "type": "Descriptive"
+  },
+  {
+    "core_id": "Q3",
+    "original_stem": "What is the procedure to sterilize surgical instruments?",
+    "original_answer": "Autoclaving at 121°C for 15–20 minutes",
+    "scenerio_based_questions": [
+      "A surgeon prepares for an operation at a busy hospital. The operating room has a sterilization station for cleaning and disinfecting surgical instruments. What is the proper procedure to sterilize surgical instruments to ensure patient safety?",
+      "As a medical student, you're assigned to observe a sterilization procedure in a hospital's central supply department. You notice a tray of surgical instruments being sterilized using an autoclave. What is the correct process to follow for sterilizing these instruments?",
+      "A nurse is responsible for preparing a set of surgical instruments for a scheduled procedure. She needs to ensure that all instruments are properly sterilized before use. What is the recommended procedure for sterilizing surgical instruments in a hospital setting?",
+      "An operating room technician is tasked with cleaning and sterilizing a set of surgical instruments after a procedure. The instruments are a mix of metal, plastic, and glass. What is the correct procedure to follow for sterilizing these diverse instruments?",
+      "A hospital's infection control committee is reviewing the sterilization procedures for surgical instruments used in the operating room. They want to ensure that all instruments are properly sterilized to prevent infections. What is the standard procedure for sterilizing surgical instruments in a hospital setting?"
+    ],
+    "difficulty": "easy",
+    "type": "Descriptive"
+  }
+]

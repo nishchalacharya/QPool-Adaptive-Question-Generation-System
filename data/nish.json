@@ -1,0 +1,18 @@
+[
+  {
+    "core_id": "PHY_EXAM_001",
+    "stem": "Explain how an alternating current in the primary coil causes an alternating current in the secondary coil in a 100% efficient transformer.",
+    "answer": "The alternating current in the primary coil produces a changing magnetic field, which creates a changing magnetic flux in the iron core. This changing flux links with the secondary coil, inducing an alternating emf according to Faraday's law, which drives an alternating current in the secondary circuit.",
+    "type": "theoretical",
+    "difficulty": "medium",
+    "concept_tag": "electromagnetism"
+  },
+  {
+    "core_id": "PHY_EXAM_002",
+    "stem": "Use information from Fig. 32.1 to complete the table and the reconstructed signal in Fig. 32.2, sampling the signal every millisecond and rounding values to the nearest millivolt.",
+    "answer": "Table completion requires reading exact values from Fig. 32.1 at each millisecond interval and converting to binary representation.",
+    "type": "practical",
+    "difficulty": "hard",
+    "concept_tag": "signal_processing"
+  }
+]

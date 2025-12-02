@@ -1,0 +1,602 @@
+[
+  {
+    "core_id": "CORE001",
+    "original_stem": "What is the time complexity of binary search in a sorted array?",
+    "original_answer": "O(log n)",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A medical researcher organizes patient data in a sorted spreadsheet by diagnosis code. To quickly find a specific patient's record, what is the time complexity of the most efficient search algorithm?",
+      "A healthcare provider stores medical records in a sorted database by patient name. To locate a patient's file efficiently, what is the time complexity of the optimal search algorithm?",
+      "A hospital pharmacy maintains a sorted list of medication names. To check if a particular medication is in stock, what is the time complexity of the most efficient search algorithm?",
+      "A medical billing system sorts patient invoices by date in ascending order. To find a specific invoice quickly, what is the time complexity of the best search algorithm?",
+      "A clinical trial database organizes participant data in a sorted table by ID number. To retrieve a participant's information efficiently, what is the time complexity of the most suitable search algorithm?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE002",
+    "original_stem": "State Ohm’s law.",
+    "original_answer": "V = IR",
+    "variables": {},
+    "scenerio_based_questions": [
+      "While inspecting the electrical system of an aircraft, a technician needs to understand the relationship between voltage, current, and resistance to diagnose issues, what law governs this relationship?",
+      "An aviation engineer designing the electrical circuit for a new aircraft must consider how voltage, current, and resistance interact, what fundamental principle applies?",
+      "In the context of aircraft electrical systems, what law describes how voltage, current, and resistance are related to help technicians troubleshoot and maintain electrical components?",
+      "When installing a new electrical component in an airplane, understanding the interplay between voltage, current, and resistance is crucial, what law explains this relationship?",
+      "To ensure safe and efficient operation of electrical systems on board, aircraft maintenance personnel must apply a basic principle that relates voltage, current, and resistance, what is this principle?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE003",
+    "original_stem": "Define entropy in thermodynamics.",
+    "original_answer": "Entropy is a measure of disorder or randomness in a system.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a manufacturing process, entropy is a measure of disorder or randomness. How would you define entropy in the context of thermodynamics as it applies to the efficiency of industrial systems?",
+      "A manufacturing plant uses a heat exchanger to transfer energy from one fluid to another. What is the definition of entropy in thermodynamics, and how does it relate to the plant's energy efficiency?",
+      "When designing a new production line, manufacturers must consider the thermodynamic principles that govern energy transfer. What is the definition of entropy in this context, and how does it impact the overall system performance?",
+      "In the context of industrial refrigeration systems, entropy plays a crucial role in determining the coefficient of performance. How would you define entropy in thermodynamics, and what implications does it have for manufacturing processes?",
+      "To optimize the performance of a manufacturing system, engineers must understand the concept of entropy in thermodynamics. What is the definition of entropy, and how does it affect the efficiency of energy conversion in industrial processes?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE004",
+    "original_stem": "What is the determinant of a 3x3 matrix?",
+    "original_answer": "a(ei − fh) − b(di − fg) + c(dh − eg)",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst is tasked with calculating the volatility of a portfolio using a 3x3 matrix of stock returns. What mathematical operation is required to find the determinant of this matrix?",
+      "In risk management, a 3x3 matrix is used to model the correlation between different asset classes. What is the determinant of this matrix, and how is it calculated?",
+      "A portfolio manager uses a 3x3 matrix to optimize the allocation of assets in a portfolio. To analyze the matrix, what is the determinant, and how is it computed?",
+      "A hedge fund uses a 3x3 matrix to model the relationship between different financial instruments. What is the determinant of this matrix, and what is its significance in finance?",
+      "In financial modeling, a 3x3 matrix is used to estimate the beta of a stock. What is the determinant of this matrix, and how does it relate to the stock's volatility?"
+    ],
+    "difficulty": "medium",
+    "type": "mathematical"
+  },
+  {
+    "core_id": "CORE005",
+    "original_stem": "Explain the concept of overfitting in machine learning.",
+    "original_answer": "Overfitting occurs when a model learns noise in the training data, reducing generalization.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "An ecommerce company uses machine learning to predict customer purchases based on their browsing history. However, the model performs well on the training data but poorly on new, unseen data. What concept in machine learning is likely the cause of this issue?",
+      "A retail website collects data on customer behavior and uses it to train a model to recommend products. If the model is too complex and starts to fit the noise in the training data, what problem is the model likely to encounter?",
+      "An online shopping platform develops a machine learning model to forecast sales. When the model is overly complex and starts to capture random fluctuations in the training data, what issue is the model experiencing?",
+      "An ecommerce business uses a machine learning algorithm to classify customer reviews as positive or negative. If the model becomes too specialized to the training data and fails to generalize well to new reviews, what concept is at play?",
+      "A digital marketplace trains a machine learning model to predict product prices based on historical data. When the model becomes too closely fit to the training data and fails to make accurate predictions on new data, what concept in machine learning is being illustrated?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE006",
+    "original_stem": "What is the formula for momentum?",
+    "original_answer": "p = mv",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In baseball, a pitcher throws a ball with a certain mass and velocity. What is the formula to calculate the momentum of the ball as it travels towards the batter?",
+      "A football player runs with the ball, and his momentum helps him break through the opponent's defense. What is the formula used to determine the momentum of the player?",
+      "A gymnast performs a tumbling pass, and her momentum carries her through the air. What is the formula to calculate the momentum of the gymnast during the pass?",
+      "A tennis player hits a forehand shot, and the ball's momentum determines its speed and distance. What is the formula used to calculate the momentum of the tennis ball?",
+      "A skateboarder gains speed and momentum as he rolls down a hill. What is the formula to determine the momentum of the skateboarder?"
+    ],
+    "difficulty": "easy",
+    "type": "mathematical"
+  },
+  {
+    "core_id": "CORE007",
+    "original_stem": "State the ideal gas law.",
+    "original_answer": "PV = nRT",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A logistics company uses refrigerated containers to transport perishable goods, and the ideal gas law is crucial for maintaining the optimal temperature and pressure inside these containers. What is the ideal gas law?",
+      "In the logistics of transporting liquefied natural gas, understanding the behavior of gases under different conditions is vital. What principle governs the relationship between pressure, volume, and temperature of these gases?",
+      "A warehouse storing compressed gas cylinders for various industrial uses needs to ensure safety by understanding gas behavior. What law describes how gases behave in terms of pressure, volume, and temperature?",
+      "For efficient and safe transportation of gas-filled containers, logistics providers must consider the physical properties of gases. What is the fundamental principle that relates the pressure, volume, and temperature of a gas?",
+      "In managing the supply chain for chemical plants, logistics professionals must handle gases under various conditions. What is the basic law that governs the behavior of gases in terms of their pressure, volume, and temperature?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE008",
+    "original_stem": "What is Bayes' theorem?",
+    "original_answer": "P(A|B) = (P(B|A)P(A)) / P(B)",
+    "variables": {},
+    "scenerio_based_questions": [
+      "An insurance company uses Bayes' theorem to update the probability of a policyholder filing a claim based on new evidence, such as a change in the policyholder's driving record. What is the mathematical formula behind this updating process?",
+      "A reinsurer wants to calculate the probability that a certain natural disaster will occur in a given area, and then update this probability based on new data, such as changes in weather patterns. What statistical theorem can be applied to solve this problem?",
+      "An actuary is tasked with determining the likelihood that a policyholder will be involved in an accident, given that they have a history of speeding tickets. Which theorem can be used to calculate this conditional probability?",
+      "A health insurance provider needs to assess the probability that a patient will respond positively to a certain treatment, given their medical history and current condition. What statistical tool can be employed to make this assessment?",
+      "A liability insurance company must estimate the probability that a company will be sued, given the industry it operates in and its past legal history. What mathematical theorem is commonly used to calculate this type of conditional probability?"
+    ],
+    "difficulty": "hard",
+    "type": "mathematical"
+  },
+  {
+    "core_id": "CORE009",
+    "original_stem": "Define an eigenvector.",
+    "original_answer": "A vector that changes only by a scalar factor under a linear transformation.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In robotics, when analyzing the stability of a robotic arm, what is the term for a non-zero vector that, when the arm's transformation matrix is applied to it, results in a scaled version of the same vector?",
+      "A robotic system's motion can be described by a set of vectors. What is the term for a vector that, when transformed by the system's matrix, only changes in magnitude but not in direction?",
+      "To understand the behavior of a robot's end effector, engineers often study the properties of its Jacobian matrix. What is the term for a vector that, when this matrix is applied, gets scaled by a factor but retains its direction?",
+      "In the field of robotics, the concept of eigenvectors is crucial for analyzing the vibration modes of a robotic mechanism. What is the definition of an eigenvector in this context?",
+      "When designing a robotic vision system, the transformation matrix of the camera's perspective projection can be analyzed to find vectors that remain parallel after transformation. What is the term for such a vector, which is scaled but not rotated by the transformation?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE010",
+    "original_stem": "What is a hash function?",
+    "original_answer": "A function that maps input data to a fixed-size hash value.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In cybersecurity, a one-way mathematical operation is used to map input data of any size to a fixed-size output, known as a message digest. What is this operation called?",
+      "A cybersecurity expert uses a function to produce a unique digital fingerprint for a given set of data, making it virtually impossible to reverse-engineer the original data from the fingerprint. What is the name of this function?",
+      "To ensure data integrity, a cybersecurity system employs a function that takes input data of any size and generates a fixed-size string of characters, known as a hash value. What is this function?",
+      "In the context of cybersecurity, a function is used to transform a variable-size input into a fixed-size output, which is often used for data authentication and verification. What is the term for this function?",
+      "A cybersecurity professional utilizes a mathematical function to generate a compact representation of input data, known as a hash code or digest, which is used for security and data validation purposes. What is the name of this mathematical function?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE011",
+    "original_stem": "Define precision and recall in machine learning.",
+    "original_answer": "Precision measures accuracy of positive predictions; recall measures completeness of true positives.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a public safety context, precision and recall are crucial when predicting crime hotspots. Define these two terms and explain their significance in machine learning for law enforcement.",
+      "Emergency services use machine learning to identify high-risk areas for natural disasters. Define precision and recall in this context, and discuss their importance for public safety.",
+      "A surveillance system utilizes machine learning algorithms to detect suspicious behavior. Define precision and recall, and explain how they impact the effectiveness of the system in maintaining public safety.",
+      "When developing an early warning system for disease outbreaks, precision and recall are vital metrics. Define these terms and discuss their role in machine learning for public health and safety.",
+      "In forecasting traffic accidents, precision and recall are key performance indicators for machine learning models. Define these terms and explain their significance in improving public safety on roads."
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE012",
+    "original_stem": "Explain the role of mitochondria.",
+    "original_answer": "They produce ATP through cellular respiration.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a nutrition class, students learn about the importance of cellular energy production. What is the role of a specific organelle found in cells that is crucial for generating energy from the food we eat?",
+      "A fitness trainer explains to clients that exercise increases the energy demands of their muscles. Which part of the muscle cells is responsible for producing the majority of the energy needed for physical activity?",
+      "A dietician advises patients on the importance of a balanced diet for maintaining healthy cells. What is the function of the mitochondria in cells, and how does it relate to the nutrients we consume?",
+      "In a biology lesson on nutrition, students discuss how cells utilize nutrients to produce energy. What is the primary function of the mitochondria in this energy production process?",
+      "A health educator teaches about the impact of nutrition on cellular function. What role do mitochondria play in converting the nutrients from the food we eat into usable energy for the body?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE013",
+    "original_stem": "What is the pH formula?",
+    "original_answer": "pH = -log10[H+]",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a lake ecosystem, what formula is used to measure the acidity or basicity of the water?",
+      "A environmental scientist is studying the effects of pollution on soil quality, what is the formula used to determine the pH level of the soil?",
+      "When monitoring the quality of drinking water, what is the formula used to calculate the pH level?",
+      "In a greenhouse, what formula is used to determine the optimal pH range for plant growth?",
+      "A team of researchers is studying the impact of climate change on ocean acidity, what is the formula used to calculate the pH of seawater?"
+    ],
+    "difficulty": "easy",
+    "type": "mathematical"
+  },
+  {
+    "core_id": "CORE014",
+    "original_stem": "What is a convolution operation in CNNs?",
+    "original_answer": "A sliding window operation extracting spatial features using kernels.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In the context of autonomous vehicles, what image processing technique, specifically a convolution operation, is used in CNNs to detect road signs and pedestrians?",
+      "For an autonomous car to navigate through a construction zone, it must identify cones and barriers. What is the convolution operation in CNNs that enables this object detection?",
+      "An autonomous vehicle's camera captures images of the road ahead. To detect and respond to traffic signals, what convolution operation is applied in the CNNs processing these images?",
+      "When an autonomous vehicle encounters a pedestrian crossing the road, it must detect the pedestrian and adjust its speed accordingly. What is the role of the convolution operation in CNNs for this detection task?",
+      "In the development of autonomous vehicles, image recognition plays a crucial role in identifying road markings and lanes. What is the convolution operation in CNNs that facilitates this identification?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE015",
+    "original_stem": "State the formula for kinetic energy.",
+    "original_answer": "KE = ½mv²",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a racing game, the kinetic energy of a car is crucial for its speed and acceleration. What is the formula to calculate the kinetic energy of the car?",
+      "A character in a platformer game can jump and move with kinetic energy. What is the formula that represents the kinetic energy of the character's movement?",
+      "A game developer is creating a physics-based game where objects move and collide. What is the formula for calculating the kinetic energy of these moving objects?",
+      "In a sports game, the kinetic energy of a ball or player affects the gameplay. What is the formula used to calculate the kinetic energy of the ball or player in motion?",
+      "A gamer is analyzing the motion of their avatar in a virtual world. To understand the energy of their avatar's movement, what is the formula that represents kinetic energy?"
+    ],
+    "difficulty": "easy",
+    "type": "mathematical"
+  },
+  {
+    "core_id": "CORE016",
+    "original_stem": "Explain gradient descent.",
+    "original_answer": "An optimization algorithm minimizing loss by updating parameters opposite to the gradient.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A retail company wants to optimize its pricing strategy by minimizing the difference between predicted and actual sales. How does the gradient descent algorithm work in this context to achieve the optimal price?",
+      "To improve customer satisfaction, a retail store aims to adjust its product placement based on customer purchase behavior. Explain how gradient descent can be applied to find the ideal product arrangement.",
+      "A retail analytics team uses gradient descent to forecast sales by analyzing historical data and seasonal trends. Describe the process of gradient descent in this scenario to predict sales accurately.",
+      "An e-commerce platform seeks to personalize product recommendations for its customers. How can gradient descent be utilized to optimize the recommendation model and improve customer engagement?",
+      "A retail manager wants to optimize inventory levels by predicting demand using gradient descent. Explain the concept of gradient descent in the context of demand forecasting to minimize stockouts and overstocking."
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE017",
+    "original_stem": "What causes vanishing gradients?",
+    "original_answer": "Gradients shrink in deep networks with saturating activations.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a deep neural network designed for telecom network traffic prediction, what phenomenon occurs when the gradient of the loss function with respect to the weights in earlier layers becomes very small, hindering the learning process?",
+      "A telecom company uses a recurrent neural network to forecast call volume. What issue arises during backpropagation through time that makes it difficult for the model to learn long-term dependencies?",
+      "When training a neural network to classify different types of telecom signals, what problem can occur due to the repeated multiplication of weights and activations during backpropagation, leading to diminishing updates in earlier layers?",
+      "In the development of a telecom fraud detection system using deep learning, what challenge is faced when the gradients used to update the model's parameters become extremely small, causing the model to converge slowly or not at all?",
+      "For a neural network tasked with predicting telecom customer churn based on usage patterns, what difficulty can arise during training due to the vanishingly small gradients, making it hard for the model to adjust its parameters effectively?"
+    ],
+    "difficulty": "hard",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE018",
+    "original_stem": "Define torque.",
+    "original_answer": "Torque is the rotational equivalent of force: τ = r × F.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A car's engine produces a certain amount of rotational force that causes the wheels to turn. What is the term used to describe this rotational force?",
+      "When a truck is hauling a heavy load up a steep hill, its wheels need to generate a significant amount of rotational force to maintain traction. What is the name of this rotational force?",
+      "A motorcycle's acceleration is influenced by the rotational force exerted by its engine on the wheels. What is the term that describes this rotational force?",
+      "In a bicycle, the pedals transfer power to the wheels through a system of gears, creating a rotational force that propels the bike forward. What is the term used to describe this rotational force?",
+      "A ship's propeller uses a massive amount of rotational force to push through the water and generate forward motion. What is the term that describes this rotational force?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE019",
+    "original_stem": "What is a null hypothesis?",
+    "original_answer": "A statement claiming no effect or difference exists.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a research study on student performance, what is the term for the statement that there is no significant difference between the control and experimental groups?",
+      "A teacher wants to test the effectiveness of a new teaching method. What is the term for the initial assumption that the new method has no effect on student outcomes?",
+      "A statistician is analyzing data from an experiment to determine if a new educational program improves test scores. What is the term for the assumption that the program has no effect on test scores?",
+      "An educator is conducting an experiment to see if a new curriculum improves student learning outcomes. What is the term for the statement that the new curriculum has no effect on student learning?",
+      "A researcher is investigating the impact of a new educational technology on student engagement. What is the term for the initial hypothesis that the technology has no effect on student engagement?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE020",
+    "original_stem": "Explain the law of conservation of energy.",
+    "original_answer": "Energy cannot be created or destroyed, only transformed.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a solar-powered home, energy from the sun is converted into electrical energy. What fundamental principle states that the total energy of this system remains constant, even as it changes forms?",
+      "A wind farm generates electricity by converting kinetic energy from the wind into electrical energy. What law explains why the total energy of the system remains unchanged, despite this conversion?",
+      "A hydroelectric dam produces electricity by harnessing the potential energy of water. What principle ensures that the total energy of the system is conserved, even as the energy is transformed from one type to another?",
+      "A geothermal power plant generates electricity by utilizing the thermal energy from the Earth's core. What law dictates that the total energy of the system remains constant, regardless of the energy conversions that occur?",
+      "A biomass power plant produces electricity by burning organic matter, converting chemical energy into electrical energy. What fundamental law states that the total energy of the system is conserved, even as the energy changes forms?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE021",
+    "original_stem": "What is an acid according to the Arrhenius definition?",
+    "original_answer": "A substance that produces H+ ions in water.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a water treatment plant, what is an acid defined as, according to the Arrhenius definition, when dealing with chemical reactions that affect water pH levels?",
+      "A water quality engineer needs to understand the properties of acids in order to neutralize them during the treatment process. What is the Arrhenius definition of an acid?",
+      "When analyzing the chemical composition of wastewater, what constitutes an acid under the Arrhenius definition, which is crucial for determining the appropriate treatment methods?",
+      "In the context of corrosion control in water distribution systems, what is considered an acid based on the Arrhenius definition, and how does it impact pipe material selection?",
+      "For a water treatment operator to effectively manage chemical dosing, what is the Arrhenius definition of an acid, and how does it relate to maintaining optimal water chemistry?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE022",
+    "original_stem": "Define sample variance.",
+    "original_answer": "s² = Σ(x − x̄)² / (n − 1)",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a crop yield study, researchers measure the output of wheat from multiple farms. To understand the dispersion of these yields, what statistical measure can be used to calculate the average of the squared differences from the mean yield?",
+      "A farmer collects data on the weights of harvested tomatoes from different plots of land. To quantify the variability in tomato weights, what formula can be applied to find the average of the squared deviations from the mean weight?",
+      "An agricultural scientist records the rainfall amounts in various regions to analyze the consistency of precipitation. What mathematical concept represents the mean of the squared differences from the average rainfall, providing insight into rainfall variability?",
+      "To assess the uniformity of egg sizes from different chicken breeds, a poultry farmer gathers data on egg weights. What statistical concept calculates the average of the squared differences from the mean egg weight, helping to understand the variability in egg sizes?",
+      "In a study on the growth rates of cattle, a veterinarian collects data on the daily weight gain of animals. To determine the consistency of growth, what statistical measure calculates the mean of the squared differences from the average daily weight gain?"
+    ],
+    "difficulty": "medium",
+    "type": "mathematical"
+  },
+  {
+    "core_id": "CORE023",
+    "original_stem": "Explain deadlock in operating systems.",
+    "original_answer": "A state where processes wait indefinitely for resources held by each other.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a cloud computing environment, multiple virtual machines are competing for shared resources like CPU and I/O devices. Explain the concept of deadlock in this scenario and how it affects the operating system's ability to manage resources efficiently.",
+      "A cloud-based database service uses locking mechanisms to manage concurrent access to data. Describe the conditions under which a deadlock can occur in this system and how it relates to the operating system's resource allocation policies.",
+      "In a distributed cloud storage system, nodes may need to lock resources to perform operations like data replication or synchronization. Explain how deadlocks can arise in this context and how the operating system's deadlock prevention or avoidance strategies can be applied.",
+      "A cloud provider offers a platform-as-a-service (PaaS) that allows developers to deploy applications with multiple threads or processes. Discuss how deadlocks can occur in these applications due to competition for resources and how the operating system's threading model contributes to this issue.",
+      "A cloud-based big data analytics platform uses a cluster of nodes to process large datasets in parallel. Explain how deadlocks can arise in this distributed computing environment due to dependencies between tasks or resources and how the operating system's scheduling policies can help mitigate these deadlocks."
+    ],
+    "difficulty": "hard",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE024",
+    "original_stem": "State Faraday’s law of induction.",
+    "original_answer": "A changing magnetic field induces an electromotive force.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a renewable energy system that utilizes wind turbines, the rotation of the turbine blades generates a magnetic field, inducing an electromotive force in the coil. What fundamental principle governs this process of electromagnetic induction?",
+      "A hydroelectric power plant uses the flow of water to drive a turbine, which is connected to a generator. The generator converts mechanical energy into electrical energy through electromagnetic induction. State the law that describes this induction process.",
+      "Solar panels generate direct current, which is then converted to alternating current using an inverter. The inverter relies on the principles of electromagnetic induction to function. What is the law that governs electromagnetic induction in this context?",
+      "Geothermal power plants utilize the heat from the Earth to produce steam, which drives a turbine connected to a generator. The generator operates based on the principles of electromagnetic induction. What law describes the relationship between the magnetic field and the induced electromotive force in this scenario?",
+      "In a tidal power generation system, the rise and fall of ocean tides drive turbines, which are connected to generators. These generators convert the mechanical energy of the tides into electrical energy through electromagnetic induction. What is the law that governs this process of induction?"
+    ],
+    "difficulty": "hard",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE025",
+    "original_stem": "What is the function of lysosomes?",
+    "original_answer": "They digest waste and cellular debris.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a medical lab setting, what role do lysosomes play within the cells being studied?",
+      "A researcher is examining the cellular structure of a sample in a medical lab. What is the primary function of lysosomes in these cells?",
+      "During a lab experiment, a scientist observes the digestive processes within cells. What is the main function of lysosomes in this context?",
+      "In the context of cellular biology studied in medical labs, what are lysosomes responsible for?",
+      "A medical lab technician is analyzing the cellular components of a tissue sample. What function do lysosomes serve in the cells of this sample?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE026",
+    "original_stem": "Define standard deviation.",
+    "original_answer": "A measure of dispersion indicating how spread out values are.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In finance, to measure the volatility of a stock's price, what statistical concept is used to quantify the amount of variation or dispersion of a set of values?",
+      "A portfolio manager wants to assess the risk of a particular investment. What financial metric, which measures the dispersion of returns from the mean, would be most relevant?",
+      "To evaluate the performance of a mutual fund, an investor needs to understand the concept that describes the spread of its returns around the average return. What is this concept called?",
+      "A financial analyst is tasked with calculating the risk premium of a stock. What statistical measure, which calculates the square root of the variance, is essential for this calculation?",
+      "In risk management, to determine the potential loss of an investment, a financial institution uses a metric that represents how much the individual data points deviate from the mean. What is the name of this metric?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE027",
+    "original_stem": "What is the quadratic formula?",
+    "original_answer": "x = (-b ± √(b² - 4ac)) / (2a)",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A construction engineer needs to calculate the height of a parabolic arch. What mathematical formula can be used to find the height at any given point?",
+      "In building design, a quadratic equation is used to model the curve of a suspension bridge. What is the formula used to solve for the roots of this equation?",
+      "A builder is creating a parabolic-shaped roof and needs to determine the maximum height. What formula can be applied to find the roots of the equation and thus the maximum height?",
+      "An architect is designing a curved staircase and needs to calculate the point at which the curve intersects a certain height. What formula can be used to solve for the intersection points?",
+      "A contractor is constructing a dome-shaped building and needs to calculate the height of the dome at a specific point. What mathematical formula can be used to find the roots of the equation and thus the height?"
+    ],
+    "difficulty": "easy",
+    "type": "mathematical"
+  },
+  {
+    "core_id": "CORE028",
+    "original_stem": "Explain Doppler effect.",
+    "original_answer": "Observed frequency changes when source and observer are moving relative to each other.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A spacecraft is moving away from Earth while transmitting a radio signal. How does the frequency of the signal change as received on Earth, and what phenomenon explains this change?",
+      "An astronomer observes a binary star system where one star is moving towards the Earth and the other is moving away. How do the frequencies of the light emitted by each star appear to change, and what effect is responsible for this observation?",
+      "During a solar eclipse, an observer on Earth notices a change in the frequency of the sunlight as the Moon passes in front of the Sun. What is the name of the effect that causes this change in frequency, and how does it relate to the motion of the Moon?",
+      "A galaxy is moving away from our own Milky Way galaxy at a significant fraction of the speed of light. How does the frequency of the light emitted by this galaxy appear to change as observed from Earth, and what astronomical phenomenon explains this change?",
+      "An astronaut on the International Space Station is moving at a high speed relative to an observer on Earth. If the astronaut transmits a signal, how will its frequency appear to change to the observer on Earth, and what effect is responsible for this change in frequency?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE029",
+    "original_stem": "What is mutual exclusion in concurrency?",
+    "original_answer": "Ensuring only one process accesses a resource at a time.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a banking system, multiple threads are accessing a shared account balance simultaneously. What concept ensures that only one thread can modify the balance at a time to prevent data inconsistency?",
+      "A concurrent banking application has multiple users attempting to withdraw funds from the same account at the same time. What is the term for the mechanism that prevents multiple transactions from occurring simultaneously, thus maintaining data integrity?",
+      "To prevent a race condition when multiple bank tellers are updating a customer's account information concurrently, what synchronization technique is used to allow only one teller to access the account at a time?",
+      "In an online banking platform, multiple requests are made to transfer funds between accounts. What concept in concurrency ensures that these transactions are executed one at a time to avoid conflicts and errors?",
+      "A banking software uses multithreading to process transactions in parallel. What is the term for the concept that guarantees exclusive access to a shared resource, such as an account balance, to prevent concurrent modifications and ensure data consistency?"
+    ],
+    "difficulty": "hard",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE030",
+    "original_stem": "Explain what an API is.",
+    "original_answer": "A set of rules enabling communication between software components.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital management system, different departments like pharmacy, laboratory, and patient records need to share data. What is the term for a set of defined rules that enables these departments to communicate with each other's software systems?",
+      "A hospital wants to integrate its electronic health records system with a new billing system from a third-party vendor. What is the term for the interface that allows different software systems to exchange data in a structured and standardized way?",
+      "To improve patient care, a hospital decides to connect its internal systems, such as radiology and medication management, to share patient data seamlessly. What term describes the interface that facilitates this data exchange?",
+      "In a hospital setting, various applications like patient registration, scheduling, and insurance claims need to interact with each other. What is the term for a well-defined interface that allows these applications to request services from each other?",
+      "A hospital's IT department is tasked with developing a mobile app that allows patients to access their medical records and test results. To retrieve this data from the hospital's main database, what term describes the interface that the mobile app will use to request and receive the necessary information?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE031",
+    "original_stem": "What is radioactive decay?",
+    "original_answer": "The spontaneous transformation of an unstable nucleus into a stable one.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a forensic investigation, scientists often analyze the half-life of radioactive isotopes found at a crime scene. What process do these isotopes undergo as they lose their radioactivity over time?",
+      "A forensic expert is tasked with dating a piece of evidence that contains a radioactive substance. What natural process occurs in this substance as it transforms into a more stable form?",
+      "Radioactive materials are sometimes used in forensic science to analyze the age of artifacts. What phenomenon occurs in these materials as they gradually release radiation and become less radioactive?",
+      "In nuclear forensics, the analysis of radioactive decay products can help investigators determine the origin and history of seized nuclear materials. What is the term for the process by which unstable atomic nuclei lose energy and stability?",
+      "A forensic team discovers a cache of radioactive waste at a crime scene, and they need to understand how the radioactivity will decrease over time. What is the scientific term for the process by which radioactive substances lose their radioactivity and become more stable?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE032",
+    "original_stem": "Define elasticity in economics.",
+    "original_answer": "A measure of responsiveness of demand or supply to price changes.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In the real estate market, how does the concept of elasticity apply to the demand for housing when there is a change in interest rates?",
+      "A real estate investor wants to understand how a change in property prices affects the demand for apartments in a specific neighborhood, which economic concept should they consider?",
+      "When a new public transportation system is introduced near a residential area, how does the increased accessibility influence the demand for housing in that area, and what economic principle explains this phenomenon?",
+      "If a city implements a new tax on luxury homes, how would this affect the demand for such properties, and what economic concept describes this relationship between the tax and demand?",
+      "A real estate developer is considering building a new complex and wants to know how sensitive the demand for the units will be to a change in price, which economic concept will help them understand this relationship?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE033",
+    "original_stem": "What is photosynthesis?",
+    "original_answer": "The process by which plants convert light energy into chemical energy.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A farmer wants to understand how plants produce their own food from sunlight, water, and carbon dioxide. What is the process called?",
+      "In a greenhouse, plants are able to grow and thrive due to a specific process that occurs in their leaves. What is this process?",
+      "A gardener notices that her plants seem to be making their own food from the air, water, and sunlight. What is the term for this process?",
+      "A crop specialist is studying the way plants convert sunlight into energy. What is the name of this energy-converting process?",
+      "A botanist is researching how plants are able to produce glucose from sunlight, water, and carbon dioxide. What is the term for this process?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE034",
+    "original_stem": "Explain the concept of half-life.",
+    "original_answer": "Time required for half of a radioactive substance to decay.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In medical imaging, technetium-99m is a radioactive tracer used for diagnostic purposes. What is the concept that describes the time it takes for half of the atoms in a sample of technetium-99m to undergo radioactive decay?",
+      "A radiopharmacist is preparing a dose of a radioactive medication with a known half-life. How would you explain the concept that governs the rate at which the radioactive material decays over time?",
+      "In a nuclear medicine department, a patient is injected with a radioactive isotope for imaging purposes. What is the term that describes the time required for the radioactivity of the isotope to decrease by half?",
+      "A medical researcher is studying the decay rate of a new radioactive tracer used in positron emission tomography (PET) scans. What concept is essential to understanding how the tracer's radioactivity decreases over time?",
+      "A nuclear medicine technician is responsible for disposing of radioactive waste from medical imaging procedures. What concept is crucial in determining the safe handling and storage of these materials, given their gradual loss of radioactivity over time?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE035",
+    "original_stem": "What is a correlation coefficient?",
+    "original_answer": "A value between -1 and 1 indicating strength and direction of linear relationship.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A marketing firm analyzes the relationship between advertising spend and sales revenue. What statistical measure can they use to quantify the strength and direction of this relationship?",
+      "To understand how customer satisfaction ratings correlate with customer retention, what statistical coefficient can a marketing research team use to analyze the data?",
+      "A company wants to investigate the correlation between social media engagement and website traffic. What statistical measure can they use to determine the strength and direction of this relationship?",
+      "In a market research study, what statistical coefficient can be used to measure the correlation between the price of a product and its demand?",
+      "A marketing analyst is studying the relationship between customer age and purchasing behavior. What statistical measure can they use to quantify the correlation between these two variables?"
+    ],
+    "difficulty": "medium",
+    "type": "mathematical"
+  },
+  {
+    "core_id": "CORE036",
+    "original_stem": "Define torque and give its formula.",
+    "original_answer": "Torque is rotational force: τ = r × F.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In an automobile engine, what is the rotational force that causes the engine's crankshaft to turn, and what is its formula?",
+      "A car's wheels are connected to the engine through a drivetrain. What is the measure of the twisting force that the engine applies to the wheels, and how is it calculated?",
+      "When a driver presses the accelerator pedal in a vehicle, the engine produces a force that rotates the wheels. What is this rotational force called, and what is its mathematical representation?",
+      "The drivetrain of a car transmits power from the engine to the wheels. What is the term for the force that causes the wheels to rotate, and what is the formula used to calculate it?",
+      "In a vehicle, the engine's rotational force is transmitted to the wheels through the axle. What is the name of this rotational force, and what is the formula used to determine its value?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE037",
+    "original_stem": "What is SMTP?",
+    "original_answer": "Simple Mail Transfer Protocol used for sending emails.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "What protocol is used for sending and receiving emails over the internet?",
+      "A company wants to set up an email server to manage its internal and external communications. Which protocol should it use?",
+      "An internet service provider offers email services to its customers. What protocol does it use to deliver emails?",
+      "A web application needs to send automated emails to its users. Which protocol should it use to send these emails?",
+      "A network administrator is configuring an email client and needs to specify the protocol for outgoing emails. What protocol should be used?"
+    ],
+    "difficulty": "easy",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE038",
+    "original_stem": "Explain the concept of activation energy.",
+    "original_answer": "Minimum energy required for a chemical reaction to occur.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In the process of developing new medications, pharmaceutical companies often study the kinetics of chemical reactions. What is the term used to describe the minimum amount of energy required for a reaction to occur, and how does it affect the rate of reaction in drug synthesis?",
+      "A pharmacist is interested in understanding how different factors influence the stability of pharmaceutical compounds. What concept describes the energy barrier that must be overcome for a chemical reaction to proceed, and how is it relevant to drug degradation?",
+      "When designing new drug formulations, it's crucial to consider the energy requirements for chemical reactions to occur. What is the term for the minimum energy needed for a reaction to take place, and how does it impact the selection of excipients in pharmaceutical products?",
+      "In the manufacture of active pharmaceutical ingredients, controlling reaction conditions is vital. What is the concept that refers to the energy threshold that must be exceeded for a chemical reaction to proceed, and how does it influence the optimization of reaction conditions?",
+      "A researcher in pharmaceutical science is investigating the mechanisms of drug metabolism. What term describes the energy requirement for a chemical reaction to occur, and how does it relate to the enzymatic processes involved in drug metabolism?"
+    ],
+    "difficulty": "medium",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE039",
+    "original_stem": "What is reinforcement learning?",
+    "original_answer": "Learning by interacting with an environment to maximize reward.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a robotics lab, a researcher is training a robotic arm to learn how to pick and place objects through trial and error, receiving rewards for successful placements. What type of machine learning approach is being utilized in this scenario?",
+      "A robotics company is developing an autonomous robot that can navigate a warehouse and learn to avoid obstacles based on the rewards it receives for reaching certain checkpoints. What type of learning enables the robot to improve its navigation over time?",
+      "To improve the efficiency of a robotic assembly line, engineers are using a type of learning where the robot learns to optimize its actions based on rewards received for completing tasks correctly. What is the term for this learning process?",
+      "In a robotics competition, teams are using a type of learning that allows their robots to learn from their environment and adapt to new situations by receiving rewards for achieving certain goals. What type of learning are these robots utilizing?",
+      "A robotic vacuum cleaner is using a type of learning that enables it to navigate a room and learn the most efficient cleaning path based on rewards received for covering the most area. What is the name of this learning approach?"
+    ],
+    "difficulty": "hard",
+    "type": "conceptual"
+  },
+  {
+    "core_id": "CORE040",
+    "original_stem": "State the second law of thermodynamics.",
+    "original_answer": "The entropy of an isolated system always increases over time.",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hotel's commercial kitchen, the head chef needs to understand the fundamental principles governing the efficiency of their refrigeration systems. What thermodynamic principle explains why it's impossible for the kitchen's refrigerator to transfer heat from a colder area to a hotter area without external work input?",
+      "A hospitality management student is tasked with designing an eco-friendly resort. To minimize the resort's carbon footprint, the student must comprehend the thermodynamic limitations of energy conversion. What law of thermodynamics dictates the direction of spontaneous heat transfer and the concept of entropy in the resort's energy systems?",
+      "A restaurant owner is considering investing in a new, high-efficiency HVAC system. To make an informed decision, the owner needs to understand the underlying thermodynamic principles that govern the system's performance. What law of thermodynamics relates to the decrease in energy quality during energy transfer and conversion in the HVAC system?",
+      "In a large banquet hall, the event coordinator must ensure that the air conditioning and heating systems operate efficiently to maintain a comfortable temperature for guests. What thermodynamic principle explains why the hall's HVAC system cannot achieve 100% efficiency in converting energy from one form to another?",
+      "A luxury hotel is developing a sustainable energy strategy, focusing on reducing energy waste and promoting eco-friendly practices. To optimize their energy management, the hotel's engineering team must apply the principles of thermodynamics. What law of thermodynamics states that the total entropy of an isolated system will always increase over time, affecting the hotel's energy efficiency and environmental impact?"
+    ],
+    "difficulty": "hard",
+    "type": "conceptual"
+  }
+]
