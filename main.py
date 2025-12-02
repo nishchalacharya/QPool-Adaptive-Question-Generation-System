@@ -13,7 +13,7 @@ def save_generated(data, output_path):
         json.dump(data, f, indent=2, ensure_ascii=False)
 
 def generate_questions(template_file, output_file):
-    templates = load_templates(template_file)
+    templates = load_templates(template_file)[:15]
     generated = []
 
     for t in templates:
@@ -50,4 +50,4 @@ def generate_questions(template_file, output_file):
     print(f" Generated {len(generated)} questions and saved to {output_file}")
 
 if __name__ == "__main__":
-    generate_questions("./data/core.json", "outputs/generated_questions.json")
+    generate_questions("./data/core.json", "outputs/template_based/generated_core_questions.json")

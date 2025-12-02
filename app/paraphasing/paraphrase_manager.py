@@ -22,7 +22,7 @@ def paraphrase_all_questions(core_path, output_path, n_variants=5):
     3. Save results
     """
     # Load questions
-    core_questions = load_core_questions(core_path)
+    core_questions = load_core_questions(core_path)[:20]
     paraphrased_dataset = []
 
     print(f"Starting paraphrasing for {len(core_questions)} questions...")
@@ -32,26 +32,26 @@ def paraphrase_all_questions(core_path, output_path, n_variants=5):
         print(f"Processing {i+1}/{len(core_questions)}: {q['core_id']}")
         
         # Get complexity level
-        complexity = map_difficulty_to_complexity(q['difficulty'])
+        # complexity = map_difficulty_to_complexity(q['difficulty'])
         
         # Generate paraphrases
         paraphrases = generate_paraphrases_gemini(
-            q["stem"],
+            q["original_stem"],
             n_variants=n_variants,
             tone="neutral",
-            complexity=complexity
+            complexity="moderate"
         )
 
         # Build result
         result = {
             "core_id": q["core_id"],
-            "original_stem": q["stem"],
+            "original_stem": q["original_stem"],
             "original_answer": q.get("answer", q.get("answer_formula", "")),
             "paraphrased_versions": paraphrases,
-            "difficulty": q["difficulty"],
+            "difficulty": q.get("difficulty", "medium"),
             "type": q["type"],
             "concept_tag": q["concept_tag"],
-            "quality_metrics": evaluate_paraphrase_quality(q["stem"], paraphrases)
+            "quality_metrics": evaluate_paraphrase_quality(q["original_stem"], paraphrases)
         }
         
         paraphrased_dataset.append(result)
@@ -66,7 +66,7 @@ def paraphrase_all_questions(core_path, output_path, n_variants=5):
 if __name__ == "__main__":
     
     paraphrase_all_questions(
-        core_path="../../data/final_check.json", #input path for core questions to generate paraphrases
-        output_path="../../data/final_questions_gemini.json", #output path for paraphrased questions
+        core_path="../../data/scraped_data/final1_questions_data.json", #input path for core questions to generate paraphrases
+        output_path="../../outputs/paraphrasing_based/scraped_questions_gemini.json", #output path for paraphrased questions
         n_variants=5
     )

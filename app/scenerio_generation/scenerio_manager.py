@@ -14,7 +14,7 @@ def save_scenerio_questions(output_path,data):
         
 
 def generate_scenerio_for_all_questions(core_path,output_path,n_variants=5):
-    core_questions=load_core_questions(core_path)
+    core_questions=load_core_questions(core_path)[20:30]
     scenerio_all_questions=[]
     
     print(f"Starting scenerio generation for {len(core_questions)}questions...")
@@ -43,7 +43,7 @@ if __name__ == "__main__":
     
     generate_scenerio_for_all_questions(
         core_path="../../data/scraped_data/final1_questions_data.json", #input path for core questions to generate scenerios based questions
-        output_path="../../outputs/scraped_data_ans.json", # output path for paraphrased questions 
+        output_path="../../outputs/scraped_data_ans1.json", # output path for paraphrased questions 
         n_variants=5
     )    
         
