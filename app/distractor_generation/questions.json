@@ -1,0 +1,42 @@
+[
+  {
+    "core_id": "DL001",
+    "stem": "What is the difference between a perceptron and a multilayer perceptron (MLP)?",
+    "answer": "A perceptron is a single-layer neural network that can only handle linearly separable data, while an MLP has multiple layers and can learn complex, non-linear relationships.",
+    "type": "theoretical",
+    "difficulty": "easy",
+    "concept_tag": "architecture_basics"
+  },
+  {
+    "core_id": "DL002",
+    "stem": "Why is the ReLU activation function preferred over sigmoid in deep neural networks?",
+    "answer": "ReLU helps mitigate the vanishing gradient problem and allows faster training, while sigmoid suffers from saturation for large positive or negative inputs.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "activation_functions"
+  },
+  {
+    "core_id": "DL003",
+    "stem": "Compute the number of parameters in a fully connected layer with 64 input neurons and 32 output neurons (excluding biases).",
+    "answer": "2048",
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "parameters_calculation"
+  },
+  {
+    "core_id": "DL004",
+    "stem": "What is the primary purpose of dropout in neural networks?",
+    "answer": "Dropout is a regularization technique that randomly drops neurons during training to prevent overfitting and encourage robust feature learning.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "regularization"
+  },
+  {
+    "core_id": "DL005",
+    "stem": "Calculate the output size after applying a 3x3 convolution with stride 1 and padding 1 to a 32x32 input image.",
+    "answer": "32",
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "convolution"
+  }
+]

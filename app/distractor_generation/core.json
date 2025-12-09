@@ -1,0 +1,122 @@
+[
+  {
+    "core_id": "HC001",
+    "stem": "What is the time complexity of quicksort in the average case?",
+    "answer": "O(n log n)",
+    "type": "theoretical",
+    "difficulty": "medium",
+    "concept_tag": "algorithms"
+  },
+  {
+    "core_id": "HC002",
+    "stem": "Calculate the number of parameters in a transformer layer with d_model=512, d_ff=2048, and 8 attention heads.",
+    "answer": "4206848",
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "transformer_architecture"
+  },
+  {
+    "core_id": "HC003",
+    "stem": "What is the fundamental difference between supervised and unsupervised learning?",
+    "answer": "Supervised learning uses labeled data with input-output pairs, while unsupervised learning finds patterns in unlabeled data without explicit outputs.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "ml_fundamentals"
+  },
+  {
+    "core_id": "HC004",
+    "stem": "Solve the integral: ∫(3x² + 2x + 1)dx from 0 to 5",
+    "answer": "155",
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "calculus"
+  },
+  {
+    "core_id": "HC005",
+    "stem": "What is the Schrödinger equation for a particle in a one-dimensional box?",
+    "answer": "(-ħ²/2m)(d²ψ/dx²) = Eψ",
+    "type": "theoretical",
+    "difficulty": "hard",
+    "concept_tag": "quantum_physics"
+  },
+  {
+    "core_id": "HC006",
+    "stem": "Calculate the eigenvalue of matrix [[2, 1], [1, 2]] corresponding to eigenvector [1, -1].",
+    "answer": "1",
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "linear_algebra"
+  },
+  {
+    "core_id": "HC007",
+    "stem": "Explain the backpropagation algorithm in neural networks.",
+    "answer": "Backpropagation calculates gradients of the loss function with respect to each weight using the chain rule, propagating errors backward from output to input layers.",
+    "type": "conceptual",
+    "difficulty": "hard",
+    "concept_tag": "neural_networks"
+  },
+  {
+    "core_id": "HC008",
+    "stem": "What is the entropy of a fair coin toss?",
+    "answer": "1",
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "information_theory"
+  },
+  {
+    "core_id": "HC009",
+    "stem": "Balance the nuclear reaction: ²³⁵U + n → ¹⁴¹Ba + ⁹²Kr + ?n",
+    "answer": "3n",
+    "type": "procedural",
+    "difficulty": "hard",
+    "concept_tag": "nuclear_chemistry"
+  },
+  {
+    "core_id": "HC010",
+    "stem": "Calculate the gradient of f(x,y) = x²y + sin(y) at point (2, π/2).",
+    "answer": "[2π, 4]",
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "multivariable_calculus"
+  },
+  {
+    "core_id": "HC011",
+    "stem": "What is the difference between L1 and L2 regularization?",
+    "answer": "L1 regularization adds absolute value of weights (Lasso), leading to sparse solutions, while L2 regularization adds squared weights (Ridge), shrinking weights uniformly.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "regularization"
+  },
+  {
+    "core_id": "HC012",
+    "stem": "Compute the Fourier transform of f(t) = e^(-t²/2).",
+    "answer": "√(2π)e^(-ω²/2)",
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "signal_processing"
+  },
+  {
+    "core_id": "HC013",
+    "stem": "What is the Halting Problem in computer science?",
+    "answer": "The Halting Problem states that no algorithm can determine whether an arbitrary computer program will finish running or continue forever.",
+    "type": "theoretical",
+    "difficulty": "hard",
+    "concept_tag": "computability"
+  },
+  {
+    "core_id": "HC014",
+    "stem": "Calculate the number of possible Sudoku puzzles.",
+    "answer": "6670903752021072936960",
+    "type": "mathematical",
+    "difficulty": "hard",
+    "concept_tag": "combinatorics"
+  },
+  {
+    "core_id": "HC015",
+    "stem": "What is the No-Free-Lunch theorem in machine learning?",
+    "answer": "The No-Free-Lunch theorem states that no single machine learning algorithm is universally better than all others across all possible problems.",
+    "type": "theoretical",
+    "difficulty": "hard",
+    "concept_tag": "ml_theory"
+  }
+]

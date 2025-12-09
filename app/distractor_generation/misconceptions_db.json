@@ -1,0 +1,27 @@
+{
+  "architecture_basics": [
+    "More layers always mean better performance",
+    "MLPs are always better than single-layer networks for all tasks",
+    "A perceptron can solve XOR problems"
+  ],
+  "activation_functions": [
+    "Sigmoid is always better than ReLU for deep networks",
+    "Tanh activation prevents vanishing gradients completely",
+    "ReLU cannot be used with gradient descent"
+  ],
+  "parameters_calculation": [
+    "Parameters = (input_units + 1) * output_units",
+    "Biases are not counted in parameter calculations",
+    "Parameters = input_units + output_units"
+  ],
+  "regularization": [
+    "Dropout randomly drops the same neurons for all training examples, so it's more like pruning the network than adding noise to the training process",
+    "Dropout is a regularization technique that drops neurons permanently, so the network becomes smaller and more efficient during training",
+    "Dropout only works for neural networks with a large number of layers, and has no effect on smaller networks"
+  ],
+  "convolution": [
+    "Convolution is a linear operation that can only be applied to linearly separable data",
+    "The size of the kernel in a convolutional layer determines the number of features that can be extracted from an image",
+    "Convolution is only used in image processing and has no applications in other fields like audio or signal processing"
+  ]
+}
