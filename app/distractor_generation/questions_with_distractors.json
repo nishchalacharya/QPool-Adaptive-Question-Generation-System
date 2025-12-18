@@ -1,0 +1,631 @@
+{
+  "questions": [
+    {
+      "core_id": "ML001",
+      "stem": "What does overfitting mean in machine learning?",
+      "answer": "The model learns noise and specific patterns in the training data, reducing generalization to unseen data.",
+      "type": "conceptual",
+      "difficulty": "easy",
+      "concept_tag": "overfitting",
+      "distractors": [
+        {
+          "text": "The model becomes too simple and fails to capture important patterns in the training data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing overfitting with underfitting, where the model is not complex enough",
+          "_sim": 0.5538461538461539
+        },
+        {
+          "text": "The model is not trained on enough data, resulting in poor performance on unseen data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misattributing the cause of poor generalization to insufficient training data rather than overfitting",
+          "_sim": 0.5549738219895288
+        },
+        {
+          "text": "The model performs well on the training data but is not suitable for the specific task or problem it is being applied to",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing overfitting with a model being inappropriate for a task, rather than its failure to generalize",
+          "_sim": 0.415929203539823
+        },
+        {
+          "text": "The model is too complex and requires too many computational resources to train",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "focusing on the model's complexity as a resource issue rather than its impact on generalization",
+          "_sim": 0.32432432432432434
+        }
+      ]
+    },
+    {
+      "core_id": "ML002",
+      "stem": "What happens when a model has high bias?",
+      "answer": "The model is too simple and underfits the data.",
+      "type": "conceptual",
+      "difficulty": "easy",
+      "concept_tag": "bias_variance_tradeoff",
+      "distractors": [
+        {
+          "text": "The model's performance improves with more data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding the relationship between model complexity and data size, where high bias means the model fails to capture the underlying pattern regardless of data size",
+          "_sim": 0.5531914893617021
+        },
+        {
+          "text": "The model generalizes well to new, unseen data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "mistaking underfitting for good generalization, when in fact high bias leads to poor fit on both training and test data",
+          "_sim": 0.5806451612903226
+        },
+        {
+          "text": "The model's error is due to random fluctuations in the data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "attributing the error to variability (variance) rather than the model's simplicity (bias), which is the actual cause of underfitting",
+          "_sim": 0.5849056603773585
+        }
+      ]
+    },
+    {
+      "core_id": "ML003",
+      "stem": "Why is feature scaling important for gradient-based optimization algorithms?",
+      "answer": "It ensures faster and more stable convergence by keeping feature magnitudes comparable.",
+      "type": "conceptual",
+      "difficulty": "medium",
+      "concept_tag": "feature_scaling",
+      "distractors": [
+        {
+          "text": "It reduces the impact of outliers by rescaling features to a common range",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misconception that feature scaling primarily addresses outlier issues rather than convergence in gradient-based optimization",
+          "_sim": 0.4875
+        },
+        {
+          "text": "It improves model interpretability by making feature coefficients directly comparable",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "partial truth that while feature scaling can aid in interpretability, it's primarily aimed at enhancing optimization algorithm performance, not directly improving interpretability",
+          "_sim": 0.5348837209302325
+        },
+        {
+          "text": "It eliminates the need for regularization techniques in model training",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misconception that feature scaling can replace regularization, when in fact, they serve distinct purposes in the training process",
+          "_sim": 0.35668789808917195
+        },
+        {
+          "text": "It allows the use of different optimization algorithms for different features",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding that feature scaling enables the use of various optimization algorithms per feature, rather than facilitating a single algorithm's performance across all features",
+          "_sim": 0.3170731707317073
+        }
+      ]
+    },
+    {
+      "core_id": "DL001",
+      "stem": "Why does the vanishing gradient problem occur in deep neural networks?",
+      "answer": "Gradients shrink exponentially as they are backpropagated through many layers.",
+      "type": "conceptual",
+      "difficulty": "medium",
+      "concept_tag": "vanishing_gradient",
+      "distractors": [
+        {
+          "text": "Deep neural networks suffer from the vanishing gradient problem due to the use of stochastic gradient descent optimizers",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misattribution of the vanishing gradient problem to the choice of optimizer, rather than the inherent issue of gradient shrinkage during backpropagation",
+          "_sim": 0.29292929292929293
+        },
+        {
+          "text": "The vanishing gradient problem occurs because the activation functions used in deep neural networks are not differentiable",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misconception that non-differentiable activation functions cause the vanishing gradient problem, rather than the repeated multiplication of gradients during backpropagation",
+          "_sim": 0.26
+        },
+        {
+          "text": "The vanishing gradient problem is a result of using too few layers in deep neural networks, which prevents the network from learning complex representations",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misconception that having too few layers, rather than too many, is the cause of the vanishing gradient problem, demonstrating a lack of understanding of how depth affects gradient backpropagation",
+          "_sim": 0.20512820512820512
+        },
+        {
+          "text": "The vanishing gradient problem arises from the lack of regularization in deep neural networks, causing gradients to become too small",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusion between regularization techniques and the vanishing gradient problem, with the misconception that a lack of regularization directly causes the issue",
+          "_sim": 0.13333333333333333
+        }
+      ]
+    },
+    {
+      "core_id": "DL002",
+      "stem": "Why is the ReLU activation function preferred over sigmoid in deep neural networks?",
+      "answer": "ReLU reduces the vanishing gradient problem and allows faster training.",
+      "type": "conceptual",
+      "difficulty": "medium",
+      "concept_tag": "activation_functions",
+      "distractors": [
+        {
+          "text": "ReLU is used because it can handle negative inputs better than sigmoid",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "partial truth about handling negative inputs, but missing the key issue of vanishing gradients",
+          "_sim": 0.3829787234042553
+        },
+        {
+          "text": "ReLU is preferred because it is more computationally expensive than sigmoid, which makes the model more robust",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misconception that computational complexity directly relates to model robustness",
+          "_sim": 0.26519337016574585
+        },
+        {
+          "text": "ReLU is chosen for its ability to output a continuous range of values like sigmoid",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misconception about the output range of ReLU and sigmoid, and how this relates to their preference in deep neural networks",
+          "_sim": 0.24836601307189543
+        },
+        {
+          "text": "ReLU is preferred over sigmoid due to its ability to introduce non-linearity without saturating",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding of how non-linearity and saturation relate to the choice of activation function, not addressing the vanishing gradient issue",
+          "_sim": 0.2289156626506024
+        }
+      ]
+    },
+    {
+      "core_id": "DL003",
+      "stem": "What is the primary purpose of batch normalization in neural networks?",
+      "answer": "To stabilize and accelerate training by normalizing layer inputs.",
+      "type": "conceptual",
+      "difficulty": "medium",
+      "concept_tag": "batch_normalization",
+      "distractors": [
+        {
+          "text": "To reduce overfitting by adding noise to the input data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing batch normalization with regularization techniques",
+          "_sim": 0.48333333333333334
+        },
+        {
+          "text": "To increase the capacity of the neural network by adding more layers",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding the purpose of batch normalization as related to network architecture",
+          "_sim": 0.43609022556390975
+        },
+        {
+          "text": "To improve the interpretability of the model by providing feature importance",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing batch normalization with feature selection or importance methods",
+          "_sim": 0.3971631205673759
+        },
+        {
+          "text": "To implement a form of dropout regularization within the layers",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "mistaking batch normalization for another form of regularization technique",
+          "_sim": 0.390625
+        }
+      ]
+    },
+    {
+      "core_id": "ALGO001",
+      "stem": "What is the time complexity of binary search on a sorted array?",
+      "answer": "O(log n)",
+      "type": "conceptual",
+      "difficulty": "easy",
+      "concept_tag": "binary_search",
+      "distractors": [
+        {
+          "text": "O(1)",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding that binary search can always find the target in constant time",
+          "_sim": 0.5
+        },
+        {
+          "text": "O(n^2)",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "incorrectly assuming binary search has a quadratic time complexity similar to some other algorithms",
+          "_sim": 0.5714285714285714
+        },
+        {
+          "text": "O(n)",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misconception that binary search checks each element in the array sequentially",
+          "_sim": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "core_id": "ALGO002",
+      "stem": "What is the average-case time complexity of a lookup operation in a hash table?",
+      "answer": "O(1)",
+      "type": "conceptual",
+      "difficulty": "easy",
+      "concept_tag": "hash_table",
+      "distractors": [
+        {
+          "text": "O(log n)",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing hash tables with other data structures like binary search trees, which have logarithmic search times",
+          "_sim": 0.5
+        },
+        {
+          "text": "O(n log n)",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misapplying the time complexity of sorting algorithms to hash table operations",
+          "_sim": 0.42857142857142855
+        },
+        {
+          "text": "O(n^2)",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "overestimating the time complexity due to a misunderstanding of how hash collisions are handled",
+          "_sim": 0.6
+        },
+        {
+          "text": "O(n)",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "assuming the worst-case scenario where all keys hash to the same index, leading to a linear search",
+          "_sim": 0.75
+        }
+      ]
+    },
+    {
+      "core_id": "ALGO003",
+      "stem": "Which graph traversal algorithm guarantees the shortest path in an unweighted graph?",
+      "answer": "Breadth-First Search (BFS)",
+      "type": "conceptual",
+      "difficulty": "medium",
+      "concept_tag": "graph_traversal",
+      "distractors": [
+        {
+          "text": "Dijkstra's Algorithm",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misapplying Dijkstra's Algorithm, which is used for weighted graphs, to unweighted graphs, not recognizing BFS as the appropriate choice",
+          "_sim": 0.2608695652173913
+        },
+        {
+          "text": "Topological Sort",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "mistaking Topological Sort, which is used for ordering in directed acyclic graphs, with finding the shortest path in unweighted graphs",
+          "_sim": 0.23809523809523808
+        },
+        {
+          "text": "Depth-First Search (DFS)",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing DFS with BFS due to their similarities in graph traversal, but not understanding the difference in path exploration",
+          "_sim": 0.84
+        },
+        {
+          "text": "Floyd-Warshall Algorithm",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "incorrectly applying Floyd-Warshall, which finds shortest paths in weighted graphs with positive or negative edge weights, to the context of unweighted graphs",
+          "_sim": 0.16
+        }
+      ]
+    },
+    {
+      "core_id": "MATH001",
+      "stem": "What determines the step size taken during gradient descent optimization?",
+      "answer": "The learning rate.",
+      "type": "conceptual",
+      "difficulty": "easy",
+      "concept_tag": "gradient_descent",
+      "distractors": [
+        {
+          "text": "The number of features in the dataset",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing the step size in gradient descent with the complexity of the dataset",
+          "_sim": 0.4727272727272727
+        },
+        {
+          "text": "The gradient itself",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding the role of the gradient in determining the direction of the update, not the size",
+          "_sim": 0.43243243243243246
+        },
+        {
+          "text": "The optimization algorithm used",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "incorrectly attributing the step size to the type of optimization algorithm rather than its parameters",
+          "_sim": 0.32653061224489793
+        },
+        {
+          "text": "The magnitude of the loss function",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "mistaking the step size with the magnitude of the loss, which influences the gradient but not directly the step size",
+          "_sim": 0.2692307692307692
+        }
+      ]
+    },
+    {
+      "core_id": "MATH002",
+      "stem": "Why are eigenvectors important in Principal Component Analysis (PCA)?",
+      "answer": "They represent directions of maximum variance in the data.",
+      "type": "conceptual",
+      "difficulty": "medium",
+      "concept_tag": "pca",
+      "distractors": [
+        {
+          "text": "They are used to determine the optimal number of principal components to retain in the analysis.",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "This option reflects a partial truth but misapplies the role of eigenvectors, which are indeed crucial in PCA but for representing directions of variance, not directly for deciding the number of components to retain.",
+          "_sim": 0.4675324675324675
+        },
+        {
+          "text": "They represent the average values of the features in the dataset.",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "This option is based on a misconception that eigenvectors are related to mean values rather than directions of variance, indicating a lack of understanding of the concept of eigenvectors in PCA.",
+          "_sim": 0.5691056910569106
+        },
+        {
+          "text": "They are a type of clustering algorithm used to group similar data points.",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "This option demonstrates a misunderstanding of PCA as a method for clustering rather than dimensionality reduction, and eigenvectors as a tool for grouping data points rather than representing variance.",
+          "_sim": 0.42424242424242425
+        },
+        {
+          "text": "They are used to reduce the dimensionality of the data by removing features with low variance.",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "This option reflects a misunderstanding of the role of eigenvectors in PCA, confusing their purpose with that of feature selection or dimensionality reduction techniques.",
+          "_sim": 0.2894736842105263
+        }
+      ]
+    },
+    {
+      "core_id": "MATH003",
+      "stem": "What is the dot product of vectors [1, 2] and [3, 4]?",
+      "answer": "11",
+      "type": "mathematical",
+      "difficulty": "easy",
+      "concept_tag": "vector_operations",
+      "distractors": [
+        {
+          "text": "12",
+          "type": "numeric_error",
+          "source": "numeric_variation",
+          "rationale": "Modified from 11",
+          "_sim": 0.5
+        },
+        {
+          "text": "10",
+          "type": "numeric_error",
+          "source": "numeric_variation",
+          "rationale": "Modified from 11",
+          "_sim": 0.5
+        }
+      ]
+    },
+    {
+      "core_id": "STAT001",
+      "stem": "Why is the median preferred over the mean for skewed data distributions?",
+      "answer": "The median is less affected by outliers.",
+      "type": "conceptual",
+      "difficulty": "easy",
+      "concept_tag": "descriptive_statistics",
+      "distractors": [
+        {
+          "text": "The median is preferred because it is always closer to the mode, which is the most common value in the dataset",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding of the relationship between measures of central tendency, particularly the median and mode",
+          "_sim": 0.3466666666666667
+        },
+        {
+          "text": "The median is more appropriate for skewed data because it can handle non-numeric data, making it more versatile",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "incorrect assumption that the median's applicability to non-numeric data is relevant to its preference over the mean in skewed distributions",
+          "_sim": 0.3443708609271523
+        },
+        {
+          "text": "The mean is too difficult to calculate for skewed data, so the median is used instead",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusion between the computational complexity of mean and median calculations and the impact of skewness",
+          "_sim": 0.32
+        },
+        {
+          "text": "The median is a better representation of the data because it is always the middle value, which is more intuitive",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misconception that the median's value is more important than its resistance to outliers",
+          "_sim": 0.27631578947368424
+        }
+      ]
+    },
+    {
+      "core_id": "STAT002",
+      "stem": "Approximately what percentage of data lies within one standard deviation of the mean in a normal distribution?",
+      "answer": "Approximately 68%.",
+      "type": "mathematical",
+      "difficulty": "easy",
+      "concept_tag": "normal_distribution",
+      "distractors": []
+    },
+    {
+      "core_id": "STAT003",
+      "stem": "What does correlation between two variables imply?",
+      "answer": "A statistical relationship that does not necessarily indicate causation.",
+      "type": "conceptual",
+      "difficulty": "easy",
+      "concept_tag": "correlation_causation",
+      "distractors": [
+        {
+          "text": "A cause-and-effect relationship where one variable directly influences the other",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "Misconception that correlation implies direct causation",
+          "_sim": 0.4868421052631579
+        },
+        {
+          "text": "That the relationship between the variables is always linear",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "Misunderstanding that correlation only applies to linear relationships",
+          "_sim": 0.48484848484848486
+        },
+        {
+          "text": "A guarantee that one variable will always increase when the other increases",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "Misunderstanding of correlation as a guarantee of consistent directional change",
+          "_sim": 0.38095238095238093
+        },
+        {
+          "text": "That one variable is the sole predictor of the other variable",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "Misconception that correlation means one variable is the only factor influencing the other",
+          "_sim": 0.3157894736842105
+        }
+      ]
+    },
+    {
+      "core_id": "ADV001",
+      "stem": "Why are deep neural networks preferred in practice despite the Universal Approximation Theorem?",
+      "answer": "They represent complex functions more efficiently through hierarchical feature learning.",
+      "type": "theoretical",
+      "difficulty": "hard",
+      "concept_tag": "universal_approximation_theorem",
+      "distractors": [
+        {
+          "text": "Deep neural networks are preferred due to their ability to directly implement the mathematical formulation of the Universal Approximation Theorem",
+          "type": "theoretical",
+          "source": "llm",
+          "rationale": "believing the Universal Approximation Theorem provides a direct blueprint for constructing deep neural networks",
+          "_sim": 0.3090128755364807
+        },
+        {
+          "text": "They can approximate any function with a single hidden layer, making them simpler than other models",
+          "type": "theoretical",
+          "source": "llm",
+          "rationale": "misunderstanding the implications of the Universal Approximation Theorem, thinking it dictates the use of a single hidden layer",
+          "_sim": 0.2994652406417112
+        },
+        {
+          "text": "Deep neural networks are preferred because they are guaranteed to find the global minimum during training",
+          "type": "theoretical",
+          "source": "llm",
+          "rationale": "confusing the ability to approximate functions with the optimization process during training",
+          "_sim": 0.25906735751295334
+        },
+        {
+          "text": "The Universal Approximation Theorem proves that deep neural networks are the only type of model that can approximate complex functions",
+          "type": "theoretical",
+          "source": "llm",
+          "rationale": "misinterpreting the theorem to mean that only deep neural networks can approximate complex functions",
+          "_sim": 0.25225225225225223
+        }
+      ]
+    },
+    {
+      "core_id": "ADV002",
+      "stem": "How does L2 regularization help reduce overfitting in machine learning models?",
+      "answer": "By penalizing large weights, encouraging simpler models.",
+      "type": "conceptual",
+      "difficulty": "medium",
+      "concept_tag": "regularization",
+      "distractors": [
+        {
+          "text": "By adding more features to the model",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "mistaking the role of regularization with that of feature engineering",
+          "_sim": 0.4782608695652174
+        },
+        {
+          "text": "By allowing the model to fit the noise in the training data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "believing regularization has the opposite effect, promoting overfitting to noise rather than preventing it",
+          "_sim": 0.3130434782608696
+        },
+        {
+          "text": "By preventing the model from learning from the training data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing the effect of regularization with that of completely stopping the learning process",
+          "_sim": 0.3103448275862069
+        },
+        {
+          "text": "By increasing the model's capacity to fit complex data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding the purpose of regularization, thinking it adds complexity rather than reduces it",
+          "_sim": 0.3090909090909091
+        }
+      ]
+    },
+    {
+      "core_id": "ADV003",
+      "stem": "Why is accuracy an unreliable metric for highly imbalanced classification datasets?",
+      "answer": "High accuracy can be achieved by predicting only the majority class.",
+      "type": "conceptual",
+      "difficulty": "medium",
+      "concept_tag": "class_imbalance",
+      "distractors": [
+        {
+          "text": "Accuracy is unreliable because it is sensitive to outliers in the data",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing class imbalance with outlier sensitivity",
+          "_sim": 0.43478260869565216
+        },
+        {
+          "text": "Accuracy is not a suitable metric for imbalanced datasets because it does not account for the cost of different types of errors",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misunderstanding the reason accuracy is unreliable in imbalanced datasets, relating it to error costs rather than the majority class issue",
+          "_sim": 0.3384615384615385
+        },
+        {
+          "text": "Class imbalance affects the model's ability to generalize, making accuracy an unreliable metric",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "confusing the impact of class imbalance on model performance with its effect on accuracy as a metric",
+          "_sim": 0.294478527607362
+        },
+        {
+          "text": "Highly imbalanced datasets are inherently noisy, which affects accuracy metrics",
+          "type": "conceptual",
+          "source": "llm",
+          "rationale": "misattributing the issue of class imbalance to data quality",
+          "_sim": 0.2585034013605442
+        }
+      ]
+    }
+  ]
+}

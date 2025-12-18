@@ -1,42 +1,146 @@
 [
   {
-    "core_id": "DL001",
-    "stem": "What is the difference between a perceptron and a multilayer perceptron (MLP)?",
-    "answer": "A perceptron is a single-layer neural network that can only handle linearly separable data, while an MLP has multiple layers and can learn complex, non-linear relationships.",
-    "type": "theoretical",
+    "core_id": "ML001",
+    "stem": "What does overfitting mean in machine learning?",
+    "answer": "The model learns noise and specific patterns in the training data, reducing generalization to unseen data.",
+    "type": "conceptual",
     "difficulty": "easy",
-    "concept_tag": "architecture_basics"
+    "concept_tag": "overfitting"
+  },
+  {
+    "core_id": "ML002",
+    "stem": "What happens when a model has high bias?",
+    "answer": "The model is too simple and underfits the data.",
+    "type": "conceptual",
+    "difficulty": "easy",
+    "concept_tag": "bias_variance_tradeoff"
+  },
+  {
+    "core_id": "ML003",
+    "stem": "Why is feature scaling important for gradient-based optimization algorithms?",
+    "answer": "It ensures faster and more stable convergence by keeping feature magnitudes comparable.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "feature_scaling"
+  },
+  {
+    "core_id": "DL001",
+    "stem": "Why does the vanishing gradient problem occur in deep neural networks?",
+    "answer": "Gradients shrink exponentially as they are backpropagated through many layers.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "vanishing_gradient"
   },
   {
     "core_id": "DL002",
     "stem": "Why is the ReLU activation function preferred over sigmoid in deep neural networks?",
-    "answer": "ReLU helps mitigate the vanishing gradient problem and allows faster training, while sigmoid suffers from saturation for large positive or negative inputs.",
+    "answer": "ReLU reduces the vanishing gradient problem and allows faster training.",
     "type": "conceptual",
     "difficulty": "medium",
     "concept_tag": "activation_functions"
   },
   {
     "core_id": "DL003",
-    "stem": "Compute the number of parameters in a fully connected layer with 64 input neurons and 32 output neurons (excluding biases).",
-    "answer": "2048",
-    "type": "mathematical",
+    "stem": "What is the primary purpose of batch normalization in neural networks?",
+    "answer": "To stabilize and accelerate training by normalizing layer inputs.",
+    "type": "conceptual",
     "difficulty": "medium",
-    "concept_tag": "parameters_calculation"
+    "concept_tag": "batch_normalization"
   },
   {
-    "core_id": "DL004",
-    "stem": "What is the primary purpose of dropout in neural networks?",
-    "answer": "Dropout is a regularization technique that randomly drops neurons during training to prevent overfitting and encourage robust feature learning.",
+    "core_id": "ALGO001",
+    "stem": "What is the time complexity of binary search on a sorted array?",
+    "answer": "O(log n)",
+    "type": "conceptual",
+    "difficulty": "easy",
+    "concept_tag": "binary_search"
+  },
+  {
+    "core_id": "ALGO002",
+    "stem": "What is the average-case time complexity of a lookup operation in a hash table?",
+    "answer": "O(1)",
+    "type": "conceptual",
+    "difficulty": "easy",
+    "concept_tag": "hash_table"
+  },
+  {
+    "core_id": "ALGO003",
+    "stem": "Which graph traversal algorithm guarantees the shortest path in an unweighted graph?",
+    "answer": "Breadth-First Search (BFS)",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "graph_traversal"
+  },
+  {
+    "core_id": "MATH001",
+    "stem": "What determines the step size taken during gradient descent optimization?",
+    "answer": "The learning rate.",
+    "type": "conceptual",
+    "difficulty": "easy",
+    "concept_tag": "gradient_descent"
+  },
+  {
+    "core_id": "MATH002",
+    "stem": "Why are eigenvectors important in Principal Component Analysis (PCA)?",
+    "answer": "They represent directions of maximum variance in the data.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "pca"
+  },
+  {
+    "core_id": "MATH003",
+    "stem": "What is the dot product of vectors [1, 2] and [3, 4]?",
+    "answer": "11",
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "vector_operations"
+  },
+  {
+    "core_id": "STAT001",
+    "stem": "Why is the median preferred over the mean for skewed data distributions?",
+    "answer": "The median is less affected by outliers.",
+    "type": "conceptual",
+    "difficulty": "easy",
+    "concept_tag": "descriptive_statistics"
+  },
+  {
+    "core_id": "STAT002",
+    "stem": "Approximately what percentage of data lies within one standard deviation of the mean in a normal distribution?",
+    "answer": "Approximately 68%.",
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "normal_distribution"
+  },
+  {
+    "core_id": "STAT003",
+    "stem": "What does correlation between two variables imply?",
+    "answer": "A statistical relationship that does not necessarily indicate causation.",
+    "type": "conceptual",
+    "difficulty": "easy",
+    "concept_tag": "correlation_causation"
+  },
+  {
+    "core_id": "ADV001",
+    "stem": "Why are deep neural networks preferred in practice despite the Universal Approximation Theorem?",
+    "answer": "They represent complex functions more efficiently through hierarchical feature learning.",
+    "type": "theoretical",
+    "difficulty": "hard",
+    "concept_tag": "universal_approximation_theorem"
+  },
+  {
+    "core_id": "ADV002",
+    "stem": "How does L2 regularization help reduce overfitting in machine learning models?",
+    "answer": "By penalizing large weights, encouraging simpler models.",
     "type": "conceptual",
     "difficulty": "medium",
     "concept_tag": "regularization"
   },
   {
-    "core_id": "DL005",
-    "stem": "Calculate the output size after applying a 3x3 convolution with stride 1 and padding 1 to a 32x32 input image.",
-    "answer": "32",
-    "type": "mathematical",
-    "difficulty": "easy",
-    "concept_tag": "convolution"
+    "core_id": "ADV003",
+    "stem": "Why is accuracy an unreliable metric for highly imbalanced classification datasets?",
+    "answer": "High accuracy can be achieved by predicting only the majority class.",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "class_imbalance"
   }
 ]

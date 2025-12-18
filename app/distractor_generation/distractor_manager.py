@@ -1,112 +1,139 @@
 # distractor_manager.py
-from typing import List, Dict, Optional
-import random
+import re
+from typing import List, Dict
 from config import Config
-from agents.misconception_agent import MisconceptionAgent
-from agents.logic_agent import LogicFlipAgent
 from agents.numeric_agent import NumericAgent
-from agents.similarity_agent import SimilarityAgent
-from agents.validator import Validator
-from agents.llm_interface import LLMClient
-from utils import fill_template, select_random_variables
+from agents.llm_agent import LLMAgent
+from agents.hybrid_agent import HybridAgent
+from utils import text_similarity
+import logging
+
+logging.basicConfig(level=logging.INFO)
 
 class DistractorManager:
-    """Main orchestrator for distractor generation."""
+    """Main manager for distractor generation."""
     
-    def __init__(self, config: Optional[Config] = None):
-        self.config = config or Config()
+    def __init__(self, config: Config):
+        self.config = config
+        self.numeric_agent = NumericAgent()
+        self.llm_agent = LLMAgent(config) if config.USE_LLM else None
         
-        # Initialize LLM client
-        self.llm_client = LLMClient(self.config) if self.config.USE_LLM else None
-        
-        # Initialize agents
-        self.misconception_agent = MisconceptionAgent(
-            self.config.MISCONCEPTIONS_DB_PATH,
-            self.llm_client
-        ) if self.config.ENABLE_MISCONCEPTION_AGENT else None
-        
-        self.logic_agent = LogicFlipAgent() if self.config.ENABLE_LOGIC_AGENT else None
-        self.numeric_agent = NumericAgent() if self.config.ENABLE_NUMERIC_AGENT else None
-        self.similarity_agent = SimilarityAgent(self.llm_client) if self.config.ENABLE_SIMILARITY_AGENT else None
-        
-        # Initialize validator
-        self.validator = Validator(
-            min_similarity=self.config.MIN_SIMILARITY,
-            max_similarity=self.config.MAX_SIMILARITY
-        )
-    
-    def _get_correct_answer(self, question: Dict) -> str:
-        """Extract correct answer from question."""
-        if "answer" in question:
-            return question["answer"]
-        elif "answer_formula" in question and "variables" in question:
-            # Fill template with random variables
-            formula = question["answer_formula"]
-            variables = select_random_variables(question["variables"])
-            return str(fill_template(formula, variables))
-        return ""
-    
-    def _select_variables(self, question: Dict) -> Dict:
-        """Select variables for template filling."""
-        if "variables" in question:
-            return select_random_variables(question["variables"])
-        return {}
+        # Initialize hybrid agent with LLM agent
+        if config.USE_LLM and config.AGENT_TYPE == "hybrid":
+            self.hybrid_agent = HybridAgent(config, self.llm_agent)
+            logging.info("Hybrid agent initialized with LLM agent.")
+        else:
+            self.hybrid_agent = None
+            logging.info("Hybrid agent not initialized.")
+            
     
     def generate_distractors(self, question: Dict) -> List[Dict]:
-        """Generate distractors for a question."""
-        all_distractors = []
-        
-        # Get correct answer
-        correct_answer = self._get_correct_answer(question)
-        if not correct_answer:
-            return []
-        
-        # Get concept tag
+        """Generate distractors based on agent type."""
+        answer = question["answer"]
+        q_type = question["type"]
         concept_tag = question.get("concept_tag", "")
-        question_type = question.get("type", "").lower()
         
-        print(f"\nProcessing {question['core_id']} ({question_type}, {concept_tag})")
+        # Numeric questions use numeric agent
+        if q_type == "mathematical" and self._is_purely_numeric(answer):
+            logging.info("Using Numeric Agent for purely numeric answer.")
+            distractors = self.numeric_agent.generate(answer)
+            logging.info(f"Numeric agent generated {len(distractors)} distractors.")
+            return self._filter_distractors(distractors, answer)
         
-        # 1. Misconception Agent (for all question types)
-        if self.misconception_agent and concept_tag:
-            misconceptions = self.misconception_agent.generate(
-                concept_tag, correct_answer, n=3
+        # Choose agent based on configuration
+        if self.config.AGENT_TYPE == "llm" and self.llm_agent:
+            distractors = self.llm_agent.generate(
+                stem=question["stem"],
+                answer=answer,
+                q_type=q_type,
+                concept_tag=concept_tag
             )
-            all_distractors.extend(misconceptions)
-            print(f"  ✓ Misconceptions: {len(misconceptions)} generated")
+            logging.info(f"LLM agent generated {len(distractors)} distractors.")
         
-        # 2. Logic Agent (for theoretical/conceptual questions)
-        if self.logic_agent and question_type in ["theoretical", "conceptual"]:
-            logic_distractors = self.logic_agent.generate(correct_answer, n=2)
-            all_distractors.extend(logic_distractors)
-            print(f"  ✓ Logic flips: {len(logic_distractors)} generated")
-        
-        # 3. Numeric Agent (for mathematical questions)
-        if self.numeric_agent and question_type == "mathematical":
-            numeric_distractors = self.numeric_agent.generate(correct_answer, n=3)
-            all_distractors.extend(numeric_distractors)
-            print(f"  ✓ Numeric errors: {len(numeric_distractors)} generated")
-        
-        # 4. Similarity Agent (for all except mathematical)
-        if self.similarity_agent and question_type != "mathematical":
-            similarity_distractors = self.similarity_agent.generate(
-                correct_answer, 
-                n=2,
-                min_similarity=self.config.MIN_SIMILARITY,
-                max_similarity=self.config.MAX_SIMILARITY
+        elif self.config.AGENT_TYPE == "hybrid" and self.hybrid_agent:
+            distractors = self.hybrid_agent.generate(
+                stem=question["stem"],
+                answer=answer,
+                q_type=q_type,
+                concept_tag=concept_tag
             )
-            all_distractors.extend(similarity_distractors)
-            print(f"  ✓ Similarity: {len(similarity_distractors)} generated")
+            logging.info(f"Hybrid agent generated {len(distractors)} distractors.")
         
-        # 5. Validate and rank
-        if all_distractors:
-            print(f"  Total candidates: {len(all_distractors)}")
-            final_distractors = self.validator.filter_and_rank(
-                all_distractors, 
-                correct_answer,
-                max_distractors=self.config.MAX_DISTRACTORS
-            )
-            print(f"  Final selection: {len(final_distractors)} distractors")
-            return final_distractors
+        else:
+            # Fallback (shouldn't reach here for configured system)
+            distractors = []
         
-        return []
+        filtered = self._filter_distractors(distractors, answer)
+        return filtered[:self.config.MAX_DISTRACTORS_PER_QUESTION]
+    
+    # Rest of the methods remain the same...
+    def _is_purely_numeric(self, answer: str) -> bool:
+        """Check if answer is purely numeric."""
+        patterns = [
+            r'^[0-9]+$',                    # 7, 120
+            r'^[0-9]+\.[0-9]+$',           # 3.14, 0.5
+            r'^[0-9]+/[0-9]+$',            # 3/4, 1/2
+            r'^[0-9]+π$',                  # 25π
+            r'^π$',                        # π
+            r'^e$',                        # e
+        ]
+        
+        answer = answer.strip().lower()
+        for pattern in patterns:
+            if re.match(pattern, answer):
+                return True
+        return False
+    
+    def _filter_distractors(self, distractors: List[Dict], correct_answer: str) -> List[Dict]:
+        """Filter and validate distractors."""
+        valid = []
+        seen = set()
+        
+        for d in distractors:
+            if not isinstance(d, dict):
+                continue
+                
+            text = d.get("text", "")
+            if not isinstance(text, str):
+                continue
+                
+            text = text.strip()
+            if not text:
+                continue
+            
+            # Skip duplicates
+            key = text.lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            
+            # Skip if identical to correct answer
+            if key == correct_answer.lower().strip():
+                continue
+            
+            # Calculate similarity
+            similarity = text_similarity(text, correct_answer)
+            
+            # Apply similarity filters
+            if similarity < self.config.MIN_SIMILARITY:
+                continue
+            if similarity > self.config.MAX_SIMILARITY and d.get("type") != "numeric":
+                continue
+            
+            # Ensure all required fields
+            d["text"] = text
+            d["_sim"] = similarity
+            
+            if "type" not in d:
+                d["type"] = "generated"
+            if "source" not in d:
+                d["source"] = "unknown"
+            if "rationale" not in d:
+                d["rationale"] = "Generated distractor"
+            
+            valid.append(d)
+        
+        # Sort by similarity (medium similarity is best)
+        valid.sort(key=lambda x: abs(x["_sim"] - 0.5))
+        
+        return valid

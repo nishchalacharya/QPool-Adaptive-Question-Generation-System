@@ -1,122 +1,162 @@
 [
   {
-    "core_id": "HC001",
-    "stem": "What is the time complexity of quicksort in the average case?",
-    "answer": "O(n log n)",
+    "core_id": "TEST001",
+    "stem": "What is the time complexity of binary search in a sorted array?",
+    "answer": "O(log n)",
     "type": "theoretical",
     "difficulty": "medium",
     "concept_tag": "algorithms"
   },
   {
-    "core_id": "HC002",
-    "stem": "Calculate the number of parameters in a transformer layer with d_model=512, d_ff=2048, and 8 attention heads.",
-    "answer": "4206848",
-    "type": "mathematical",
-    "difficulty": "hard",
-    "concept_tag": "transformer_architecture"
+    "core_id": "TEST002",
+    "stem": "What does the 'ACID' acronym stand for in database transactions?",
+    "answer": "Atomicity, Consistency, Isolation, Durability",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "databases"
   },
   {
-    "core_id": "HC003",
-    "stem": "What is the fundamental difference between supervised and unsupervised learning?",
-    "answer": "Supervised learning uses labeled data with input-output pairs, while unsupervised learning finds patterns in unlabeled data without explicit outputs.",
+    "core_id": "TEST003",
+    "stem": "Calculate the derivative of f(x) = x³.",
+    "answer": "3x²",
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "calculus"
+  },
+  {
+    "core_id": "TEST004",
+    "stem": "Solve for x: 2x + 5 = 13",
+    "answer": "4",
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "algebra"
+  },
+  {
+    "core_id": "TEST005",
+    "stem": "What is the purpose of a validation set in machine learning?",
+    "answer": "To tune hyperparameters and prevent overfitting",
     "type": "conceptual",
     "difficulty": "medium",
     "concept_tag": "ml_fundamentals"
   },
   {
-    "core_id": "HC004",
-    "stem": "Solve the integral: ∫(3x² + 2x + 1)dx from 0 to 5",
-    "answer": "155",
+    "core_id": "TEST006",
+    "stem": "What is Newton's First Law of Motion?",
+    "answer": "An object at rest stays at rest, and an object in motion stays in motion unless acted upon by an external force",
+    "type": "theoretical",
+    "difficulty": "medium",
+    "concept_tag": "classical_mechanics"
+  },
+  {
+    "core_id": "TEST007",
+    "stem": "What is the pH of a neutral solution?",
+    "answer": "7",
+    "type": "theoretical",
+    "difficulty": "easy",
+    "concept_tag": "chemistry"
+  },
+  {
+    "core_id": "TEST008",
+    "stem": "Calculate the area of a circle with radius 5.",
+    "answer": "25π",
     "type": "mathematical",
-    "difficulty": "hard",
+    "difficulty": "medium",
+    "concept_tag": "geometry"
+  },
+  {
+    "core_id": "TEST009",
+    "stem": "What is the powerhouse of the cell?",
+    "answer": "Mitochondria",
+    "type": "conceptual",
+    "difficulty": "easy",
+    "concept_tag": "biology"
+  },
+  {
+    "core_id": "TEST010",
+    "stem": "What does a p-value less than 0.05 typically indicate?",
+    "answer": "The result is statistically significant",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "statistics"
+  },
+  {
+    "core_id": "TEST011",
+    "stem": "Calculate the integral ∫(2x)dx from 0 to 3",
+    "answer": "9",
+    "type": "mathematical",
+    "difficulty": "medium",
     "concept_tag": "calculus"
   },
   {
-    "core_id": "HC005",
-    "stem": "What is the Schrödinger equation for a particle in a one-dimensional box?",
-    "answer": "(-ħ²/2m)(d²ψ/dx²) = Eψ",
+    "core_id": "TEST012",
+    "stem": "What is the formula for kinetic energy?",
+    "answer": "KE = ½mv²",
+    "type": "theoretical",
+    "difficulty": "medium",
+    "concept_tag": "physics"
+  },
+  {
+    "core_id": "TEST013",
+    "stem": "What is Avogadro's number?",
+    "answer": "6.022 × 10²³",
+    "type": "theoretical",
+    "difficulty": "medium",
+    "concept_tag": "chemistry"
+  },
+  {
+    "core_id": "TEST014",
+    "stem": "Solve the quadratic equation: x² - 5x + 6 = 0",
+    "answer": "x = 2, 3",
+    "type": "mathematical",
+    "difficulty": "medium",
+    "concept_tag": "algebra"
+  },
+  {
+    "core_id": "TEST015",
+    "stem": "What is polymorphism in object-oriented programming?",
+    "answer": "The ability of different objects to respond to the same message in different ways",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "programming"
+  },
+  {
+    "core_id": "TEST016",
+    "stem": "Calculate the mean of the dataset [2, 4, 6, 8, 10]",
+    "answer": "6",
+    "type": "mathematical",
+    "difficulty": "easy",
+    "concept_tag": "statistics"
+  },
+  {
+    "core_id": "TEST017",
+    "stem": "What is the Heisenberg Uncertainty Principle?",
+    "answer": "It is impossible to simultaneously know both the exact position and exact momentum of a particle",
     "type": "theoretical",
     "difficulty": "hard",
     "concept_tag": "quantum_physics"
   },
   {
-    "core_id": "HC006",
-    "stem": "Calculate the eigenvalue of matrix [[2, 1], [1, 2]] corresponding to eigenvector [1, -1].",
-    "answer": "1",
-    "type": "mathematical",
-    "difficulty": "hard",
-    "concept_tag": "linear_algebra"
-  },
-  {
-    "core_id": "HC007",
-    "stem": "Explain the backpropagation algorithm in neural networks.",
-    "answer": "Backpropagation calculates gradients of the loss function with respect to each weight using the chain rule, propagating errors backward from output to input layers.",
-    "type": "conceptual",
-    "difficulty": "hard",
-    "concept_tag": "neural_networks"
-  },
-  {
-    "core_id": "HC008",
-    "stem": "What is the entropy of a fair coin toss?",
-    "answer": "1",
-    "type": "mathematical",
-    "difficulty": "medium",
-    "concept_tag": "information_theory"
-  },
-  {
-    "core_id": "HC009",
-    "stem": "Balance the nuclear reaction: ²³⁵U + n → ¹⁴¹Ba + ⁹²Kr + ?n",
-    "answer": "3n",
-    "type": "procedural",
-    "difficulty": "hard",
-    "concept_tag": "nuclear_chemistry"
-  },
-  {
-    "core_id": "HC010",
-    "stem": "Calculate the gradient of f(x,y) = x²y + sin(y) at point (2, π/2).",
-    "answer": "[2π, 4]",
-    "type": "mathematical",
-    "difficulty": "hard",
-    "concept_tag": "multivariable_calculus"
-  },
-  {
-    "core_id": "HC011",
-    "stem": "What is the difference between L1 and L2 regularization?",
-    "answer": "L1 regularization adds absolute value of weights (Lasso), leading to sparse solutions, while L2 regularization adds squared weights (Ridge), shrinking weights uniformly.",
+    "core_id": "TEST018",
+    "stem": "What is overfitting in machine learning?",
+    "answer": "When a model learns the training data too well, including noise, and performs poorly on new data",
     "type": "conceptual",
     "difficulty": "medium",
-    "concept_tag": "regularization"
+    "concept_tag": "machine_learning"
   },
   {
-    "core_id": "HC012",
-    "stem": "Compute the Fourier transform of f(t) = e^(-t²/2).",
-    "answer": "√(2π)e^(-ω²/2)",
+    "core_id": "TEST019",
+    "stem": "Calculate the factorial of 5",
+    "answer": "120",
     "type": "mathematical",
-    "difficulty": "hard",
-    "concept_tag": "signal_processing"
-  },
-  {
-    "core_id": "HC013",
-    "stem": "What is the Halting Problem in computer science?",
-    "answer": "The Halting Problem states that no algorithm can determine whether an arbitrary computer program will finish running or continue forever.",
-    "type": "theoretical",
-    "difficulty": "hard",
-    "concept_tag": "computability"
-  },
-  {
-    "core_id": "HC014",
-    "stem": "Calculate the number of possible Sudoku puzzles.",
-    "answer": "6670903752021072936960",
-    "type": "mathematical",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "concept_tag": "combinatorics"
   },
   {
-    "core_id": "HC015",
-    "stem": "What is the No-Free-Lunch theorem in machine learning?",
-    "answer": "The No-Free-Lunch theorem states that no single machine learning algorithm is universally better than all others across all possible problems.",
-    "type": "theoretical",
-    "difficulty": "hard",
-    "concept_tag": "ml_theory"
+    "core_id": "TEST020",
+    "stem": "What is the difference between TCP and UDP?",
+    "answer": "TCP is connection-oriented with guaranteed delivery, while UDP is connectionless without guaranteed delivery",
+    "type": "conceptual",
+    "difficulty": "medium",
+    "concept_tag": "networking"
   }
 ]

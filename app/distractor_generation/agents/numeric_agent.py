@@ -7,6 +7,9 @@ No formulas, no variables, no complexity.
 import random
 from typing import List, Dict
 
+import logging 
+logging.basicConfig(level=logging.INFO)
+
 class NumericAgent:
     def __init__(self):
         pass
@@ -81,5 +84,6 @@ class NumericAgent:
                 "source": "numeric_variation",
                 "rationale": f"Modified from {value}"
             })
+            logging.info(f"Generated numeric distractor: {text}")
         
         return distractors[:n]

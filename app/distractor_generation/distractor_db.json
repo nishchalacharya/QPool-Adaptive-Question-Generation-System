@@ -1,92 +1,14 @@
 {
   "architecture_basics": [
-    "A perceptron can solve XOR problems",
-    "MLPs are always better than single-layer networks for all tasks",
-    "More layers always mean better performance"
-  ],
-  "activation_functions": [
-    "Sigmoid is always better than ReLU for deep networks",
-    "ReLU cannot be used with gradient descent",
-    "Tanh activation prevents vanishing gradients completely"
-  ],
-  "parameters_calculation": [
-    "Parameters = input_units + output_units",
-    "Biases are not counted in parameter calculations",
-    "Parameters = (input_units + 1) * output_units"
-  ],
-  "algorithms": [
-    "O(n log n) is always faster than O(n) because log n is a constant factor",
-    "The 'log' in O(n log n) refers to the logarithm of the algorithm's running time, not the size of the input",
-    "Any algorithm with a recursive function call is automatically O(n log n) due to the recursive nature of the logarithmic function"
-  ],
-  "transformer_architecture": [
-    "The Transformer architecture is primarily designed for computer vision tasks and is not effective for natural language processing",
-    "The self-attention mechanism in Transformers is only useful when the input sequence is very long",
-    "The number of encoder and decoder layers in a Transformer model must always be equal to achieve optimal performance"
-  ],
-  "ml_fundamentals": [
-    "Supervised learning can get by with partially labeled data and still achieve good results",
-    "Unsupervised learning is only used for data visualization and not for making predictions",
-    "The amount of labeled data required for supervised learning is directly proportional to the complexity of the problem being solved"
-  ],
-  "calculus": [
-    "The number 155 is a prime number because it is a large number and doesn't seem to have any obvious factors",
-    "The number 155 is only divisible by 1 and itself, which makes it a special type of number",
-    "The number 155 can be simplified further into a smaller whole number because it seems like a big number and should be reducible"
-  ],
-  "quantum_physics": [
-    "The equation (-ħ²/2m)(d²ψ/dx²) = Eψ only applies to particles with zero spin",
-    "The value of ħ in the equation is dependent on the energy of the particle",
-    "The wave function ψ in the equation represents the probability of finding the particle at a specific location, rather than the probability density"
-  ],
-  "linear_algebra": [
-    "When a matrix is multiplied by its inverse, the result is always the identity matrix, regardless of the order of multiplication",
-    "A system of linear equations can only have a unique solution if the number of equations is greater than the number of variables",
-    "If the determinant of a matrix is zero, then all of the eigenvalues of the matrix must also be zero"
-  ],
-  "neural_networks": [
-    "Backpropagation calculates gradients of the loss function with respect to each weight using only the output layer's errors, without considering the intermediate layers",
-    "The chain rule in backpropagation is used to propagate errors forward from input to output layers, allowing the model to learn from its mistakes",
-    "Backpropagation updates the weights of the neural network directly, without the need for an optimization algorithm to adjust the weights based on the calculated gradients"
-  ],
-  "information_theory": [
-    "Information theory is only applicable to digital systems and has no relevance to analog signals",
-    "Entropy is a measure of the physical disorder of a system, rather than a measure of uncertainty or randomness",
-    "Data compression is always possible, regardless of the complexity or randomness of the data, as long as a sophisticated enough algorithm is used"
-  ],
-  "nuclear_chemistry": [
-    "Neutrons are not actually involved in nuclear reactions because they have no charge",
-    "The '3n' notation refers to three distinct types of neutrons that exist in nature",
-    "The number '3' in '3n' represents the atomic number of the neutron, which is a fundamental particle with its own unique properties"
-  ],
-  "multivariable_calculus": [
-    "The interval [2π, 4] only includes the integer values between 2π and 4, so it's equivalent to [6, 4] which is empty because 6 is greater than 4",
-    "The notation [2π, 4] means 2π is excluded from the interval but 4 is included, so it should be written as (2π, 4]",
-    "The value of π is irrelevant in the interval [2π, 4] because any multiple of π can be approximated to an integer, making the interval essentially [6, 4]"
-  ],
-  "regularization": [
-    "L1 regularization is always better than L2 regularization because it produces sparse solutions, which are more interpretable",
-    "The main difference between L1 and L2 regularization is that L1 is used for classification problems, while L2 is used for regression problems",
-    "The strength of the regularization term does not matter, as long as L1 or L2 regularization is used, the model will not overfit"
-  ],
-  "signal_processing": [
-    "The expression √(2π)e^(-ω²/2) is the Fourier transform of a constant function",
-    "The term e^(-ω²/2) represents a high-pass filter, allowing only high-frequency signals to pass through",
-    "The factor √(2π) is a scaling factor that depends on the sampling rate of the signal"
-  ],
-  "computability": [
-    "The Halting Problem only applies to very complex programs and doesn't affect simple ones",
-    "An algorithm can be written to solve the Halting Problem, but it would be very inefficient and take a long time to run",
-    "The Halting Problem can be overcome by using more advanced programming languages or hardware with increased computational power"
-  ],
-  "combinatorics": [
-    "The number 6670903752021072936960 represents the total number of possible permutations of a 20-letter alphabet, which is a fundamental principle in combinatorics",
-    "This large number is a result of a simple factorial calculation, such as 20! or 25!, and can be easily computed using basic arithmetic operations",
-    "The value 6670903752021072936960 is a universal combinatorial constant that appears in every counting problem, similar to how pi appears in geometry and trigonometry"
-  ],
-  "ml_theory": [
-    "The No-Free-Lunch theorem only applies to supervised learning algorithms and does not affect unsupervised or reinforcement learning methods",
-    "If a machine learning algorithm performs well on a specific problem, it will also perform well on all similar problems",
-    "The No-Free-Lunch theorem implies that all machine learning algorithms have the same average performance across all possible problems, so the choice of algorithm does not matter"
+    {
+      "text": "A perceptron can solve XOR problems without hidden layers",
+      "type": "misconception",
+      "rationale": "Students think perceptrons can solve non-linear problems"
+    },
+    {
+      "text": "MLPs are always better than single-layer perceptrons",
+      "type": "misconception", 
+      "rationale": "Students don't understand trade-offs"
+    }
   ]
 }

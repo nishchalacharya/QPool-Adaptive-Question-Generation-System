@@ -1,163 +1,278 @@
-# main.py - The ONE AND ONLY entry point
-"""
-Main entry point for Distractor Generator.
-Loads questions from JSON, generates distractors, saves results.
-"""
-
+# main.py (with CLI arguments)
+import sys
 import json
-import os
-from distractor_manager import DistractorManager
+import argparse
+from pathlib import Path
 from config import Config
+from distractor_manager import DistractorManager
+from utils import load_json, save_json
+sys.path.append(str(Path(__file__).parent))
 
-def load_questions(filepath: str):
-    """Load questions from JSON file."""
-    try:
-        with open(filepath, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-            
-            # Handle different JSON structures
-            if isinstance(data, list):
-                return data
-            elif isinstance(data, dict):
-                if "questions" in data:
-                    return data["questions"]
-                elif "core_id" in data:  # Single question
-                    return [data]
-            return []
-            
-    except FileNotFoundError:
-        print(f"❌ Error: File '{filepath}' not found.")
-        print("Please create 'questions.json' with your questions.")
-        return None
-    except json.JSONDecodeError:
-        print(f"❌ Error: '{filepath}' is not valid JSON.")
-        return None
 
-def save_results(results, output_file: str):
-    """Save results to JSON file."""
-    with open(output_file, 'w', encoding='utf-8') as f:
-        json.dump(results, f, indent=2, ensure_ascii=False)
-    print(f"✅ Results saved to '{output_file}'")
 
-def print_question_summary(question):
-    """Print a summary of question with distractors."""
-    print(f"\n📋 Question ID: {question.get('core_id', 'N/A')}")
-    print(f"   Type: {question.get('type', 'N/A')}")
-    print(f"   Concept: {question.get('concept_tag', 'N/A')}")
+def parse_arguments():
+    """Parse command line arguments."""
+    parser = argparse.ArgumentParser(description="Generate distractors for multiple-choice questions")
     
-    if 'distractors' in question:
-        print(f"   Distractors generated: {len(question['distractors'])}")
-        
-        # Show distractor types
-        type_counts = {}
-        for d in question['distractors']:
-            dtype = d.get('type', 'unknown')
-            type_counts[dtype] = type_counts.get(dtype, 0) + 1
-        
-        print(f"   Types: {', '.join([f'{k}({v})' for k, v in type_counts.items()])}")
-    else:
-        print("   ❌ No distractors generated")
+    parser.add_argument(
+        "--questions", 
+        default="questions.json",
+        help="Path to questions JSON file (default: questions.json)"
+    )
+    
+    parser.add_argument(
+        "--output", 
+        default="questions_with_distractors.json",
+        help="Output file path (default: questions_with_distractors.json)"
+    )
+    
+    parser.add_argument(
+        "--agent",
+        choices=["numeric", "llm", "hybrid"],
+        default="hybrid",
+        help="Agent type to use (default: hybrid)"
+    )
+    
+    parser.add_argument(
+        "--no-llm",
+        action="store_true",
+        help="Disable LLM (use database/fallback only)"
+    )
+    
+    parser.add_argument(
+        "--no-db",
+        action="store_true",
+        help="Disable database (use LLM only)"
+    )
+    
+    parser.add_argument(
+        "--test",
+        action="store_true",
+        help="Test mode (process only first 5 questions)"
+    )
+    
+    parser.add_argument(
+        "--verbose", "-v",
+        action="store_true",
+        help="Verbose output"
+    )
+    
+    return parser.parse_args()
 
 def main():
-    """Main function - run the entire pipeline."""
     print("=" * 70)
-    print("🤖 AGENTIC DISTRACTOR GENERATOR")
+    print("🤖 DISTRACTOR GENERATOR v2.0")
     print("=" * 70)
     
-    # Step 1: Load configuration
+    # Parse arguments
+    args = parse_arguments()
+    
+    # Load and override configuration
     config = Config()
     
-    # Step 2: Initialize the orchestrator
-    print("\n🔧 Initializing Distractor Manager...")
-    manager = DistractorManager(config)
-    print("✅ Distractor Manager ready!")
+    # Override with command line arguments
+    config.QUESTIONS_PATH = args.questions
+    config.OUTPUT_PATH = args.output
+    config.AGENT_TYPE = args.agent
+    config.USE_LLM = not args.no_llm
+    config.USE_DATABASE = not args.no_db
     
-    # Step 3: Load questions from JSON file
-    print("\n📂 Loading questions from 'questions.json'...")
-    questions = load_questions("core.json")
+    config.validate()
+    
+    # Print configuration
+    print(f"\n⚙️  Configuration:")
+    print(f"   Questions file: {config.QUESTIONS_PATH}")
+    print(f"   Output file: {config.OUTPUT_PATH}")
+    print(f"   Agent type: {config.AGENT_TYPE}")
+    print(f"   LLM enabled: {config.USE_LLM}")
+    print(f"   Database enabled: {config.USE_DATABASE}")
+    if config.USE_LLM:
+        print(f"   LLM model: {config.GROQ_MODEL}")
+    
+    # Load questions
+    print(f"\n📂 Loading questions...")
+    try:
+        with open(config.QUESTIONS_PATH, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+    except FileNotFoundError:
+        print(f"❌ Error: File '{config.QUESTIONS_PATH}' not found!")
+        sys.exit(1)
+    except json.JSONDecodeError as e:
+        print(f"❌ Error: Invalid JSON in '{config.QUESTIONS_PATH}': {e}")
+        sys.exit(1)
+    
+    # Extract questions
+    if isinstance(data, list):
+        questions = data
+    elif isinstance(data, dict):
+        if "questions" in data:
+            questions = data["questions"]
+        elif "data" in data:
+            questions = data["data"]
+        else:
+            # Assume it's already a list of questions
+            questions = [data] if isinstance(data, dict) else []
+    else:
+        print(f"❌ Error: Unexpected data format")
+        sys.exit(1)
     
     if not questions:
-        print("\n💡 Example 'questions.json' format:")
-        print('''[
-  {
-    "core_id": "DL001",
-    "stem": "Your question here",
-    "answer": "Correct answer here",
-    "type": "conceptual",
-    "difficulty": "medium",
-    "concept_tag": "your_topic"
-  }
-]''')
-        return
+        print("❌ No questions found!")
+        sys.exit(1)
+    
+    # Test mode: limit to 5 questions
+    if args.test:
+        questions = questions[:5]
+        print(f"🧪 Test mode: Processing only first {len(questions)} questions")
     
     print(f"✅ Loaded {len(questions)} questions")
     
-    # Step 4: Process each question
-    print("\n🚀 Generating distractors...")
+    # Initialize distractor manager
+    print(f"\n🔧 Initializing...")
+    try:
+        manager = DistractorManager(config)
+        print("✅ Initialization successful!")
+        
+        # Test LLM connectivity
+        if config.USE_LLM and config.AGENT_TYPE != "numeric":
+            print(f"\n🔗 Testing LLM connectivity...")
+            if manager.llm_agent and manager.llm_agent.client:
+                try:
+                    test_response = manager.llm_agent.client.chat.completions.create(
+                        model=config.GROQ_MODEL,
+                        messages=[{"role": "user", "content": "Test"}],
+                        max_tokens=5
+                    )
+                    print(f"✅ LLM connection successful")
+                except Exception as e:
+                    print(f"⚠️  LLM connection failed: {e}")
+    except Exception as e:
+        print(f"❌ Initialization failed: {e}")
+        sys.exit(1)
+    
+    # Process questions
+    print(f"\n🚀 Processing {len(questions)} questions...")
     print("-" * 70)
     
     results = []
+    stats = {
+        "total": 0,
+        "success": 0,
+        "failed": 0,
+        "distractors": 0,
+        "sources": {}
+    }
     
     for i, question in enumerate(questions, 1):
-        print(f"\n[{i}/{len(questions)}] Processing: {question.get('core_id', f'Q{i}')}")
+        qid = question.get('core_id', question.get('id', f'Q{i}'))
+        qtype = question.get('type', 'unknown')
+        concept = question.get('concept_tag', 'N/A')
         
-        # Generate distractors
-        distractors = manager.generate_distractors(question)
+        if args.verbose:
+            print(f"\n[{i}/{len(questions)}] {qid}")
+            print(f"   Type: {qtype}, Concept: {concept}")
+            print(f"   Question: {question['stem'][:80]}...")
+        else:
+            print(f"[{i}/{len(questions)}] Processing {qid}...", end=' ')
         
-        # Add to results
-        question_with_distractors = question.copy()
-        question_with_distractors["distractors"] = distractors
-        results.append(question_with_distractors)
-        
-        # Print summary
-        print_question_summary(question_with_distractors)
+        try:
+            # Generate distractors
+            distractors = manager.generate_distractors(question)
+            question["distractors"] = distractors
+            
+            # Update statistics
+            stats["total"] += 1
+            if distractors:
+                stats["success"] += 1
+                stats["distractors"] += len(distractors)
+                
+                # Track sources
+                for d in distractors:
+                    source = d.get('source', 'unknown')
+                    stats["sources"][source] = stats["sources"].get(source, 0) + 1
+                
+                if args.verbose:
+                    print(f"   ✅ Generated {len(distractors)} distractors")
+                    for d in distractors[:2]:  # Show first 2
+                        print(f"     - {d['text'][:50]}... [{d.get('source', '?')}]")
+                else:
+                    print(f"✅ ({len(distractors)} distractors)")
+            else:
+                stats["failed"] += 1
+                if args.verbose:
+                    print(f"   ⚠️  No distractors generated")
+                else:
+                    print(f"⚠️  (0 distractors)")
+            
+            results.append(question)
+            
+        except KeyboardInterrupt:
+            print(f"\n\n⏹️  Process interrupted by user")
+            break
+        except Exception as e:
+            stats["failed"] += 1
+            print(f"❌ Error: {e}")
+            # Add question with empty distractors
+            question["distractors"] = []
+            results.append(question)
     
-    # Step 5: Save results
-    print("\n" + "=" * 70)
-    print("💾 Saving results...")
-    save_results(results, "output_with_distractors.json")
+    # Save results
+    print(f"\n💾 Saving results to {config.OUTPUT_PATH}...")
+    try:
+        save_json({"questions": results}, config.OUTPUT_PATH)
+        print("✅ Results saved successfully!")
+    except Exception as e:
+        print(f"❌ Error saving results: {e}")
+        # Try direct save
+        try:
+            with open(config.OUTPUT_PATH, 'w', encoding='utf-8') as f:
+                json.dump({"questions": results}, f, indent=2, ensure_ascii=False)
+            print("✅ Saved using direct method")
+        except Exception as e2:
+            print(f"❌ Failed to save: {e2}")
     
-    # Step 6: Final summary
+    # Generate report
     print("\n" + "=" * 70)
-    print("📊 FINAL SUMMARY")
+    print("📊 FINAL REPORT")
     print("=" * 70)
     
-    total_questions = len(results)
-    total_distractors = sum(len(q.get("distractors", [])) for q in results)
-    avg_distractors = total_distractors / total_questions if total_questions > 0 else 0
+    print(f"\n📈 Performance:")
+    print(f"   Total Questions: {stats['total']}")
+    print(f"   Successful: {stats['success']} ({stats['success']/stats['total']*100:.1f}%)")
+    print(f"   Failed: {stats['failed']} ({stats['failed']/stats['total']*100:.1f}%)")
     
-    print(f"📈 Questions processed: {total_questions}")
-    print(f"📈 Total distractors generated: {total_distractors}")
-    print(f"📈 Average per question: {avg_distractors:.1f}")
+    if stats['total'] > 0:
+        avg_distractors = stats['distractors'] / stats['total']
+        print(f"   Total Distractors: {stats['distractors']}")
+        print(f"   Avg per Question: {avg_distractors:.1f}")
     
-    # Detailed breakdown
-    print("\n📊 Breakdown by type:")
-    all_distractors = [d for q in results for d in q.get("distractors", [])]
+    if stats['sources']:
+        print(f"\n🔍 Distractor Sources:")
+        for source, count in sorted(stats['sources'].items(), key=lambda x: x[1], reverse=True):
+            percentage = (count / stats['distractors'] * 100) if stats['distractors'] > 0 else 0
+            print(f"   - {source}: {count} ({percentage:.1f}%)")
     
-    if all_distractors:
-        # Count by type
-        type_counts = {}
-        source_counts = {}
-        
-        for d in all_distractors:
-            dtype = d.get("type", "unknown")
-            source = d.get("source", "unknown")
-            
-            type_counts[dtype] = type_counts.get(dtype, 0) + 1
-            source_counts[source] = source_counts.get(source, 0) + 1
-        
-        print("  Types:")
-        for dtype, count in type_counts.items():
-            percentage = (count / total_distractors) * 100
-            print(f"    • {dtype}: {count} ({percentage:.1f}%)")
-        
-        print("\n  Sources:")
-        for source, count in source_counts.items():
-            percentage = (count / total_distractors) * 100
-            print(f"    • {source}: {count} ({percentage:.1f}%)")
+    # Questions without distractors
+    no_distractors = [q for q in results if not q.get("distractors")]
+    if no_distractors:
+        print(f"\n⚠️  Questions with NO distractors ({len(no_distractors)}):")
+        for q in no_distractors[:3]:
+            qid = q.get('core_id', q.get('id', 'Unknown'))
+            print(f"   - {qid}: {q['stem'][:60]}...")
     
-    print("\n🎉 Distractor generation complete!")
-    print("📁 Check 'output_with_distractors.json' for full results")
+    # Sample output
+    print(f"\n🎯 Sample Output:")
+    for q in results[:2]:  # Show first 2
+        if q.get("distractors"):
+            qid = q.get('core_id', q.get('id', 'Sample'))
+            print(f"\n{qid}: {q['stem'][:50]}...")
+            for d in q["distractors"][:2]:
+                print(f"  - {d['text'][:40]}...")
+    
+    print("\n" + "=" * 70)
+    print("✅ Generation complete!")
+    print(f"📁 Output: {config.OUTPUT_PATH}")
+    print("=" * 70)
 
 if __name__ == "__main__":
     main()
