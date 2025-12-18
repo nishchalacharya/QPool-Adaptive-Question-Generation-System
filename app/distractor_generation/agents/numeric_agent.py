@@ -1,28 +1,28 @@
-# agents/numeric_agent.py
 """
-SIMPLE: Takes a number, returns wrong numbers.
-No formulas, no variables, no complexity.
+SIMPLE Numeric Agent
+Handles:
+- Integers      → 35
+- Floats        → 12.5
+- Fractions     → 1/2
 """
 
-import random
+import re
 from typing import List, Dict
+from fractions import Fraction
+import logging
 
-import logging 
 logging.basicConfig(level=logging.INFO)
 
 class NumericAgent:
-    def __init__(self):
-        pass
-    
     def generate(self, correct_answer: str, n: int = 4) -> List[Dict]:
-        """
-        SUPER SIMPLE: "35" → ["36", "34", "70", "17"]
-        
-        Args:
-            correct_answer: String like "35", "2048", "12.5"
-            n: How many wrong answers to generate
-        """
-        # Step 1: Convert string to number
+        correct_answer = correct_answer.strip()
+        distractors = []
+
+        # ---------- FRACTION ----------
+        if self._is_fraction(correct_answer):
+            return self._fraction_distractors(correct_answer, n)
+
+        # ---------- INTEGER / FLOAT ----------
         try:
             if '.' in correct_answer:
                 value = float(correct_answer)
@@ -30,60 +30,90 @@ class NumericAgent:
             else:
                 value = int(correct_answer)
                 is_integer = True
-        except:
-            # If not a number, return empty
+        except ValueError:
             return []
-        
-        distractors = []
-        
-        # Step 2: Generate common wrong values
-        if is_integer:
-            # For integers
-            common_errors = [
-                value + 1,           # Off by +1
-                max(0, value - 1),   # Off by -1  
-                value * 2,           # Double
-                value // 2 if value > 1 else 1,  # Half
-                value + 10,          # Add 10
-                max(0, value - 10),  # Subtract 10
-                value * 10,          # Times 10
-                value // 10 if value >= 10 else 1,  # Divide 10
-            ]
-        else:
-            # For floats
-            common_errors = [
-                value + 0.1,         # Add small
-                max(0, value - 0.1), # Subtract small
-                value * 2,           # Double
-                value / 2,           # Half
-                value * 1.1,         # 10% more
-                value * 0.9,         # 10% less
-                value + 1,           # Add 1
-                max(0, value - 1),   # Subtract 1
-            ]
-        
-        # Step 3: Create distractor objects
+
+        common_errors = self._numeric_errors(value, is_integer)
+
         for wrong_value in common_errors:
             if len(distractors) >= n:
                 break
-            
-            # Don't use the correct answer
+
             if wrong_value == value:
                 continue
-            
-            # Format the number
-            if is_integer:
-                text = str(int(wrong_value))
-            else:
-                # Keep 2 decimal places
-                text = f"{wrong_value:.2f}"
-            
+
+            text = (
+                str(int(wrong_value)) if is_integer
+                else f"{wrong_value:.2f}"
+            )
+
             distractors.append({
                 "text": text,
                 "type": "numeric_error",
-                "source": "numeric_variation",
-                "rationale": f"Modified from {value}"
+                "source": "numeric_agent",
+                "rationale": "Common arithmetic mistake"
             })
+
             logging.info(f"Generated numeric distractor: {text}")
-        
+
         return distractors[:n]
+
+    # ---------- HELPERS ----------
+
+    def _is_fraction(self, text: str) -> bool:
+        return bool(re.match(r'^[0-9]+/[0-9]+$', text))
+
+    def _fraction_distractors(self, answer: str, n: int) -> List[Dict]:
+        frac = Fraction(answer)
+        num, den = frac.numerator, frac.denominator
+
+        candidates = set()
+
+        # Common student mistakes
+        candidates.add(f"{num*2}/{den*2}")     # not simplified
+        candidates.add(f"{num}/{den*2}")       # denominator error
+        candidates.add(f"{num*2}/{den}")       # numerator error
+
+        if num > 1 and den > 1:
+            candidates.add(f"{num+1}/{den+1}") # wrong reduction
+
+        # Decimal confusion
+        candidates.add(f"{float(frac)}")
+
+        distractors = []
+        for c in candidates:
+            if len(distractors) >= n:
+                break
+            if c == answer:
+                continue
+
+            distractors.append({
+                "text": c,
+                "type": "numeric_error",
+                "source": "numeric_agent",
+                "rationale": "Fraction simplification mistake"
+            })
+
+            logging.info(f"Generated fraction distractor: {c}")
+
+        return distractors[:n]
+
+    def _numeric_errors(self, value, is_integer):
+        if is_integer:
+            return [
+                value + 1,
+                max(0, value - 1),
+                value * 2,
+                value // 2 if value > 1 else 1,
+                value + 10,
+                max(0, value - 10),
+            ]
+        else:
+            return [
+                value + 0.1,
+                max(0, value - 0.1),
+                value * 2,
+                value / 2,
+                value * 1.1,
+                value * 0.9,
+            ]

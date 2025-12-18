@@ -37,44 +37,52 @@ def remove_duplicates(items: List[Dict]) -> List[Dict]:
             result.append(item)
     return result
 
-def fill_template(template: str, variables: Dict) -> str:
-    """Fill template with variables using Jinja2."""
-    try:
-        jinja_template = Template(template)
-        return jinja_template.render(**variables)
-    except Exception as e:
-        print(f"Template error: {e}")
-        return template
 
-def select_random_variables(variables: Dict) -> Dict:
-    """Select random values from variable lists."""
-    result = {}
-    for key, values in variables.items():
-        if isinstance(values, list) and values:
-            result[key] = random.choice(values)
-        else:
-            result[key] = values
-    return result
 
-def evaluate_formula(formula: str, variables: Dict) -> Any:
-    """Evaluate a formula with variables."""
-    try:
-        # Safe evaluation - only basic math
-        locals_dict = {}
-        for k, v in variables.items():
-            locals_dict[k] = v
+
+
+
+
+
+
+# def fill_template(template: str, variables: Dict) -> str:
+#     """Fill template with variables using Jinja2."""
+#     try:
+#         jinja_template = Template(template)
+#         return jinja_template.render(**variables)
+#     except Exception as e:
+#         print(f"Template error: {e}")
+#         return template
+
+# def select_random_variables(variables: Dict) -> Dict:
+#     """Select random values from variable lists."""
+#     result = {}
+#     for key, values in variables.items():
+#         if isinstance(values, list) and values:
+#             result[key] = random.choice(values)
+#         else:
+#             result[key] = values
+#     return result
+
+# def evaluate_formula(formula: str, variables: Dict) -> Any:
+#     """Evaluate a formula with variables."""
+#     try:
+#         # Safe evaluation - only basic math
+#         locals_dict = {}
+#         for k, v in variables.items():
+#             locals_dict[k] = v
         
-        # Create safe expression
-        expr = formula
-        for k, v in variables.items():
-            expr = expr.replace(f"{{{{{k}}}}}", str(v))
+#         # Create safe expression
+#         expr = formula
+#         for k, v in variables.items():
+#             expr = expr.replace(f"{{{{{k}}}}}", str(v))
         
-        # Use eval with limited builtins
-        allowed_names = {'__builtins__': None}
-        allowed_names.update(locals_dict)
+#         # Use eval with limited builtins
+#         allowed_names = {'__builtins__': None}
+#         allowed_names.update(locals_dict)
         
-        result = eval(expr, {"__builtins__": None}, allowed_names)
-        return result
-    except Exception as e:
-        print(f"Formula evaluation error: {e}")
-        return None
+#         result = eval(expr, {"__builtins__": None}, allowed_names)
+#         return result
+#     except Exception as e:
+#         print(f"Formula evaluation error: {e}")
+#         return None

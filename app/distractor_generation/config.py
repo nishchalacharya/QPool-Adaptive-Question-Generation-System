@@ -35,8 +35,8 @@ class Config:
     LLM_MODEL = GROQ_MODEL  # Alias for compatibility
     # OPENAI_API_KEY = ""  # Empty since we're not using OpenAI
     
-    QUESTIONS_PATH = "core.json"
-    OUTPUT_PATH = "core_with_distractors.json"
+    QUESTIONS_PATH = "ques.json"
+    OUTPUT_PATH = "ques_with_distractors.json"
     validate=lambda self: None  # Placeholder for validate method
     MAX_TOKENS: int = 1000  
 
