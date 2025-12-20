@@ -16,13 +16,13 @@ def parse_arguments():
     
     parser.add_argument(
         "--questions", 
-        default="files/core.json",
+        default="files/output.json",
         help="Path to questions JSON file (default: questions.json)"
     )
     
     parser.add_argument(
         "--output", 
-        default="files/core_with_distractors.json",
+        default="files/output_with_distractor1.json",
         help="Output file path (default: questions_with_distractors.json)"
     )
     

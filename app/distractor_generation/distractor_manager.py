@@ -7,7 +7,7 @@ from config import Config
 from agents.numeric_agent import NumericAgent
 from agents.llm_agent import LLMAgent
 from agents.hybrid_agent import HybridAgent
-from utils import text_similarity
+from utils import token_similarity,text_similarity
 
 logging.basicConfig(level=logging.INFO)
 
@@ -166,16 +166,17 @@ class DistractorManager:
                 continue
             seen.add(key)
 
-            similarity = text_similarity(text, correct_answer)
+            # similarity = text_similarity(text, correct_answer)
+            
+            char_sim = text_similarity(text, correct_answer)
+            token_sim = token_similarity(text, correct_answer)
 
             # ====================================================
             # CATEGORY-SPECIFIC VALIDATION
             # ====================================================
             if category == "textual":
                 # Conceptual / theoretical / coding answers
-                if similarity < self.config.MIN_SIMILARITY:
-                    continue
-                if similarity > self.config.MAX_SIMILARITY:
+                if char_sim > 0.9 and token_sim > 0.8:
                     continue
 
             elif category == "numeric_like":
@@ -194,7 +195,7 @@ class DistractorManager:
 
             # ---- Normalize fields ----
             d["text"] = text
-            d["_sim"] = similarity
+            d["_sim"] = char_sim,token_sim
             d.setdefault("type", category)
             d.setdefault("source", "generated")
             d.setdefault("rationale", "Plausible misconception-based distractor")
@@ -202,5 +203,7 @@ class DistractorManager:
             valid.append(d)
 
         # Prefer mid-similarity distractors
-        valid.sort(key=lambda x: abs(x["_sim"] - 0.5))
+        # valid.sort(key=lambda x: abs(x["_sim"] - 0.5))
+        d["_score"] = (0.7 * token_sim) - (0.5 * char_sim)
+        valid.sort(key=lambda x: x["_score"], reverse=True)
         return valid
