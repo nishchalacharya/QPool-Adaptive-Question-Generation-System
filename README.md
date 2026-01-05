@@ -168,7 +168,7 @@ Each question includes:
 
 4. **Configure  FASTAPI:**
    ```bash
-   python main.py
+   uvicorn main:app --reload
    ```
 4. **Configure  streamlit :**
 changed path to demo inside qpool
