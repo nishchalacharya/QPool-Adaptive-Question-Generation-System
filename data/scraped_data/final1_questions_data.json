@@ -1,0 +1,602 @@
+[
+    {
+        "core_id": 1,
+        "original_stem": "A sensor network uses a matrix A to represent signal transformations. If the rank of A is less than the number of sensors, what does this imply?",
+        "concept_tag": "Math",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 2,
+        "original_stem": "A 3D graphics programmer is calculating the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+        "concept_tag": "Math",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 3,
+        "original_stem": "Eigenvectors of a matrix represent:",
+        "concept_tag": "Math",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 4,
+        "original_stem": "A sensor's readings are known to have a linear relationship with the actual values, but with some noise. You have a set of measured data points (xi​,y,​) and want to find the best-fit line y=mx+c to calibrate the sensor. What is the goal of using least squares in this context?",
+        "concept_tag": "Linear Models",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 5,
+        "original_stem": "During the training of a neural network, you use gradient descent to minimize a loss function. What does this process involve?",
+        "concept_tag": "ANN",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 6,
+        "original_stem": "A rain gauge measures the rainfall rate r(t)= 2*t mm/hour, where t is time in hours. What is the total rainfall (in mm) from t=0 to t=3 hours?",
+        "concept_tag": "Math",
+        "type": "Application"
+    },
+    {
+        "core_id": 7,
+        "original_stem": "In a certain locality, 6% of men have diabetes and 3% of women have diabetes. The total population is divided in the ratio 3:2 in favour of women. If a person is selected at random from among all those with diabetes, what is the probability that the person is a man?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 8,
+        "original_stem": "A spam filter uses Bayes' Theorem to classify emails. Given the probability of an email being spam and the filter's accuracy, how does it update its belief about an email being spam after analyzing its content?",
+        "concept_tag": "Probabilities",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 9,
+        "original_stem": "A lottery ticket costs $2. There's a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. Let X be the random variable representing your profit. What is the expected profit from buying one ticket?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 10,
+        "original_stem": "What’s the Standard deviation for the following sample data 2,4,6,8,10 and 12",
+        "concept_tag": "Statistics",
+        "type": "Application"
+    },
+    {
+        "core_id": 11,
+        "original_stem": "A manufacturing process produces items with varying dimensions. The Central Limit Theorem is used to analyze the distribution of sample means. Why is this useful?",
+        "concept_tag": "Statistics",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 12,
+        "original_stem": "If X and Y are uncorrelated variable then this implies:",
+        "concept_tag": "Statistics",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 13,
+        "original_stem": "A software company is running an A/B test to compare two versions of their homepage: Version A (current design) and Version B (new design). After conducting the test with a sample of users, they calculate a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+        "concept_tag": "Statistics",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 14,
+        "original_stem": "Which of the following are keywords in python ?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 15,
+        "original_stem": "Suppose d = {“Ben”:40, “Ten”:45}. To obtain the number of entries in the dictionary, which command do we use?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 16,
+        "original_stem": "You are designing a system with different types of sensors. Using Object-Oriented Programming (OOP) principles, how would you best represent these sensors?",
+        "concept_tag": "Other",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 17,
+        "original_stem": "You want to extract all email addresses from a webpage's HTML content. What Python module is most suitable for this task?",
+        "concept_tag": "Natural Language Processing",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 18,
+        "original_stem": "If Z is a NumPy array, What does the following code do? Z[(4 < Z) & (Z < 8)] *= -1",
+        "concept_tag": "Math",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 19,
+        "original_stem": "You have a large dataset in a CSV file and need to calculate the average sales per product category. Which Pandas function would you use?",
+        "concept_tag": "Other",
+        "type": "Application"
+    },
+    {
+        "core_id": 20,
+        "original_stem": "What command implies that we are making two figures side-by-side ?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 21,
+        "original_stem": "Which of the following commands would you use to save the version of all the modules installed in your current environment ?",
+        "concept_tag": "MLOps",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 22,
+        "original_stem": "What is the space complexity for deleting a linked list?",
+        "concept_tag": "Math",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 23,
+        "original_stem": "Which of the following algorithm always manages to reach the final goal state with the least cost path?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 24,
+        "original_stem": "A web browser maintains a history of pages visited by the user. When the user clicks the \"Back\" button, the browser loads the most recently visited page. Which data structure would be best suited to implement this functionality?",
+        "concept_tag": "Other",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 25,
+        "original_stem": "You need to efficiently find a specific record in a large sorted database. Which algorithm would you use?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 26,
+        "original_stem": "In git, which of the following commands (in sequence) are used when we want to reflect a change of file from the local working directory to the staging area and finally to the repository?",
+        "concept_tag": "MLOps",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 27,
+        "original_stem": "In which phase of SDLC, the cost of changes is least?",
+        "concept_tag": "MLOps",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 28,
+        "original_stem": "When designing a relational database, what is the primary purpose of defining a \"primary key\"?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 29,
+        "original_stem": "GPUs have 100s of smaller cores that enable it to process a large amount of data in parallel. Which of the following parallel paradigms does it follow ?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 30,
+        "original_stem": "What is the next number in this sequence of numbers: 21,13,34,47,71,18, ?",
+        "concept_tag": "Math",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 31,
+        "original_stem": "We present a novel neural architecture, Sparse Attentive Feature Aggregation (SAFA), designed to enhance feature representation in high-dimensional image data. SAFA utilizes a sparse attention mechanism, focusing on salient image regions while minimizing computational overhead. This is achieved through a learnable gating function that dynamically selects relevant feature channels. By applying a localized attention kernel, SAFA aggregates contextual information within these salient regions, leading to improved object detection and segmentation performance. Experiments on benchmark datasets demonstrate that SAFA outperforms existing attention mechanisms, particularly in scenarios with complex object occlusions and varying illumination conditions.How does SAFA minimize computational overhead?",
+        "concept_tag": "CNN",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 32,
+        "original_stem": "Which function overloads the > operator?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 33,
+        "original_stem": "A company wants to determine if a new website design increases conversion rates. What statistical tool is most appropriate for this analysis?",
+        "concept_tag": "Statistics",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 34,
+        "original_stem": "Given: a = [1,2,3,4,5,6]. Here, which of the following will remove element 4 from the list?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 35,
+        "original_stem": "The list all_numbers contains numbers from 1 to 100. Which of the following code creates a new list even_numbers that contains all even numbers filtered from the list all_numbers.",
+        "concept_tag": "Other",
+        "type": "Application"
+    },
+    {
+        "core_id": 36,
+        "original_stem": "In a recommendation system, users and items can be represented as nodes in a graph, and their interactions (e.g., ratings, purchases) as edges. Which graph algorithm approach could be used to find similar items for a given user?",
+        "concept_tag": "Unsupervised Learning",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 37,
+        "original_stem": "Consider a sentence from an ML paper: “Our approach circumvents the pitfalls of conventional gradient descent by adaptively modulating the learning rate.” What does “circumvents” imply in this context?",
+        "concept_tag": "General ML Concepts",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 38,
+        "original_stem": "\"Three individuals, X, Y, and Z, are standing in a line, facing forward. Each is wearing a hat that is either red or blue. They cannot see their own hat. Someone announces, 'At least one of you is wearing a red hat.' X says, 'I do not know the color of my hat.' Y says, 'I do not know the color of my hat.' Z then says, 'I know the color of my hat.' What color is Z's hat?",
+        "concept_tag": "Probabilities",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 39,
+        "original_stem": "What is the key purpose of truncating singular values in SVD?",
+        "concept_tag": "Unsupervised Learning",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 40,
+        "original_stem": "What is the primary objective of the least squares method?",
+        "concept_tag": "Linear Models",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 41,
+        "original_stem": "There is a function 𝑓(𝑥) whose value at 𝑥=2 is 5 . Suppose, 𝑓 ′(2)=4 and 𝑓 ″(2)=2 . What is the approximate value of the function at x=3?",
+        "concept_tag": "Math",
+        "type": "Application"
+    },
+    {
+        "core_id": 42,
+        "original_stem": "How many turning points are there on a graph of y = ex + sin(x) + 2x?",
+        "concept_tag": "Math",
+        "type": "Application"
+    },
+    {
+        "core_id": 43,
+        "original_stem": "A car's velocity is given by v(t)=3*t^2 meters/second, where t is time in seconds. How far does the car travel (in meters) from t=1 to t=2 seconds?",
+        "concept_tag": "Math",
+        "type": "Application"
+    },
+    {
+        "core_id": 44,
+        "original_stem": "Suppose you have a 60% chance of passing this exam and you are given 4 chances, each having similar but different questions. Assuming that each exam is independent of other, what is the probability that you will pass the majority of the time?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 45,
+        "original_stem": "A laboratory fluid test is 98% effective in detecting a certain disease when it is, in fact, present. However, if a healthy person is tested, then, with probability .02 , the test result will predict that he or she has the disease. If .5% of the population actually has the disease, what is the probability that a person has the disease given that the test result is positive?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 46,
+        "original_stem": "A factory produces items with a 2% defect rate. If 200 items are produced, what is the approximate probability of finding exactly 5 defective items?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 47,
+        "original_stem": "A fair six-sided die is rolled. Let X be the random variable representing the number rolled. What is the expected value of X (E[X])?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 48,
+        "original_stem": "For a standard normal distribution, what is the value of the third central moment?",
+        "concept_tag": "Statistics",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 49,
+        "original_stem": "A large population has a mean weight of 150 lbs and a standard deviation of 20 lbs. If you take a random sample of 100 individuals, what is the approximate standard deviation of the sample mean?",
+        "concept_tag": "Statistics",
+        "type": "Application"
+    },
+    {
+        "core_id": 50,
+        "original_stem": "If X and Y are uncorrelated variable then this implies:",
+        "concept_tag": "Statistics",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 51,
+        "original_stem": "A company wants to determine if a new website design increases conversion rates. What statistical tool is most appropriate for this analysis?",
+        "concept_tag": "Statistics",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 52,
+        "original_stem": "What is the result of [1, 2, 3] + \"4\"",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 53,
+        "original_stem": "Given: a = [1,2,3,4,5,6]. Here, which of the following will remove element 4 from the list?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 54,
+        "original_stem": "You are designing a system for managing different types of media (audio, video, images). You define a base class Media with a play() method. Which OOP principle allows you to implement specific play() behavior for each media type in their respective subclasses (e.g., Audio, Video, Image)?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 55,
+        "original_stem": "The list all_numbers contains numbers from 1 to 100. Which of the following code creates a new list even_numbers that contains all even numbers filtered from the list all_numbers.",
+        "concept_tag": "Other",
+        "type": "Application"
+    },
+    {
+        "core_id": 56,
+        "original_stem": "A is a 2X2 invertible matrix. How do you calculate the inverse of A using NumPy?",
+        "concept_tag": "Math",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 57,
+        "original_stem": "How do you select a particular row, for example row 0, and then return all the columns that have a value more than 50?",
+        "concept_tag": "Other",
+        "type": "Application"
+    },
+    {
+        "core_id": 58,
+        "original_stem": "A data scientist needs to visualise clusters or groups of data points of six dimensional data. He uses a certain dimensionality reduction technique to reduce the dimensions to two. Which of the following would be the best visualisation method in order to identify the visual clusters in the reduced dataset and identify potential outliers?",
+        "concept_tag": "Unsupervised Learning",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 59,
+        "original_stem": "Which of the following command would you use to install all dependencies based on requirement.txt file?",
+        "concept_tag": "MLOps",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 60,
+        "original_stem": "In a recommendation system, users and items can be represented as nodes in a graph, and their interactions (e.g., ratings, purchases) as edges. Which graph algorithm approach could be used to find similar items for a given user?",
+        "concept_tag": "Unsupervised Learning",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 61,
+        "original_stem": "In an airport baggage claim system, luggage is processed in the order it arrives. Each piece of luggage is loaded onto a conveyor belt, and the first piece loaded is the first to be delivered to passengers. Which data structure would be best suited to model this luggage delivery system?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 62,
+        "original_stem": "A library wants to organize its collection of books in alphabetical order by title. Each time a new book is added to the collection, it needs to be placed in the correct position while minimizing the time taken to reorder the entire collection. Which sorting algorithm would be best suited for this task if the collection is already mostly sorted, and new books are added one at a time?",
+        "concept_tag": "Other",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 63,
+        "original_stem": "In git, which of the following commands (in sequence) are used when we want to reflect a change of file from the local working directory to the staging area and finally to the repository?",
+        "concept_tag": "MLOps",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 64,
+        "original_stem": "In which phase of the software development lifecycle, the cost of changes is minimum?",
+        "concept_tag": "MLOps",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 65,
+        "original_stem": "What does the term \"normalization\" refer to in relational databases?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 66,
+        "original_stem": "Which one of the following given statements possibly contains the error?",
+        "concept_tag": "General ML Concepts",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 67,
+        "original_stem": "GPUs have 100s of smaller cores that enable it to process a large amount of data in parallel. Which of the following parallel paradigms does it follow ?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 68,
+        "original_stem": "What is the next number in this sequence of numbers: 77,49,36,18, __ ?",
+        "concept_tag": "Math",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 69,
+        "original_stem": "Consider a sentence from an ML paper: “Our approach circumvents the pitfalls of conventional gradient descent by adaptively modulating the learning rate.” What does “circumvents” imply in this context?",
+        "concept_tag": "ANN",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 70,
+        "original_stem": "\"Three individuals, X, Y, and Z, are standing in a line, facing forward. Each is wearing a hat that is either red or blue. They cannot see their own hat. Someone announces, 'At least one of you is wearing a red hat.' X says, 'I do not know the color of my hat.' Y says, 'I do not know the color of my hat.' Z then says, 'I know the color of my hat.' What color is Z's hat,",
+        "concept_tag": "Probabilities",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 71,
+        "original_stem": "A sensor network uses a matrix A to represent signal transformations. If the rank of A is less than the number of sensors, what does this imply?",
+        "concept_tag": "Math",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 72,
+        "original_stem": "An acoustic engineer is designing a noise-canceling system. They decompose a sound wave into orthogonal components. What does the orthogonality of these components signify in terms of the sound waves?",
+        "concept_tag": "Math",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 73,
+        "original_stem": "A digital image is represented as a matrix. Using Singular Value Decomposition (SVD), you find that the first few singular values capture most of the image's information. What is the practical application of this?",
+        "concept_tag": "Unsupervised Learning",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 74,
+        "original_stem": "During the training of a neural network, you use gradient descent to minimize a loss function. What does this process involve?",
+        "concept_tag": "ANN",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 75,
+        "original_stem": "A rain gauge measures the rainfall rate r(t)= 2*t mm/hour, where t is time in hours. What is the total rainfall (in mm) from t=0 to t=3 hours?",
+        "concept_tag": "Math",
+        "type": "Application"
+    },
+    {
+        "core_id": 76,
+        "original_stem": "In a certain locality, 6% of men have diabetes and 3% of women have diabetes. The total population is divided in the ratio 3:2 in favour of women. If a person is selected at random from among all those with diabetes, what is the probability that the person is a man?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 77,
+        "original_stem": "A spam filter uses Bayes' Theorem to classify emails. Given the probability of an email being spam and the filter's accuracy, how does it update its belief about an email being spam after analyzing its content?",
+        "concept_tag": "Probabilities",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 78,
+        "original_stem": "Which of the following are keywords in python ?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 79,
+        "original_stem": "A company's profit P (in dollars) from selling x units of a product is given by P(x) = -0.01x^2 + 300x - 200000. How many units should the company sell to maximize profit?",
+        "concept_tag": "Math",
+        "type": "Application"
+    },
+    {
+        "core_id": 80,
+        "original_stem": "The rate of water flow into a tank is given by R(t) = 100*t liters per minute, where t is in minutes. How much water enters the tank between t = 1 and t = 5 minutes?",
+        "concept_tag": "Math",
+        "type": "Application"
+    },
+    {
+        "core_id": 81,
+        "original_stem": "You are tasked to create a statistical distribution based estimate for a server. If the average rate is 5 requests per minute, what is the probability of receiving exactly 7 requests in a minute?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 82,
+        "original_stem": "A continuous random variable T has a uniform distribution between 0 and 10. What is the expected value of T?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 83,
+        "original_stem": "A software company is running an A/B test to compare two versions of their homepage: Version A (current design) and Version B (new design). After conducting the test with a sample of users, they calculate a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+        "concept_tag": "Statistics",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 84,
+        "original_stem": "Which function overloads the > operator?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 85,
+        "original_stem": "What is the output of the following code new_list = [2*x for x in range(1,5)] print(new_list)",
+        "concept_tag": "Other",
+        "type": "Application"
+    },
+    {
+        "core_id": 86,
+        "original_stem": "You want to extract all email addresses from a webpage's HTML content. What Python module is most suitable for this task?",
+        "concept_tag": "Natural Language Processing",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 87,
+        "original_stem": "If Z is a NumPy array, what does the following code do? Z[(4 < Z) & (Z < 8)] *= -1",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 88,
+        "original_stem": "You have a large dataset in a CSV file and need to calculate the average sales per product category. Which Pandas function would you use?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 89,
+        "original_stem": "What command implies that we are making two figures side-by-side ?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 90,
+        "original_stem": "Which of the following commands would you use to save the version of all the modules installed in your current environment?",
+        "concept_tag": "MLOps",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 91,
+        "original_stem": "A web browser maintains a history of pages visited by the user. When the user clicks the \"Back\" button, the browser loads the most recently visited page. Which data structure would be best suited to implement this functionality?",
+        "concept_tag": "Other",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 92,
+        "original_stem": "A beginner programmer is tasked with implementing a sorting algorithm to arrange a small list of numbers in ascending order. She implemented a simple sorting algorithm that repeatedly compares the adjacent elements in a list and swaps them if they are out of order, continuing until the list is fully sorted. What is this algorithm called?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 93,
+        "original_stem": "In which phase of SDLC, the cost of changes is least?",
+        "concept_tag": "MLOps",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 94,
+        "original_stem": "When designing a relational database, what is the primary purpose of defining a \"primary key\"?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 95,
+        "original_stem": "The given Query can also be replaced with_______: SELECT name, course_id FROM instructor, teaches WHERE instructor_ID= teaches_ID;",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 96,
+        "original_stem": "GPUs have 100s of smaller cores that enable it to process a large amount of data in parallel. Which of the following parallel paradigms does it follow?",
+        "concept_tag": "Other",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 97,
+        "original_stem": "A 3D graphics programmer is calculating the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+        "concept_tag": "Math",
+        "type": "Analysis"
+    },
+    {
+        "core_id": 98,
+        "original_stem": "Eigenvectors of a matrix represent:",
+        "concept_tag": "Math",
+        "type": "Knowledge"
+    },
+    {
+        "core_id": 99,
+        "original_stem": "A lottery ticket costs $2. There's a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. Let X be the random variable representing your profit. What is the expected profit from buying one ticket?",
+        "concept_tag": "Probabilities",
+        "type": "Application"
+    },
+    {
+        "core_id": 100,
+        "original_stem": "A manufacturing process produces items with varying dimensions. The Central Limit Theorem is used to analyze the distribution of sample means. Why is this useful?",
+        "concept_tag": "Statistics",
+        "type": "Analysis"
+    }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "q_41bdfb8f",
+    "topic": "Binary search on nearly sorted data",
+    "type": "scenario_mcq",
+    "question": "A data processing pipeline uses binary search to find specific records in a large dataset that is nearly sorted, with an average of 5% of the records being out of order. The pipeline processes the data in parallel across multiple nodes, but recently, the search performance has been degrading, with an increase in the number of iterations required to find a record. What is the most likely cause of this degradation?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The nearly sorted data is causing the binary search algorithm to degenerate into a linear search in certain cases, especially when the out-of-order records are near the midpoint of the search range, leading to an increase in the number of iterations."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The parallel processing across multiple nodes is introducing additional latency due to synchronization overhead, which is slowing down the search performance.",
+        "misconception": "Confusing latency with algorithmic complexity"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The increase in the number of iterations is due to the pipeline processing more data than before, causing the search space to grow and leading to more iterations.",
+        "misconception": "Failing to consider the impact of data order on search performance"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The degradation is caused by the pipeline's nodes having different processing capacities, leading to an imbalance in the workload distribution and slowing down the search.",
+        "misconception": "Attributing the issue to node capacity rather than data characteristics"
+      }
+    ]
+  },
+  {
+    "id": "q_cdee1bb9",
+    "topic": "Cache locality effects on algorithm performance",
+    "type": "scenario_mcq",
+    "question": "A data processing pipeline is designed to handle large volumes of sensor data from IoT devices. The pipeline consists of a data ingestion layer, a processing layer, and a storage layer. The processing layer is implemented using a matrix multiplication algorithm that operates on large matrices. Recently, the pipeline has been experiencing significant performance degradation, resulting in delayed processing times. The matrices being processed have increased in size, but the system's memory and CPU resources have remained unchanged. What is the most likely cause of the performance degradation?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The increased matrix size has led to a higher number of cache misses, resulting in a significant increase in memory access latency, which in turn has slowed down the matrix multiplication algorithm."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The increased matrix size has caused the algorithm to switch from a parallelizable computation to a inherently sequential one, leading to a decrease in overall processing speed.",
+        "misconception": "Confusing data size with computational complexity"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The data ingestion layer has become a bottleneck due to the increased volume of sensor data, causing the processing layer to wait for input data and resulting in delayed processing times.",
+        "misconception": "Focusing on the wrong component in the pipeline"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The storage layer has run out of disk space, causing the processing layer to spend more time waiting for disk I/O operations to complete, leading to the performance degradation.",
+        "misconception": "Incorrectly attributing the bottleneck to disk I/O"
+      }
+    ]
+  },
+  {
+    "id": "q_fc74af32",
+    "topic": "Worst-case behavior of quicksort",
+    "type": "scenario_mcq",
+    "question": "In a large-scale data processing pipeline, a team uses quicksort to sort a massive dataset of user records. The pipeline runs on a distributed cluster with 100 nodes, each with 16 GB of RAM. However, due to a recent hardware upgrade, the cluster now experiences occasional network congestion, causing latency spikes of up to 10 milliseconds. As a result, the pipeline's overall throughput has decreased by 20%. What is the primary reason for this decrease in throughput?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The quicksort algorithm's worst-case time complexity of O(n^2) is triggered by the network congestion, which causes the pivot selection to be poor, leading to highly unbalanced partitions and increased recursion depth, ultimately resulting in decreased throughput."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The decrease in throughput is due to the increased latency, which causes the pipeline to spend more time waiting for data to be transferred between nodes, rather than processing it.",
+        "misconception": "Confusing latency with throughput"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The pipeline's decrease in throughput is caused by the quicksort algorithm's sensitivity to the dataset's size, which has grown too large for the algorithm to handle efficiently.",
+        "misconception": "Misattributing the issue to dataset size rather than algorithmic behavior"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The network congestion is causing the pipeline to experience more disk I/O operations, which are slowing down the sorting process and decreasing throughput.",
+        "misconception": "Incorrectly assuming disk I/O is the bottleneck"
+      }
+    ]
+  },
+  {
+    "id": "q_b10b8ac3",
+    "topic": "Amortized vs worst-case complexity confusion",
+    "type": "scenario_mcq",
+    "question": "A high-performance data processing pipeline is designed to handle large volumes of log data from a distributed system. The pipeline consists of a message queue, a batch processor, and a database. The message queue is configured to handle 10,000 messages per second, the batch processor can process 5,000 messages per second, and the database can handle 2,000 inserts per second. However, during peak hours, the pipeline starts to experience significant delays, resulting in a backlog of unprocessed messages. The delays are most likely due to",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "the batch processor's inability to keep up with the message queue's throughput, causing a bottleneck that prevents the pipeline from processing messages at the expected rate"
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "the database's indexing strategy, which is causing insert operations to become increasingly slow as the database grows in size",
+        "misconception": "confusing a potential issue with database inserts with the actual bottleneck in the pipeline"
+      },
+      {
+        "id": "opt_d2",
+        "text": "the message queue's lack of partitioning, which is causing all messages to be processed by a single broker and leading to a bottleneck",
+        "misconception": "misunderstanding the role of partitioning in message queues and its impact on throughput"
+      },
+      {
+        "id": "opt_d3",
+        "text": "the network latency between the message queue and the batch processor, which is causing delays in message transmission and processing",
+        "misconception": "attributing the delays to network latency rather than the actual processing bottleneck"
+      }
+    ]
+  },
+  {
+    "id": "q_7d8eb099",
+    "topic": "Priority queue starvation scenarios",
+    "type": "scenario_mcq",
+    "question": "In a high-throughput data processing pipeline, tasks are prioritized based on their urgency and resource requirements. The pipeline consists of a priority queue that feeds into a cluster of worker nodes. Recently, the pipeline has been experiencing intermittent delays, causing some high-priority tasks to be delayed. The system has sufficient resources and the worker nodes are not overloaded. The priority queue is implemented as a min-heap, where the highest-priority task is always at the root. However, the system has seen a significant increase in the number of tasks being submitted, with some tasks being submitted at a much higher rate than others. What is the most likely cause of the delays?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The priority queue is experiencing starvation due to a lack of fairness in the scheduling algorithm, allowing a high-volume task submitter to dominate the queue and prevent other tasks from being processed in a timely manner."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The delays are caused by network congestion between the priority queue and the worker nodes, resulting in tasks being transmitted slowly and causing backups in the pipeline.",
+        "misconception": "Attributing the delay to a networking issue rather than a queue management issue"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The worker nodes are not properly synchronized, causing them to process tasks out of order and resulting in delays for high-priority tasks.",
+        "misconception": "Assuming the issue is with the worker nodes rather than the priority queue"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The priority queue is too small to handle the increased volume of tasks, causing tasks to be dropped or delayed due to lack of space.",
+        "misconception": "Attributing the delay to a resource constraint rather than a scheduling issue"
+      }
+    ]
+  },
+  {
+    "id": "q_1592772e",
+    "topic": "Bloom filter false positives",
+    "type": "scenario_mcq",
+    "question": "A high-traffic e-commerce website uses a Bloom filter to quickly determine whether a user has previously visited a product page. The filter is designed to store 1 million unique user IDs, with a target false positive rate of 1%. However, after a recent surge in traffic, the website's engineers notice that the false positive rate has increased to 5%. The system's architecture includes a load balancer, a caching layer, and a distributed database. What is the most likely cause of the increased false positive rate?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The Bloom filter is not being resized or reinitialized to accommodate the increased traffic, leading to a higher collision rate and subsequent false positives."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The caching layer is not properly synchronized with the database, causing stale data to be used in the Bloom filter and resulting in false positives.",
+        "misconception": "Caching inconsistency"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The load balancer is unevenly distributing traffic across the distributed database, causing some nodes to be overloaded and return incorrect results.",
+        "misconception": "Load balancing issue"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The increased traffic is causing the system's clock to drift, resulting in incorrect timestamps being used in the Bloom filter and leading to false positives.",
+        "misconception": "Clock drift"
+      }
+    ]
+  },
+  {
+    "id": "q_97278aa0",
+    "topic": "Graph traversal under memory constraints",
+    "type": "scenario_mcq",
+    "question": "A social media platform uses a graph traversal algorithm to recommend friends to its users. The algorithm traverses the user's friend graph to find friends of friends and suggests them as potential connections. However, the platform has recently experienced a significant increase in user base, resulting in a substantial rise in memory usage. As a result, the algorithm often runs out of memory when traversing large friend graphs. What is the most likely cause of this issue?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The algorithm is using a depth-first search approach, which requires storing the entire traversal path in memory, leading to high memory usage for large graphs."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The algorithm is using an inefficient data structure to store the friend graph, resulting in excessive memory usage due to poor cache locality.",
+        "misconception": "Data structure inefficiency"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The platform's user base increase has led to a higher rate of concurrent graph traversals, causing memory contention and increased usage.",
+        "misconception": "Concurrency overhead"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The algorithm is not properly handling graph cycles, resulting in infinite loops that consume excessive memory as the algorithm retries traversals.",
+        "misconception": "Infinite loop due to cycles"
+      }
+    ]
+  },
+  {
+    "id": "q_0a069d66",
+    "topic": "Hash table resizing costs",
+    "type": "scenario_mcq",
+    "question": "A high-performance caching layer uses a hash table to store frequently accessed data. The system handles a large volume of requests, with an average query rate of 10,000 requests per second. Recently, the cache has been experiencing intermittent slowdowns, with some queries taking up to 10 times longer than usual to complete. The system's load and memory usage remain within normal limits. What is the most likely cause of the slowdowns?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The hash table is experiencing frequent resizing due to changes in the data distribution, leading to temporary pauses in query processing as the table is rehashed and rebalanced."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The caching layer is experiencing network congestion, causing delays in query transmission and processing.",
+        "misconception": "Network congestion as the primary cause"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The system's garbage collector is running too frequently, causing pauses in query processing as it reclaims memory.",
+        "misconception": "Garbage collection as the primary cause"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The hash function used by the cache is poorly optimized, leading to an uneven distribution of keys and resulting in hotspots that slow down query processing.",
+        "misconception": "Hash function quality as the primary cause"
+      }
+    ]
+  },
+  {
+    "id": "q_9476f1db",
+    "topic": "Sliding window algorithms with skewed data",
+    "type": "scenario_mcq",
+    "question": "A data processing pipeline uses a sliding window algorithm to calculate the average value of a stream of sensor readings. The pipeline processes 1000 readings per second, with a window size of 10 seconds. However, the sensor readings are skewed, with 90% of the readings coming from a single sensor. Recently, the pipeline has been experiencing intermittent increases in latency, causing some readings to be delayed by up to 5 seconds. What is the most likely cause of the increased latency?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The sliding window algorithm is not designed to handle the skewed data distribution, causing the pipeline to spend more time processing the large number of readings from the single sensor, leading to increased latency."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The pipeline is experiencing network congestion due to the high volume of readings, causing the delayed readings to be buffered and increasing latency.",
+        "misconception": "Network congestion as the primary cause of latency"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The sensor readings are being processed in a non-deterministic order, causing the sliding window algorithm to produce incorrect results and leading to retries, which increase latency.",
+        "misconception": "Non-deterministic processing order as the primary cause of latency"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The pipeline is experiencing a resource utilization issue, with the CPU or memory being overloaded, causing the delayed readings to be processed more slowly and increasing latency.",
+        "misconception": "Resource utilization as the primary cause of latency"
+      }
+    ]
+  },
+  {
+    "id": "q_0196b78a",
+    "topic": "Heap fragmentation issues",
+    "type": "scenario_mcq",
+    "question": "A real-time analytics system processes log data from a high-traffic web application, storing the data in a heap-based memory pool. The system is designed to handle 10,000 concurrent users, but recently, the user base has grown to 50,000. As a result, the system's memory utilization has increased, and the garbage collector is running more frequently. The system's performance has started to degrade, with increased latency and occasional crashes. What is the primary cause of this degradation?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The increased memory allocation and deallocation due to the growing user base has led to heap fragmentation, causing the garbage collector to spend more time compacting the heap and searching for free memory blocks, resulting in performance degradation and crashes."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The system's CPU is overwhelmed by the increased load, causing the garbage collector to run more frequently and leading to performance degradation and crashes.",
+        "misconception": "Confusing CPU overload with memory management issues"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The system's disk I/O is bottlenecked, causing the log data to be written to disk more slowly and leading to a backlog of data in memory, which in turn causes performance degradation and crashes.",
+        "misconception": "Attributing memory issues to disk I/O problems"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The system's network bandwidth is insufficient to handle the increased traffic, causing packets to be dropped and leading to retransmissions, which in turn cause the system to become overloaded and crash.",
+        "misconception": "Blaming network issues for memory-related problems"
+      }
+    ]
+  }
+]

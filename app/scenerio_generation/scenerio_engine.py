@@ -3,9 +3,14 @@ import json
 from groq import Groq
 from dotenv import load_dotenv
 import google.generativeai as genai
+import logging
+from qpool.core import logging_config
 
 
 load_dotenv()
+
+logger=logging.getLogger(__name__)
+
 
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
@@ -20,6 +25,8 @@ def safe_json_parse(text):
 
 
 def generate_scenerio_based_question(question_text,scenerio_domain,complexity='moderate',n_variants=5):
+    logger.info("Scenerio based question generator fxn is called")
+    
     prompt =f"""
     You are an expert question generator.
     Create  EXACTLY {n_variants} scenerio-based questions for given domain.
@@ -66,6 +73,7 @@ def generate_scenerio_based_question(question_text,scenerio_domain,complexity='m
     parsed = safe_json_parse(text)
     if parsed is None:
         print("LLM output could not be parsed as JSON. Returning empty list.")
+        logger.info("LLM output could not be parsed as JSON so returning empty list ")
         return []
     validated=[]
     for p in parsed:
@@ -73,7 +81,7 @@ def generate_scenerio_based_question(question_text,scenerio_domain,complexity='m
             validated.append(p.strip())
         elif isinstance(p,dict) and 'scenario' in p:
             validated.append(str(p["scenario"]).strip())    
-
+    logger.info("Scenerio based questions is generated so returning validated questions")
     return validated[:n_variants]
 
     

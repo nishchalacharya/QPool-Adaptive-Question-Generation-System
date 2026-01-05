@@ -1,0 +1,272 @@
+[
+  {
+    "id": "q_4ec20ecc",
+    "topic": "Mutable default arguments in Python functions",
+    "type": "scenario_mcq",
+    "question": "A data processing pipeline uses a Python function to aggregate daily sales data from various regions. The function has a default argument to store the aggregated data in a list. The pipeline runs concurrently to process data from different regions. However, the pipeline occasionally produces inconsistent results, with some regions' data missing from the aggregated list. What is the most likely cause of this inconsistency?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The default argument list is being reused across concurrent function calls, causing data from different regions to overwrite each other."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The pipeline's concurrent execution is causing a race condition when writing to the output file, resulting in missing data.",
+        "misconception": "Confusing concurrency with file I/O issues"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The aggregated list is being truncated due to memory constraints, causing some regions' data to be lost.",
+        "misconception": "Attributing the issue to memory limitations"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The function is experiencing a latency issue, causing some regions' data to be processed after the aggregation has already completed.",
+        "misconception": "Blaming the issue on timing or latency"
+      }
+    ]
+  },
+  {
+    "id": "q_655f126e",
+    "topic": "Hash collisions in hash maps under adversarial input",
+    "type": "scenario_mcq",
+    "question": "A high-performance caching layer uses a hash map to store frequently accessed data. The system handles a large volume of requests with a mix of uniform and skewed distributions. Recently, the cache has been experiencing intermittent slowdowns under heavy loads, despite having ample memory and CPU resources. What is the most likely cause of these slowdowns?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The hash map is experiencing collisions due to the skewed distribution of input data, leading to a higher likelihood of multiple keys mapping to the same index, resulting in increased time complexity for insertions and lookups."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The caching layer is not properly synchronized, causing concurrent access to the hash map and resulting in data corruption or inconsistencies that lead to slowdowns.",
+        "misconception": "Concurrent access issue"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The system is experiencing network latency issues, causing delays in fetching data from the cache and resulting in perceived slowdowns.",
+        "misconception": "Network latency issue"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The caching layer is not properly configured, leading to a high eviction rate and causing the system to reload data from slower storage, resulting in slowdowns.",
+        "misconception": "Cache eviction issue"
+      }
+    ]
+  },
+  {
+    "id": "q_44813b68",
+    "topic": "Floating-point precision errors in financial calculations",
+    "type": "scenario_mcq",
+    "question": "A financial trading platform uses a floating-point arithmetic library to calculate portfolio values. The platform processes a large volume of transactions concurrently, and the calculations are distributed across multiple nodes. Recently, the platform has been experiencing occasional discrepancies in the calculated portfolio values, resulting in incorrect profit and loss statements. The discrepancies are small, but they can add up over time. What is the most likely cause of these discrepancies?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The concurrent calculations are introducing rounding errors due to the non-associative nature of floating-point arithmetic, which are then amplified by the distributed processing across multiple nodes."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The platform is using a flawed algorithm for calculating portfolio values, which is causing the discrepancies.",
+        "misconception": "Algorithmic flaw"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The discrepancies are due to network latency causing outdated transaction data to be used in the calculations.",
+        "misconception": "Network latency"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The platform is experiencing numerical instability due to the use of inadequate numerical methods for calculating portfolio values.",
+        "misconception": "Numerical instability"
+      }
+    ]
+  },
+  {
+    "id": "q_b3a9e880",
+    "topic": "Race conditions in multithreaded code",
+    "type": "scenario_mcq",
+    "question": "A high-performance web server uses a multithreaded architecture to handle a large volume of concurrent requests. Each request is processed by a separate thread, and the server uses a shared data structure to keep track of the number of active requests. However, under heavy load, the server occasionally returns incorrect results, even when the input data is valid. The incorrect results are not consistent and seem to be related to the timing of the requests. What is the most likely cause of this issue?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The shared data structure is not properly synchronized, allowing multiple threads to access and modify it simultaneously, resulting in a race condition that leads to incorrect results."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The server is experiencing a high level of network latency, causing the requests to be delayed and resulting in incorrect results.",
+        "misconception": "Confusing latency with concurrency issues"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The server is running out of memory, causing the threads to be terminated prematurely and resulting in incorrect results.",
+        "misconception": "Attributing the issue to a resource constraint rather than a synchronization problem"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The server is using an outdated algorithm that is not designed to handle a large volume of concurrent requests, resulting in incorrect results.",
+        "misconception": "Blaming the algorithm rather than the implementation details"
+      }
+    ]
+  },
+  {
+    "id": "q_76eb9b51",
+    "topic": "Deadlocks caused by lock ordering",
+    "type": "scenario_mcq",
+    "question": "In a distributed database system, two transactions are attempting to access and modify two separate tables, 'orders' and 'customers', simultaneously. The system uses a locking mechanism to prevent data inconsistencies. However, under high concurrency with many users placing orders, the system occasionally freezes, and no new transactions can be processed. The system's architecture includes a hierarchical locking structure where a transaction must first acquire a lock on the 'database' level before acquiring locks on specific 'tables'. What is the most likely cause of the system freeze?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The system is experiencing deadlocks due to inconsistent lock ordering, where two transactions are holding a lock on one resource and waiting for a lock on the other resource, resulting in a cycle of dependencies that cannot be resolved."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The system's locking mechanism is not properly synchronized with the transaction log, causing inconsistencies in the database state that lead to freezes.",
+        "misconception": "Misunderstanding of the relationship between locking and transaction logging"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The high concurrency is overwhelming the system's ability to manage connections, leading to a resource exhaustion that causes the system to freeze.",
+        "misconception": "Confusing resource exhaustion with deadlock conditions"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The hierarchical locking structure is too coarse-grained, causing unnecessary contention among transactions that are not actually accessing the same data, which leads to performance degradation and eventual system freeze.",
+        "misconception": "Misattributing the issue to lock granularity rather than ordering"
+      }
+    ]
+  },
+  {
+    "id": "q_b6cb84c6",
+    "topic": "Integer overflow in systems programming",
+    "type": "scenario_mcq",
+    "question": "A high-performance web server uses a 32-bit signed integer to keep track of the total number of bytes sent to clients. The server handles a large number of concurrent requests, and each request can potentially send a large amount of data. However, after a few days of operation, the server starts to report inaccurate byte counts, with some clients receiving significantly less data than expected. What is the most likely cause of this issue?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The total number of bytes sent exceeds the maximum value that can be represented by a 32-bit signed integer, causing an integer overflow that wraps the count around to a smaller value."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The server's network interface is experiencing packet loss, resulting in some bytes not being transmitted to clients.",
+        "misconception": "Confusing the issue with a network problem rather than a software issue"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The server's operating system is imposing a limit on the amount of data that can be sent to each client, as a security measure.",
+        "misconception": "Attributing the issue to an external factor rather than a programming error"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The server's byte count is being updated by multiple threads concurrently, resulting in a race condition that causes the count to be inaccurate.",
+        "misconception": "Focusing on concurrency issues rather than the fundamental data type limitation"
+      }
+    ]
+  },
+  {
+    "id": "q_f80dbaac",
+    "topic": "Memory leaks in long-running services",
+    "type": "scenario_mcq",
+    "question": "A long-running data processing service is designed to handle large volumes of user requests. The service uses an in-memory cache to store intermediate results, which are then written to a database. The cache is not explicitly cleared, but the service is designed to handle a maximum of 1000 concurrent requests. Recently, the service has been experiencing intermittent crashes with an 'Out of Memory' error, despite the average concurrency being well below the designed maximum. What is the most likely cause of these crashes?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The service is holding onto references to old cache entries, preventing them from being garbage collected, and over time, the cache grows indefinitely, eventually exceeding the available memory."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The database connection is not being properly closed, causing a resource leak that eventually leads to the 'Out of Memory' error.",
+        "misconception": "Confusing resource leaks with memory leaks"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The service is experiencing a sudden spike in concurrency, exceeding the designed maximum and causing the 'Out of Memory' error.",
+        "misconception": "Focusing on average concurrency instead of overall memory usage"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The cache is being filled with duplicate entries, causing it to grow faster than expected and leading to the 'Out of Memory' error.",
+        "misconception": "Attributing the issue to data duplication instead of memory management"
+      }
+    ]
+  },
+  {
+    "id": "q_66931526",
+    "topic": "Lazy evaluation pitfalls",
+    "type": "scenario_mcq",
+    "question": "In a data processing pipeline, a team uses a lazy evaluation approach to handle large datasets. The pipeline consists of multiple stages, each of which applies a transformation to the data. The pipeline is designed to process data in parallel, with each stage running concurrently. However, under heavy load, the pipeline starts to experience significant delays, resulting in a substantial increase in processing time. The team notices that the delays are not uniform across all stages, with some stages completing much faster than others. What is the most likely cause of this behavior?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The pipeline's lazy evaluation approach is causing some stages to be re-evaluated multiple times, leading to redundant computations and increased processing time, while other stages are only evaluated once, resulting in faster completion times."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The pipeline's parallel processing is causing a bottleneck due to excessive context switching between stages, leading to increased processing time.",
+        "misconception": "Confusing parallelism with concurrency"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The pipeline's data transformations are causing data to be serialized and deserialized multiple times, resulting in increased processing time due to the overhead of serialization.",
+        "misconception": "Overemphasizing serialization overhead"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The pipeline's stages are experiencing a cache thrashing issue, where frequently accessed data is being evicted from the cache, resulting in slower processing times.",
+        "misconception": "Misattributing delays to cache performance"
+      }
+    ]
+  },
+  {
+    "id": "q_9d0a689c",
+    "topic": "Exception handling inside loops",
+    "type": "scenario_mcq",
+    "question": "A data processing pipeline is designed to handle a high-volume stream of user requests. The pipeline consists of a loop that iterates over each request, performs some computations, and then attempts to write the result to a database. However, due to a recent increase in traffic, the pipeline is now experiencing intermittent database connection timeouts. As a result, some requests are being retried multiple times before eventually succeeding, while others are failing permanently. What is the primary cause of the increased failure rate of the pipeline?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The loop is not properly handling exceptions, causing the entire pipeline to fail when a single database connection timeout occurs, rather than skipping the failed request and continuing with the next one."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The database connection pool is too small, causing a bottleneck in the number of concurrent connections that can be made, leading to timeouts and failures.",
+        "misconception": "Misattributing the problem to a resource limitation rather than a design flaw"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The increase in traffic is causing the computations within the loop to take longer, exceeding a hidden timeout threshold and triggering the failures.",
+        "misconception": "Focusing on the computational aspect rather than the exception handling"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The database is experiencing data corruption, causing some writes to fail permanently, and the pipeline is not designed to handle such corruption.",
+        "misconception": "Attributing the failures to data corruption rather than the pipeline's handling of exceptions"
+      }
+    ]
+  },
+  {
+    "id": "q_d5be65a2",
+    "topic": "Recursion depth limits and stack overflow",
+    "type": "scenario_mcq",
+    "question": "A data processing pipeline uses a recursive function to traverse a deeply nested JSON object, parsing each nested object and array. The pipeline is designed to handle large datasets, but recently, it has started failing with a 'Segmentation fault' error when processing a specific dataset. The dataset is not unusually large, but it does contain a few extremely deep nested objects. What is the most likely cause of the failure?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The recursive function is exceeding the maximum recursion depth allowed by the system, causing a stack overflow due to the extremely deep nested objects in the dataset."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The pipeline is failing due to a memory leak caused by the recursive function not properly releasing memory after parsing each nested object and array.",
+        "misconception": "Confusing stack overflow with memory leak"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The dataset is corrupted, causing the recursive function to enter an infinite loop and eventually crash with a segmentation fault.",
+        "misconception": "Attributing the failure to data corruption rather than system limitations"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The pipeline is failing because the recursive function is not properly synchronized, leading to concurrent access issues that cause the segmentation fault.",
+        "misconception": "Introducing concurrency as the cause of the failure"
+      }
+    ]
+  }
+]

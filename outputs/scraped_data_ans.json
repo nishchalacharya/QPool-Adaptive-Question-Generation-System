@@ -1,0 +1,302 @@
+[
+  {
+    "core_id": 1,
+    "original_stem": "A sensor network uses a matrix A to represent signal transformations. If the rank of A is less than the number of sensors, what does this imply?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient monitoring system, a matrix B represents the relationship between different vital sign measurements. If the rank of B is less than the number of vital signs being monitored, what does this imply?",
+      "A university uses a matrix C to model the correlation between various student performance metrics. If the rank of C is less than the number of metrics being tracked, what does this imply?",
+      "A financial institution employs a matrix D to analyze the connections between different economic indicators. If the rank of D is less than the number of indicators being analyzed, what does this imply?",
+      "An educational platform utilizes a matrix E to represent the interactions between various learning outcomes. If the rank of E is less than the number of outcomes being assessed, what does this imply?",
+      "A financial analyst uses a matrix F to examine the relationships between different stock market indices. If the rank of F is less than the number of indices being examined, what does this imply?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 2,
+    "original_stem": "A 3D graphics programmer is calculating the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst is creating a 3D visualization of stock market trends and needs to calculate the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+      "In a hospital's medical imaging department, a 3D graphics programmer is working on a project that requires calculating the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+      "An educational institution is developing an interactive 3D graphics module for students to learn about light reflection. The module requires calculating the diffuse reflection of light from a surface by projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+      "A finance company's marketing team is creating a 3D animated video that involves calculating the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+      "In an educational setting, a teacher is explaining 3D graphics concepts to students, including the calculation of diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 3,
+    "original_stem": "Eigenvectors of a matrix represent:",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's financial analysis, eigenvectors of a matrix are used to represent which concept, helping administrators understand the underlying structure of their data?",
+      "A university's education research department utilizes linear algebra to analyze student performance data. What do eigenvectors of a matrix represent in this context?",
+      "Financial analysts often use eigenvectors of a matrix to identify patterns in stock market data. What is the primary concept that eigenvectors represent in this application?",
+      "In a hospital's administrative office, data analysts apply linear algebra techniques to understand patient flow and resource allocation. What do eigenvectors of a matrix represent in their analysis?",
+      "An education policy institute uses data-driven approaches to inform decision-making. When applying matrix operations to analyze school performance metrics, what do eigenvectors of a matrix represent?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 4,
+    "original_stem": "A sensor's readings are known to have a linear relationship with the actual values, but with some noise. You have a set of measured data points (xi​,y,​) and want to find the best-fit line y=mx+c to calibrate the sensor. What is the goal of using least squares in this context?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital is calibrating a new medical device that measures patient vital signs, and the readings have a linear relationship with the actual values but are affected by noise. What is the goal of using least squares to find the best-fit line for this device?",
+      "In a finance company, a linear model is used to predict stock prices based on historical data, but the predictions are subject to some noise. What is the purpose of using least squares to determine the best-fit line for this model?",
+      "An educational institution is developing an assessment tool that measures student performance, and the scores have a linear relationship with the actual abilities but are influenced by some random errors. What is the objective of using least squares to find the best-fit line for this tool?",
+      "A hospital's administrative department is analyzing the relationship between the number of patients and the cost of treatment, and the data shows a linear trend with some variability. What is the goal of using least squares to find the best-fit line for this analysis?",
+      "A financial analyst is creating a model to predict investment returns based on historical data, and the relationship is linear but affected by some noise. What is the aim of using least squares to determine the best-fit line for this prediction model?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 5,
+    "original_stem": "During the training of a neural network, you use gradient descent to minimize a loss function. What does this process involve?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's medical research department, a team is training a neural network to predict patient outcomes based on various health indicators. To optimize the network's performance, what process does the team use to minimize the difference between predicted and actual outcomes?",
+      "An educational institution is developing an AI-powered adaptive learning system, which uses a neural network to adjust the difficulty level of course materials. During the training phase, what method is employed to reduce the error between the predicted and actual learning outcomes?",
+      "A financial services company is building a neural network to forecast stock prices. To improve the accuracy of the forecasts, what technique is used to adjust the model's parameters and minimize the difference between predicted and actual stock prices?",
+      "A hospital's administration is using a neural network to analyze patient flow and optimize resource allocation. To refine the model's predictions, what process is involved in minimizing the difference between predicted and actual patient volumes?",
+      "A financial analyst is training a neural network to predict credit risk for loan applicants. To optimize the model's performance, what process is used to minimize the difference between predicted and actual creditworthiness?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 6,
+    "original_stem": "A rain gauge measures the rainfall rate r(t)= 2*t mm/hour, where t is time in hours. What is the total rainfall (in mm) from t=0 to t=3 hours?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst tracks the rate of investment returns r(t) = 2*t percent per year, where t is time in years. What is the total return from t=0 to t=3 years?",
+      "An educational institution measures student progress with a rate function p(t) = 2*t points per month, where t is time in months. What is the total progress from t=0 to t=3 months?",
+      "A hospital monitors the rate of patient recovery with a function r(t) = 2*t percent per day, where t is time in days. What is the total recovery from t=0 to t=3 days?",
+      "A financial institution calculates interest rates with a function i(t) = 2*t percent per quarter, where t is time in quarters. What is the total interest from t=0 to t=3 quarters?",
+      "An educational researcher studies the rate of knowledge acquisition with a function k(t) = 2*t units per week, where t is time in weeks. What is the total knowledge acquired from t=0 to t=3 weeks?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 7,
+    "original_stem": "In a certain locality, 6% of men have diabetes and 3% of women have diabetes. The total population is divided in the ratio 3:2 in favour of women. If a person is selected at random from among all those with diabetes, what is the probability that the person is a man?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a certain financial institution, 6% of male clients and 3% of female clients have investment portfolios with high-risk stocks. The client base is divided in the ratio 3:2 in favour of women. If a client with a high-risk stock portfolio is selected at random, what is the probability that the client is a man?",
+      "A hospital's finance department reports that 6% of male patients and 3% of female patients have medical bills exceeding a certain threshold. The patient population is divided in the ratio 3:2 in favour of women. If a patient with a high medical bill is selected at random, what is the probability that the patient is a man?",
+      "A financial analyst observes that 6% of men and 3% of women in a particular region have high-income jobs. The total population is divided in the ratio 3:2 in favour of women. If a person with a high-income job is selected at random from this region, what is the probability that the person is a man?",
+      "In a certain educational setting, 6% of male students and 3% of female students require financial aid. The student body is divided in the ratio 3:2 in favour of women. If a student requiring financial aid is selected at random, what is the probability that the student is a man?",
+      "A finance company notes that 6% of its male customers and 3% of its female customers have credit scores above a certain level. The customer base is divided in the ratio 3:2 in favour of women. If a customer with a high credit score is selected at random, what is the probability that the customer is a man?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 8,
+    "original_stem": "A spam filter uses Bayes' Theorem to classify emails. Given the probability of an email being spam and the filter's accuracy, how does it update its belief about an email being spam after analyzing its content?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's patient feedback system uses Bayes' Theorem to classify comments as positive or negative. Given the probability of a comment being negative and the system's accuracy, how does it update its belief about a comment being negative after analyzing its content?",
+      "An educational institution's chatbot uses Bayes' Theorem to classify student inquiries as relevant or irrelevant. Given the probability of an inquiry being relevant and the chatbot's accuracy, how does it update its belief about an inquiry being relevant after analyzing its content?",
+      "A financial institution's transaction monitoring system uses Bayes' Theorem to classify transactions as legitimate or fraudulent. Given the probability of a transaction being fraudulent and the system's accuracy, how does it update its belief about a transaction being fraudulent after analyzing its content?",
+      "A hospital's medical record system uses Bayes' Theorem to classify patient diagnoses as high-risk or low-risk. Given the probability of a diagnosis being high-risk and the system's accuracy, how does it update its belief about a diagnosis being high-risk after analyzing its content?",
+      "A university's academic advising system uses Bayes' Theorem to classify student performance as satisfactory or unsatisfactory. Given the probability of a student's performance being unsatisfactory and the system's accuracy, how does it update its belief about a student's performance being unsatisfactory after analyzing its content?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 9,
+    "original_stem": "A lottery ticket costs $2. There's a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. Let X be the random variable representing your profit. What is the expected profit from buying one ticket?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A finance company offers a special investment opportunity with a 1% chance of earning $100, a 5% chance of earning $10, and a 94% chance of earning nothing, with an initial investment of $2. What is the expected profit from this investment?",
+      "A school is selling raffle tickets for $2 each, with a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. What is the expected profit from buying one ticket to support the school's education fund?",
+      "A hospital is hosting a charity event where participants can buy a $2 ticket with a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. What is the expected profit from buying one ticket to support the hospital's fundraising campaign?",
+      "An education platform offers a paid course for $2 with a 1% chance of getting a $100 refund, a 5% chance of getting a $10 refund, and a 94% chance of getting no refund. What is the expected profit from buying this course?",
+      "A financial advisor recommends a low-cost investment with a 1% chance of earning $100, a 5% chance of earning $10, and a 94% chance of earning nothing, with an initial cost of $2. What is the expected profit from this investment opportunity?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 10,
+    "original_stem": "What’s the Standard deviation for the following sample data 2,4,6,8,10 and 12",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst is tasked with calculating the standard deviation of a sample dataset of stock prices: 2, 4, 6, 8, 10, and 12. What is the standard deviation of this sample data?",
+      "In a hospital setting, the average length of stay for patients with a particular condition is being analyzed. The sample data shows lengths of stay as 2, 4, 6, 8, 10, and 12 days. What is the standard deviation of this sample data?",
+      "An educational institution is assessing student performance on a series of tests with scores 2, 4, 6, 8, 10, and 12. To understand the variability in scores, what is the standard deviation of this sample data?",
+      "A financial institution is evaluating the risk of a portfolio with returns of 2, 4, 6, 8, 10, and 12 percent. What is the standard deviation of this sample return data?",
+      "In a university research project, the variability of exam scores with values 2, 4, 6, 8, 10, and 12 is being studied. What is the standard deviation of this sample data?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 11,
+    "original_stem": "A manufacturing process produces items with varying dimensions. The Central Limit Theorem is used to analyze the distribution of sample means. Why is this useful?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital conducts a study on the average length of patient stays. The Central Limit Theorem is applied to analyze the distribution of sample means. Why is this useful?",
+      "A university uses the Central Limit Theorem to examine the distribution of average test scores from various student samples. What is the benefit of using this theorem in this context?",
+      "A financial analyst applies the Central Limit Theorem to study the distribution of sample means of stock prices. What makes this approach useful for analysis?",
+      "A hospital's finance department analyzes the average cost of patient treatments using the Central Limit Theorem. Why is this theorem helpful in understanding the distribution of these costs?",
+      "An educational institution uses the Central Limit Theorem to analyze the distribution of average grades from different classrooms. What is the advantage of using this theorem in this scenario?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 12,
+    "original_stem": "If X and Y are uncorrelated variable then this implies:",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's financial analysis, if the number of patients and the amount of medication used are uncorrelated variables, what does this imply about their relationship?",
+      "A school's education research finds that the number of teachers and the students' test scores are uncorrelated variables, what does this imply about their connection?",
+      "A financial institution's investment analysis shows that the stock prices of two companies are uncorrelated variables, what does this imply about their market behavior?",
+      "In a hospital's administrative study, if the number of staff and the patient satisfaction ratings are uncorrelated variables, what does this imply about their interaction?",
+      "A university's financial aid office discovers that the students' GPA and their loan amounts are uncorrelated variables, what does this imply about their financial situation?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 13,
+    "original_stem": "A software company is running an A/B test to compare two versions of their homepage: Version A (current design) and Version B (new design). After conducting the test with a sample of users, they calculate a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital is comparing the effectiveness of two new medication regimens, Regimen A and Regimen B, by conducting a clinical trial with a sample of patients and calculating a p-value of 0.02. What does this p-value indicate about the results of the trial?",
+      "An educational institution is running an A/B test to compare two versions of their online course platform: Version A and Version B. After conducting the test with a sample of students, they calculate a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+      "A financial services company is testing two marketing campaigns, Campaign A and Campaign B, by conducting an A/B test with a sample of customers and calculating a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+      "A hospital is evaluating the impact of two different patient care protocols, Protocol A and Protocol B, by conducting a study with a sample of patients and calculating a p-value of 0.02. What does this p-value indicate about the results of the study?",
+      "A university is comparing the outcomes of two teaching methods, Method A and Method B, by conducting an A/B test with a sample of students and calculating a p-value of 0.02. What does this p-value indicate about the results of the A/B test?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 14,
+    "original_stem": "Which of the following are keywords in python ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system built with Python, which words are reserved and cannot be used as variable names, serving as keywords in the language?",
+      "An educational platform for learning Python programming needs to highlight important terms that have special meanings. Which of the following are keywords in Python?",
+      "A financial analyst is creating a Python script to automate data analysis tasks. To ensure the script is written correctly, which terms are keywords that the analyst should be aware of in Python?",
+      "A university's introductory programming course in Python requires students to understand the language's fundamentals. Which of the following are keywords that students should recognize in Python?",
+      "A finance company's IT department is developing a Python application for managing financial transactions. To avoid errors, the developers need to identify which terms are keywords in the Python programming language."
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 15,
+    "original_stem": "Suppose d = {“Ben”:40, “Ten”:45}. To obtain the number of entries in the dictionary, which command do we use?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system, a dictionary is used to store patient names and their corresponding ages, such as d = {\"John\":35, \"Emma\":42}. To obtain the number of patient entries in the dictionary, which command do we use?",
+      "A university's education portal uses a dictionary to store student names and their grades, like d = {\"David\":85, \"Olivia\":90}. To determine the number of student entries in the dictionary, which command is utilized?",
+      "A financial institution's database contains a dictionary with customer names and their account balances, such as d = {\"Michael\":1000, \"Sophia\":500}. To find the number of customer entries in the dictionary, which command do we employ?",
+      "In a school's education system, a dictionary is created to store teacher names and their respective salaries, like d = {\"Mr. Smith\":40000, \"Ms. Johnson\":45000}. To get the number of teacher entries in the dictionary, which command is used?",
+      "A bank's finance management system uses a dictionary to store employee names and their employee IDs, such as d = {\"James\":101, \"Jessica\":102}. To obtain the number of employee entries in the dictionary, which command do we use?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 16,
+    "original_stem": "You are designing a system with different types of sensors. Using Object-Oriented Programming (OOP) principles, how would you best represent these sensors?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital setting, various medical devices such as heart rate monitors, blood pressure sensors, and oxygen level sensors are used to track patient health. Using Object-Oriented Programming (OOP) principles, how would you best represent these different types of sensors?",
+      "An educational institution is developing a simulation platform that includes different types of virtual sensors, such as temperature sensors, motion detectors, and pressure sensors, to teach students about various scientific concepts. Using OOP principles, how would you represent these sensors?",
+      "A financial trading platform uses real-time data from various market sensors, including stock price sensors, currency exchange rate sensors, and commodity price sensors. Using OOP principles, how would you best represent these different types of sensors?",
+      "A hospital is designing a system to integrate data from different types of sensors used in patient care, including ECG sensors, blood glucose sensors, and respiratory rate sensors. Using OOP principles, how would you represent these sensors to ensure efficient data processing and analysis?",
+      "An educational research project involves collecting data from various environmental sensors, such as air quality sensors, noise level sensors, and weather sensors, to study the impact of environmental factors on student health. Using OOP principles, how would you best represent these different types of sensors?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 17,
+    "original_stem": "You want to extract all email addresses from a webpage's HTML content. What Python module is most suitable for this task?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's website contains a webpage with HTML content listing all the email addresses of its departments. What Python module is most suitable to extract these email addresses?",
+      "An educational institution wants to scrape email addresses from its website's HTML content for a mailing list. Which Python module is most suitable for this task?",
+      "A financial services company needs to extract email addresses from its website's HTML content for customer support. What Python module is most suitable for this task?",
+      "A hospital's IT department is tasked with extracting email addresses from the hospital's website HTML content for a staff directory. Which Python module should they use?",
+      "A university's finance department wants to extract email addresses from its website's HTML content for a newsletter. What Python module is most suitable for this task?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 18,
+    "original_stem": "If Z is a NumPy array, What does the following code do? Z[(4 < Z) & (Z < 8)] *= -1",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's financial department, a NumPy array H represents the daily expenses of various departments. What does the code H[(4 < H) & (H < 8)] *= -1 do to the expenses?",
+      "A university uses a NumPy array G to store the grades of students in a particular course. What is the effect of the code G[(4 < G) & (G < 8)] *= -1 on the grades?",
+      "In a finance company, a NumPy array S stores the stock prices of a particular company over time. What does the code S[(4 < S) & (S < 8)] *= -1 do to the stock prices?",
+      "A hospital's education department uses a NumPy array E to store the scores of medical students in a training program. What is the result of the code E[(4 < E) & (E < 8)] *= -1 on the scores?",
+      "A financial analyst uses a NumPy array F to store the daily returns of a portfolio. What does the code F[(4 < F) & (F < 8)] *= -1 do to the returns?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 19,
+    "original_stem": "You have a large dataset in a CSV file and need to calculate the average sales per product category. Which Pandas function would you use?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst has a large dataset in a CSV file containing stock prices and needs to calculate the average stock price per industry category. Which Pandas function would be used?",
+      "An education researcher collects data on student performance in different subjects and stores it in a CSV file. To find the average score per subject category, which Pandas function is most suitable?",
+      "A hospital administrator has a CSV file containing patient data, including treatment costs, and wants to calculate the average cost per department. Which Pandas function would be applied?",
+      "A financial institution stores customer transaction data in a CSV file and needs to calculate the average transaction value per account type. Which Pandas function is appropriate?",
+      "An educational institution has a CSV file containing data on course enrollment and needs to calculate the average enrollment per course category. Which Pandas function would be used?"
+    ],
+    "difficulty": "medium",
+    "type": "Application"
+  },
+  {
+    "core_id": 20,
+    "original_stem": "What command implies that we are making two figures side-by-side ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's annual report, what command is used to create two figures side-by-side to compare patient outcomes?",
+      "When creating educational materials, what command implies that we are making two figures side-by-side to illustrate a concept?",
+      "To visualize financial data, what command is used to place two figures side-by-side in a report to show trends?",
+      "In a finance textbook, what command is used to create two figures side-by-side to explain a complex financial concept?",
+      "When presenting research findings in an educational setting, what command is used to make two figures side-by-side to facilitate comparison?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  }
+]

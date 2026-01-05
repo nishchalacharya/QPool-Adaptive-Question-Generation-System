@@ -1,0 +1,44 @@
+{
+  "Linear Regression under outlier data points": {
+    "topic:": "Linear Regression under outlier data points",
+    "questions": [
+      "A company is using linear regression to predict customer spend based on their income, with a dataset that includes a few extremely wealthy individuals who spend significantly more than the average customer. Recently, the model has been performing poorly, with large errors in its predictions for the majority of customers who are not wealthy. The company's data scientist notices that if they remove the wealthy individuals from the dataset, the model's performance improves dramatically for the remaining customers. However, the CEO is concerned that removing these data points will result in biased predictions that do not accurately reflect the full range of customer spend. How would you explain to the CEO why removing the wealthy individuals from the dataset improves the model's performance, and what potential consequences should be considered when deciding whether to include or exclude these outlier data points in the linear regression model?"
+    ]
+  },
+  "Neural Networks under vanishing gradients": {
+    "topic:": "Neural Networks under vanishing gradients",
+    "questions": [
+      "A deep learning model using a neural network with sigmoid activation functions in the hidden layers has been deployed to predict user engagement with online advertisements. After a recent update to the model architecture, the training process has become significantly slower, and the model's performance on the validation set has started to degrade. The development team notices that the gradients of the loss function with respect to the model's weights are becoming increasingly small during backpropagation, causing the model's weights to update very slowly. Explain how this vanishing gradient issue could be affecting the model's training process and propose a plausible reason for why this problem has arisen after the recent update, considering the changes that might have been made to the model's architecture or the data it is being trained on."
+    ]
+  },
+  "Activation functions under various input distributions": {
+    "topic:": "Activation functions under various input distributions",
+    "questions": [
+      "A deep learning model using the ReLU activation function is deployed in a production environment to classify images, but after a recent update to the image preprocessing pipeline, the model's accuracy has dropped significantly, with a notable increase in dead neurons. The new pipeline applies a random gamma correction to each image before feeding it into the model, which has resulted in a significant portion of the input data being skewed towards very low intensity values. How would you explain the sudden increase in dead neurons and the corresponding drop in model accuracy, and what changes to the model or the preprocessing pipeline would you propose to mitigate this issue?"
+    ]
+  },
+  "Decision trees under noisy data": {
+    "topic:": "Decision trees under noisy data",
+    "questions": [
+      "A company is using a decision tree model to predict customer churn based on demographic and transactional data. However, after deploying the model, they notice that the predicted churn rate is significantly higher than the actual churn rate, resulting in unnecessary retention efforts being targeted at loyal customers. The model was trained on a dataset that was collected over a year ago, and since then, the company has introduced several new services and pricing plans. The decision tree model is also being re-trained every quarter using new data, but the performance metrics are not improving. What could be the primary reason for this discrepancy, and how would you investigate and address this issue, considering the potential impact of concept drift and noisy data on the decision tree's performance?"
+    ]
+  },
+  "XGBoost and Random Forests failure conditions": {
+    "topic:": "XGBoost and Random Forests failure conditions",
+    "questions": [
+      "A company is using XGBoost and Random Forests to predict customer churn for a large telecom provider, with both models performing similarly well on a balanced dataset. However, after deploying the models in production, the company notices that during periods of high customer acquisition (e.g., during holiday promotions), the XGBoost model's performance degrades significantly more than the Random Forests model, despite both having been trained on data that included similar periods of high acquisition in the past. What could be the primary reason for this discrepancy in performance degradation between the two models under these specific conditions?"
+    ]
+  },
+  "K-Means clustering with non-spherical clusters": {
+    "topic:": "K-Means clustering with non-spherical clusters",
+    "questions": [
+      "A company is using K-Means clustering to segment customer purchase behavior based on transaction history, with the goal of identifying distinct groups for targeted marketing campaigns. However, after deploying the model, they notice that the clusters are not as cohesive as expected, with many customers being assigned to clusters that don't accurately reflect their purchasing patterns. Upon further investigation, it's discovered that the data contains a significant number of customers who have made only a single purchase, which is skewed towards a particular product category. How would the presence of these single-purchase customers, who don't fit neatly into the intended clusters, affect the overall performance of the K-Means clustering algorithm, and what adjustments could be made to improve the clustering quality in this scenario?"
+    ]
+  },
+  "Various mutivariate graphs under different data distributions": {
+    "topic:": "Various mutivariate graphs under different data distributions",
+    "questions": [
+      "A data analyst is tasked with visualizing the relationship between household income, education level, and expenditure on luxury goods for a marketing campaign. They collect a large dataset and create a 3D scatter plot to illustrate the interactions between these variables. However, when they apply a logarithmic transformation to the income variable to reduce skewness, they notice that the plot's clustering pattern changes significantly, and the originally apparent positive correlation between income and luxury goods expenditure becomes less pronounced. What could be the underlying reason for this change in pattern, and how might it impact the marketing strategy if the transformation is retained or reversed?"
+    ]
+  }
+}

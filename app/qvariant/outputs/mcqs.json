@@ -1,0 +1,191 @@
+[
+  {
+    "id": "q_98e8485e",
+    "topic": "Linear Regression under outlier data points",
+    "type": "scenario_mcq",
+    "question": "A data scientist is building a linear regression model to predict house prices based on their size. The dataset contains 1000 samples, but upon closer inspection, it's noticed that 10 of the data points have house prices that are significantly higher than the rest, likely due to being located in a highly exclusive neighborhood. When the model is trained on the entire dataset, the coefficient of determination (R-squared) is 0.6. However, when the 10 outlier data points are removed, the R-squared increases to 0.8. What is the most likely reason for this improvement in model fit?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The presence of the outlier data points was causing the model to overfit to these extreme values, resulting in a poorer fit to the rest of the data. By removing the outliers, the model is able to focus on the underlying pattern in the majority of the data, leading to an improvement in the R-squared value."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The removal of the outlier data points reduced the overall variance in the dataset, allowing the model to capture more of the signal and resulting in a higher R-squared value.",
+        "misconception": "Confusing the concept of variance with the concept of model fit"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The model was originally suffering from underfitting due to the limited number of data points, but the removal of the outliers allowed the model to capture more complex patterns in the data, leading to an improvement in the R-squared value.",
+        "misconception": "Misunderstanding the relationship between model complexity and the number of data points"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The outlier data points were causing the model to have a biased estimate of the regression coefficients, but the removal of these points allowed the model to converge to the true population parameters, resulting in a higher R-squared value.",
+        "misconception": "Confusing the concept of bias in model estimates with the concept of model fit"
+      }
+    ]
+  },
+  {
+    "id": "q_71546e43",
+    "topic": "Neural Networks under vanishing gradients",
+    "type": "scenario_mcq",
+    "question": "A deep neural network is trained on a large dataset of images to classify objects. However, during backpropagation, the gradients of the loss function with respect to the model's parameters become increasingly small as they are propagated backwards through the layers, resulting in very slow convergence. The network consists of 10 layers with ReLU activation functions and is trained using stochastic gradient descent with a learning rate of 0.01. What is the most likely cause of this issue?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The vanishing gradient problem is caused by the repeated application of the ReLU activation function, which outputs zero for negative inputs, resulting in zero gradients being backpropagated through the network, leading to slow convergence."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The learning rate of 0.01 is too high, causing the gradients to become very small as the network tries to converge too quickly, resulting in slow convergence.",
+        "misconception": "confusing learning rate with gradient magnitude"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The dataset is too large, causing the gradients to become averaged out and resulting in very small gradients being backpropagated through the network.",
+        "misconception": "confusing dataset size with gradient magnitude"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The network has too many layers, causing the gradients to become diluted as they are propagated backwards through the network, resulting in slow convergence.",
+        "misconception": "confusing network depth with gradient vanishing"
+      }
+    ]
+  },
+  {
+    "id": "q_97ab9b76",
+    "topic": "Activation functions under various input distributions",
+    "type": "scenario_mcq",
+    "question": "A deep neural network is trained to predict house prices based on a dataset with a highly skewed distribution of house prices, where 90% of the prices are below $500,000 and the remaining 10% are above $1 million. The model uses the ReLU activation function and is optimized using stochastic gradient descent. However, during testing, the model is found to be underperforming on the high-end house prices, with a mean absolute error of $200,000. What is the most likely cause of this underperformance?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The ReLU activation function is causing the model to saturate for high input values, resulting in a dying ReLU problem where the neurons are not learning to represent the high-end house prices effectively, leading to poor predictions for this range."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The stochastic gradient descent optimizer is not suitable for this problem, as it is not able to handle the skewed distribution of house prices, leading to biased updates and poor convergence.",
+        "misconception": "optimizer choice"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The model is overfitting to the low-end house prices due to the class imbalance in the dataset, and is not generalizing well to the high-end prices.",
+        "misconception": "class imbalance"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The model is not complex enough to capture the underlying relationships between the input features and the house prices, resulting in poor predictions for the high-end prices.",
+        "misconception": "model capacity"
+      }
+    ]
+  },
+  {
+    "id": "q_971113f1",
+    "topic": "Decision trees under noisy data",
+    "type": "scenario_mcq",
+    "question": "A decision tree model is being used to predict customer churn for a telecom company based on demographic and usage data. However, the model's performance degrades significantly when applied to a new region, despite the data being collected in the same manner. The data is noisy due to a high rate of missing values in the usage data, which are imputed using mean imputation. The decision tree is implemented with a depth limit to prevent overfitting. What is the most likely reason for the model's poor performance in the new region?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The decision tree's depth limit is too restrictive, causing the model to underfit the data in the new region, which has a different distribution of features and target variable. The imputed missing values using mean imputation may not accurately represent the true distribution, but the main issue is the model's inability to capture the complex relationships in the new region due to its limited depth."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The high rate of missing values in the usage data is causing the model to be biased towards the mean imputed values, leading to poor performance in the new region where the data distribution is different. The model should use a more robust imputation method, such as multiple imputation or regression imputation.",
+        "misconception": "Overemphasis on data quality issues"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The decision tree model is not suitable for the new region because it is not able to handle the non-linear relationships between the features and target variable. A more complex model, such as a random forest or neural network, would be more effective in capturing these relationships.",
+        "misconception": "Incorrect assumption about model complexity"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The poor performance of the model in the new region is due to concept drift, where the underlying distribution of the data has changed over time. The model needs to be retrained on the new data to capture the changing relationships between the features and target variable.",
+        "misconception": "Misattribution of performance issue to concept drift"
+      }
+    ]
+  },
+  {
+    "id": "q_02ced7f1",
+    "topic": "XGBoost and Random Forests failure conditions",
+    "type": "scenario_mcq",
+    "question": "A company is using XGBoost and Random Forests to predict customer churn for a large telecom provider. The dataset consists of 100,000 customer records with 50 features, including call logs, billing information, and demographic data. Recently, the company introduced a new feature that tracks customers' social media activity, which has been added to the training data. However, the model's performance has started to degrade, with a 10% increase in false positives. Which of the following is the most likely cause of the model's performance degradation?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The introduction of the new social media feature has caused a concept drift in the data, as the model is now being trained on a different distribution of data than it was initially designed for, and the XGBoost and Random Forests models are not robust to this change."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The increase in false positives is due to overfitting caused by the high dimensionality of the dataset, and the model is not regularized enough to handle the added feature.",
+        "misconception": "Overfitting is not necessarily caused by high dimensionality, and regularization may not be the primary solution."
+      },
+      {
+        "id": "opt_d2",
+        "text": "The performance degradation is caused by the class imbalance in the dataset, as the new social media feature is biased towards customers who are more active on social media, leading to an imbalance in the positive and negative classes.",
+        "misconception": "Class imbalance is not the primary issue here, as the introduction of the new feature is the main cause of the performance degradation."
+      },
+      {
+        "id": "opt_d3",
+        "text": "The model's performance degradation is due to the use of XGBoost and Random Forests, which are not suitable for handling large datasets and are being replaced by more modern techniques such as deep learning.",
+        "misconception": "XGBoost and Random Forests are capable of handling large datasets, and the issue is not with the choice of algorithm, but rather with the introduction of the new feature and the resulting concept drift."
+      }
+    ]
+  },
+  {
+    "id": "q_fc9082ec",
+    "topic": "K-Means clustering with non-spherical clusters",
+    "type": "scenario_mcq",
+    "question": "A data scientist is using K-Means clustering to segment customer data based on their purchase history and demographic information. However, the clusters are not forming as expected, with some clusters having a much larger variance than others. The data scientist notices that the clusters with high variance are composed of customers from urban areas, while the clusters with low variance are composed of customers from rural areas. What is the most likely reason for this discrepancy?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The K-Means algorithm is sensitive to the scale of the features, and the urban areas have a much larger range of purchase values and demographic information than the rural areas, causing the algorithm to prioritize the urban areas and resulting in clusters with high variance."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The K-Means algorithm is not suitable for clustering customer data because it is not able to handle the complexity of human behavior and purchase decisions, and a more advanced algorithm such as DBSCAN or Hierarchical Clustering should be used instead.",
+        "misconception": "Overestimating the limitations of K-Means"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The discrepancy is due to the fact that the data scientist is using too many clusters, and the algorithm is splitting the urban areas into multiple clusters, resulting in high variance. Reducing the number of clusters would solve the problem.",
+        "misconception": "Misunderstanding the relationship between number of clusters and variance"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The urban areas have a higher density of customers, and the K-Means algorithm is biased towards dense regions, resulting in clusters with high variance. Using a density-based clustering algorithm would be more suitable for this type of data.",
+        "misconception": "Confusing K-Means with density-based clustering algorithms"
+      }
+    ]
+  },
+  {
+    "id": "q_5ea0210f",
+    "topic": "Various mutivariate graphs under different data distributions",
+    "type": "scenario_mcq",
+    "question": "A data scientist is analyzing the relationship between customer demographics and purchase behavior using a multivariate graph. The graph shows a strong correlation between age and purchase amount, but the relationship appears to be non-linear. However, when the data is split into two groups based on income level, the correlation between age and purchase amount becomes much weaker. The data scientist notices that the income level is skewed, with most customers having a low to moderate income. What is the most likely reason for the weaker correlation between age and purchase amount in the split data?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The weaker correlation is due to the aggregation of customers with different income levels in the original graph, which masked the non-linear relationship between age and purchase amount. When the data is split, the non-linear relationship becomes apparent, but the sample size for each income group is reduced, leading to a weaker correlation."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The weaker correlation is due to the introduction of noise in the data when it is split into two groups, which reduces the signal-to-noise ratio and makes it harder to detect the relationship between age and purchase amount.",
+        "misconception": "assuming that splitting data always introduces noise"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The weaker correlation is due to the fact that the relationship between age and purchase amount is only significant for customers with high incomes, and the split data is dominated by customers with low to moderate incomes, which do not exhibit this relationship.",
+        "misconception": "assuming that the relationship between variables is only present in a specific subgroup"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The weaker correlation is due to the non-normal distribution of the income level, which affects the validity of the correlation coefficient and makes it unreliable for detecting relationships between age and purchase amount.",
+        "misconception": "assuming that non-normal distributions always affect the validity of correlation coefficients"
+      }
+    ]
+  }
+]

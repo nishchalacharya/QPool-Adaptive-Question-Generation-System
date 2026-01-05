@@ -1,9 +1,9 @@
 # agents/hybrid_agent.py
 import os
 from typing import List, Dict
-from config import Config
-from agents.llm_agent import LLMAgent
-from utils import text_similarity, load_json
+from qpool.config import Config
+from .llm_agent import LLMAgent
+from ..utils import text_similarity, load_json
 import logging
 
 logging.basicConfig(level=logging.INFO)

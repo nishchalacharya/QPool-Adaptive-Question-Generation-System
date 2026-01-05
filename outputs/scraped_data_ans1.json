@@ -1,0 +1,152 @@
+[
+  {
+    "core_id": 21,
+    "original_stem": "Which of the following commands would you use to save the version of all the modules installed in your current environment ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's IT department, you are tasked with managing the software environment for a critical healthcare application. Which command would you use to save the version of all the modules installed in your current environment?",
+      "As an educator, you are setting up a virtual environment for a programming course and need to ensure that all students have the same versions of modules installed. Which command would you use to save the version of all the modules installed in your current environment?",
+      "A financial analyst is working on a project that requires specific versions of Python modules to run accurately. Which command would the analyst use to save the version of all the modules installed in their current environment?",
+      "In a hospital's research department, a data scientist needs to reproduce an analysis that depends on specific versions of Python modules. Which command would the scientist use to save the version of all the modules installed in their current environment?",
+      "A finance company's development team is working on a project that requires consistent Python module versions across all environments. Which command would the team use to save the version of all the modules installed in their current environment?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 22,
+    "original_stem": "What is the space complexity for deleting a linked list?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's patient management system uses a linked list to store medical records. When a patient is discharged, their record is deleted from the list. What is the space complexity for deleting a linked list in this scenario?",
+      "An educational institution's online platform utilizes a linked list to manage student enrollments. When a student withdraws from a course, their enrollment is deleted from the list. What is the space complexity for deleting a linked list in this context?",
+      "A financial services company's transaction processing system employs a linked list to record financial transactions. When a transaction is cancelled, its record is deleted from the list. What is the space complexity for deleting a linked list in this application?",
+      "A hospital's billing system uses a linked list to store patient invoices. When an invoice is paid, its record is deleted from the list. What is the space complexity for deleting a linked list in this financial management scenario?",
+      "An education software company's learning management system utilizes a linked list to track student progress. When a student completes a course, their progress record is deleted from the list. What is the space complexity for deleting a linked list in this educational context?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 23,
+    "original_stem": "Which of the following algorithm always manages to reach the final goal state with the least cost path?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's financial management system, which algorithm ensures that the least costly treatment plan is always chosen to reach the desired health outcome?",
+      "A university's education planning tool needs to find the most cost-effective way to achieve a specific learning goal. Which algorithm should it use to guarantee the least expensive path?",
+      "A financial institution's investment strategy involves finding the shortest path to a desired financial state. Which algorithm can be relied upon to always reach the goal with the least cost?",
+      "In a hospital's supply chain management, which algorithm is used to ensure that medical supplies are delivered to their destination via the least costly route?",
+      "An education platform aims to provide personalized learning paths with the least possible cost. Which algorithm can be used to guarantee that the platform always recommends the most cost-effective learning path to reach a specific educational goal?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 24,
+    "original_stem": "A web browser maintains a history of pages visited by the user. When the user clicks the \"Back\" button, the browser loads the most recently visited page. Which data structure would be best suited to implement this functionality?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's electronic health record system maintains a history of patient interactions, such as doctor visits and medication prescriptions. When a doctor clicks the 'Previous Interactions' button, the system loads the most recent interaction. Which data structure would be best suited to implement this functionality?",
+      "An online learning platform keeps a record of courses visited by a student. When the student clicks the 'Previous Course' button, the platform loads the most recently visited course. Which data structure would be best suited to implement this functionality?",
+      "A financial trading platform maintains a history of stock prices and transactions. When the user clicks the 'Back' button, the platform loads the most recent transaction. Which data structure would be best suited to implement this functionality?",
+      "A university's library management system keeps a record of books borrowed by students. When a librarian clicks the 'Previous Borrowings' button, the system loads the most recent borrowing. Which data structure would be best suited to implement this functionality?",
+      "A bank's online account management system maintains a history of transactions, such as deposits and withdrawals. When the user clicks the 'Previous Transactions' button, the system loads the most recent transaction. Which data structure would be best suited to implement this functionality?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  },
+  {
+    "core_id": 25,
+    "original_stem": "You need to efficiently find a specific record in a large sorted database. Which algorithm would you use?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A hospital's patient management system uses a large sorted database to store medical records. To efficiently find a specific patient's record, which algorithm would be most suitable?",
+      "In a university's education management system, student grades are stored in a large sorted database. To quickly locate a specific student's grade record, which algorithm would be the best choice?",
+      "A finance company's transaction database is sorted by transaction ID. To efficiently retrieve a specific transaction record, which algorithm should be used?",
+      "A hospital's billing system uses a sorted database to store patient invoices. To quickly find a specific patient's invoice, which algorithm would be the most efficient?",
+      "A university's library management system stores book records in a large sorted database. To efficiently locate a specific book's record, which algorithm would be the best option?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 26,
+    "original_stem": "In git, which of the following commands (in sequence) are used when we want to reflect a change of file from the local working directory to the staging area and finally to the repository?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's software development project, which Git commands are used in sequence to reflect a change of a file from the local working directory to the staging area and finally to the repository for version control?",
+      "A university's education platform uses Git for version control. When a developer wants to update a file in the repository, which sequence of Git commands is used to move the change from the local working directory to the staging area and then to the repository?",
+      "A finance company's application development team utilizes Git. To track changes to a financial model file, which Git commands are executed in sequence to transition the file from the local working directory to the staging area and ultimately to the repository?",
+      "In a hospital management system project, which sequence of Git commands is applied to reflect changes made to a file in the local working directory, first to the staging area, and then to the Git repository for collaboration and backup?",
+      "An educational institution's finance department uses a Git-based system for managing budget files. To update a budget file in the repository, which sequence of Git commands is used to move the change from the local working directory to the staging area and finally to the repository?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 27,
+    "original_stem": "In which phase of SDLC, the cost of changes is least?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's IT project to develop a new patient management system, during which phase of the SDLC is it least expensive to make changes to the system's design?",
+      "A finance company is building a new online banking platform, and they want to know at which stage of the SDLC they can make alterations with the least cost implications?",
+      "An educational institution is creating a learning management system, and the project team needs to determine in which phase of the SDLC changes can be made at the lowest cost?",
+      "When developing a new electronic health record system for a hospital, at what phase of the SDLC can changes be implemented with the least financial impact?",
+      "A financial services firm is undergoing a digital transformation and wants to identify the phase in the SDLC of their new trading platform where making changes will have the lowest cost?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 28,
+    "original_stem": "When designing a relational database, what is the primary purpose of defining a \"primary key\"?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "In a hospital's patient management system, what is the main reason for assigning a unique identifier to each patient record, and how does it relate to database design?",
+      "When creating a student information system for a school, what is the primary purpose of defining a unique identifier for each student's record, similar to a 'primary key' in database terminology?",
+      "A financial institution is designing a database to store customer account information. What is the key purpose of assigning a unique account number to each customer, and how does it impact data integrity?",
+      "In an education setting, a database is being developed to track student grades and coursework. What is the main advantage of designating a unique student ID as the 'primary key' in this database, and how does it facilitate data management?",
+      "A hospital's billing department is creating a database to manage patient invoices and payments. What is the primary reason for defining a unique invoice number as the 'primary key' in this database, and how does it ensure data consistency?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 29,
+    "original_stem": "GPUs have 100s of smaller cores that enable it to process a large amount of data in parallel. Which of the following parallel paradigms does it follow ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial institution processes a large volume of transactions simultaneously using GPUs with 100s of smaller cores. Which parallel paradigm does this processing follow?",
+      "In a hospital's medical imaging department, GPUs are used to analyze a vast amount of patient data in parallel. What parallel paradigm is utilized by these GPUs?",
+      "An educational institution uses GPUs to simulate complex scientific models, taking advantage of their ability to process large amounts of data in parallel. Which parallel paradigm does this simulation follow?",
+      "A finance company uses GPUs to run complex risk analysis models on large datasets in parallel. What parallel paradigm is employed by these GPUs?",
+      "In an educational research project, GPUs are used to process large amounts of student performance data in parallel. Which parallel paradigm does this processing follow?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge"
+  },
+  {
+    "core_id": 30,
+    "original_stem": "What is the next number in this sequence of numbers: 21,13,34,47,71,18, ?",
+    "original_answer": "",
+    "variables": {},
+    "scenerio_based_questions": [
+      "A financial analyst is studying a sequence of stock prices: 21, 13, 34, 47, 71, 18, and needs to predict the next number in the sequence to make an informed investment decision. What is the next number?",
+      "In a hospital's patient monitoring system, a sequence of vital sign readings is recorded as follows: 21, 13, 34, 47, 71, 18. What is the next expected reading in this sequence?",
+      "An educational institution is analyzing a sequence of test scores: 21, 13, 34, 47, 71, 18, to identify trends in student performance. What is the next number in this sequence of scores?",
+      "A financial institution is reviewing a sequence of transaction amounts: 21, 13, 34, 47, 71, 18, to detect any anomalies. What is the next expected transaction amount in this sequence?",
+      "In a university's research project, a sequence of experimental data points is collected: 21, 13, 34, 47, 71, 18. To draw meaningful conclusions, what is the next number in this sequence of data points?"
+    ],
+    "difficulty": "medium",
+    "type": "Analysis"
+  }
+]

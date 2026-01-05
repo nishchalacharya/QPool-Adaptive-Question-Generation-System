@@ -3,10 +3,9 @@ import sys
 import json
 import argparse
 from pathlib import Path
-from config import Config
-from distractor_manager import DistractorManager
-from utils import load_json, save_json
-sys.path.append(str(Path(__file__).parent))
+from qpool.config import Config
+from .distractor_manager import DistractorManager
+from .utils import load_json, save_json
 
 
 

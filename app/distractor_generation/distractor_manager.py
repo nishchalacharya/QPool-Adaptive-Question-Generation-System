@@ -3,11 +3,11 @@
 import re
 import logging
 from typing import List, Dict
-from config import Config
-from agents.numeric_agent import NumericAgent
-from agents.llm_agent import LLMAgent
-from agents.hybrid_agent import HybridAgent
-from utils import text_similarity
+from .agents.numeric_agent import NumericAgent
+from .agents.llm_agent import LLMAgent
+from .agents.hybrid_agent import HybridAgent
+from .utils import text_similarity
+from qpool.config import Config
 
 logging.basicConfig(level=logging.INFO)
 

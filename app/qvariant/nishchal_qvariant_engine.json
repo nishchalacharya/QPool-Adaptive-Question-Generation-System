@@ -1,0 +1,44 @@
+{
+  "Linear Regression under outlier data points": {
+    "topic:": "Linear Regression under outlier data points",
+    "questions": [
+      "Your linear regression model is deployed in a production environment where it receives a continuous stream of data points from various sensors, and it's observed that the model's predictions start to drift significantly after a few days of operation, even though the model was thoroughly tested and validated before deployment. Upon investigation, it's found that a small fraction of the incoming data points are outliers that are far beyond the range of values seen during training. What is the primary reason for the model's prediction drift in this scenario?"
+    ]
+  },
+  "Neural Networks under vanishing gradients": {
+    "topic:": "Neural Networks under vanishing gradients",
+    "questions": [
+      "In a deep neural network deployed for image classification, the output layer's accuracy starts to degrade significantly when the input images are slightly rotated, despite the network having been trained on a large dataset that includes various orientations. What is the primary reason for this degradation in a neural network that uses sigmoid activation functions throughout?"
+    ]
+  },
+  "Activation functions under various input distributions": {
+    "topic:": "Activation functions under various input distributions",
+    "questions": [
+      "A deep neural network using ReLU activation functions is deployed in a production environment where the input data distribution has shifted significantly, with a large proportion of inputs now being very close to zero. The model's performance has started to degrade, with a notable increase in dead neurons. What is the primary cause of the increase in dead neurons in this scenario?"
+    ]
+  },
+  "Decision trees under noisy data": {
+    "topic:": "Decision trees under noisy data",
+    "questions": [
+      "A decision tree model is trained on a dataset with 10 features to predict customer churn, but when deployed, it starts to misclassify a significant portion of new customers as churners, despite the training data showing a balanced distribution of churners and non-churners. What is the most likely cause of this misclassification if the only change is that the deployment environment has a much higher rate of missing values for one of the features than the training environment had?"
+    ]
+  },
+  "XGBoost and Random Forests failure conditions": {
+    "topic:": "XGBoost and Random Forests failure conditions",
+    "questions": [
+      "In a production environment, a model serving platform is deployed with both XGBoost and Random Forests to predict user engagement, but it's observed that during periods of high request volume, the XGBoost model consistently returns predictions while the Random Forests model becomes unresponsive, leading to a significant increase in error rates. What is the primary reason for this discrepancy in behavior between the two models under heavy load?"
+    ]
+  },
+  "K-Means clustering with non-spherical clusters": {
+    "topic:": "K-Means clustering with non-spherical clusters",
+    "questions": [
+      "In a production environment, a K-Means clustering model is deployed to group similar customer purchase patterns, but the clusters are known to be non-spherical in shape. After a sudden increase in user traffic, the model starts to produce inconsistent cluster assignments for a subset of customers. What is the primary reason for this inconsistency, given that the model was previously producing stable results?"
+    ]
+  },
+  "Various mutivariate graphs under different data distributions": {
+    "topic:": "Various mutivariate graphs under different data distributions",
+    "questions": [
+      "You are tasked with visualizing a large dataset with multiple variables using a multivariate graph, where the data follows a bimodal distribution. However, when you deploy the graph in a production environment with limited screen real estate, you notice that the graph becomes unreadable due to excessive overplotting. What change would you make to the graph to improve its readability without altering the underlying data distribution?"
+    ]
+  }
+}

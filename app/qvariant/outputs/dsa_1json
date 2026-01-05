@@ -1,0 +1,29 @@
+[
+  {
+    "id": "q_5fe369f7",
+    "topic": "Circular linkedlist over Singly LinkedList",
+    "type": "scenario_mcq",
+    "question": "In a high-performance caching system, a circular linked list is used to store recently accessed items. The system handles a large volume of concurrent requests, and each request may require inserting or deleting nodes from the list. However, under heavy load, the system starts to experience significant delays in handling requests. What is the primary reason for this performance degradation?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The circular linked list's advantage of allowing efficient insertion and deletion at any node is offset by the need to update the 'next' pointer of the last node to point to the newly inserted node, or the 'next' pointer of the node before the deleted node to point to the node after the deleted node, which can lead to contention and delays under high concurrency."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The system's performance degradation is due to the overhead of handling cache misses, which occurs when a requested item is not found in the cache, requiring a slower access to the underlying storage.",
+        "misconception": "Confusing cache misses with the performance impact of concurrent modifications to the circular linked list"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The delays are caused by the time it takes to traverse the circular linked list to find the location for insertion or deletion, which becomes slower as the list grows larger.",
+        "misconception": "Overemphasizing the cost of traversal in a circular linked list, which is actually efficient for insertion and deletion"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The performance issue arises from the caching system's inability to scale horizontally, leading to a bottleneck in the number of requests that can be handled by a single cache instance.",
+        "misconception": "Misattributing the performance issue to scalability limitations rather than the specific challenges of concurrent modifications to the circular linked list"
+      }
+    ]
+  }
+]

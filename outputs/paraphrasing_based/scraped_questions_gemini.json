@@ -1,0 +1,402 @@
+[
+  {
+    "core_id": 1,
+    "original_stem": "A sensor network uses a matrix A to represent signal transformations. If the rank of A is less than the number of sensors, what does this imply?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "In a sensor network where signal transformations are modeled by a matrix A, what is the significance of the matrix's rank being lower than the number of sensors?",
+      "For signal transformations in a sensor network that are represented by a matrix A, what is implied if the rank of A is found to be less than the sensor count?",
+      "What is the practical consequence for a sensor network's data if its transformation matrix, A, has a rank that is less than the number of sensors?",
+      "How does a sensor network with a full-rank transformation matrix A differ from one where the rank of A is less than the number of sensors?",
+      "Suppose a sensor network's signal transformation is defined by matrix A. Explain the consequence for the network if the rank of A is less than the total number of sensors."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "Math",
+    "quality_metrics": {
+      "original": "A sensor network uses a matrix A to represent signal transformations. If the rank of A is less than the number of sensors, what does this imply?",
+      "total_variants": 5,
+      "avg_similarity": 0.902
+    }
+  },
+  {
+    "core_id": 2,
+    "original_stem": "A 3D graphics programmer is calculating the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "In 3D graphics, when calculating diffuse reflection, what is the significance if the light vector's projection onto the surface normal is the zero vector?",
+      "For the calculation of diffuse reflection on a 3D surface, what is implied when the zero vector is the result of projecting the light vector onto the surface normal?",
+      "When programming a 3D lighting model, what physical situation is represented when the projection of the light vector onto the surface normal equals zero?",
+      "Explain the geometric relationship between a light source and a surface in a 3D scene if the projection of the light vector onto the surface's normal vector is zero.",
+      "If the projection of the light vector onto the normal vector is the zero vector during a diffuse reflection calculation, it signifies that the light rays are ______ to the surface."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "Math",
+    "quality_metrics": {
+      "original": "A 3D graphics programmer is calculating the diffuse reflection of light from a surface. This involves projecting the light vector onto the surface normal. If the projection of the light vector onto the normal vector is the zero vector, what does this imply?",
+      "total_variants": 5,
+      "avg_similarity": 0.866
+    }
+  },
+  {
+    "core_id": 3,
+    "original_stem": "Eigenvectors of a matrix represent:",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "What is the significance of a matrix's eigenvectors?",
+      "What concept is represented by the eigenvectors of a matrix?",
+      "In the context of a linear transformation, what do the eigenvectors of a matrix indicate?",
+      "Explain the meaning behind the eigenvectors of a matrix.",
+      "The eigenvectors of a matrix correspond to the directions that remain ______ when the linear transformation is applied."
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge",
+    "concept_tag": "Math",
+    "quality_metrics": {
+      "original": "Eigenvectors of a matrix represent:",
+      "total_variants": 5,
+      "avg_similarity": 0.822
+    }
+  },
+  {
+    "core_id": 4,
+    "original_stem": "A sensor's readings are known to have a linear relationship with the actual values, but with some noise. You have a set of measured data points (xi​,y,​) and want to find the best-fit line y=mx+c to calibrate the sensor. What is the goal of using least squares in this context?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "When calibrating a sensor by fitting a line y=mx+c to a set of noisy data points (xi​,y,​), what is the primary objective of the least squares method?",
+      "For the task of sensor calibration with a linear model y=mx+c and data points (xi​,y,​), what goal is achieved by applying the least squares principle?",
+      "In the context of determining a sensor's calibration line y=mx+c from measurements (xi​,y,​), what purpose does the method of least squares serve?",
+      "When fitting a line y=mx+c to a sensor's data (xi​,y,​), the least squares method seeks to minimize a certain quantity. What is the fundamental goal of this minimization?",
+      "Imagine you are finding the best-fit line y=mx+c for a sensor's noisy measurements (xi​,y,​). Explain the main purpose of employing the least squares technique in this scenario."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "Linear Models",
+    "quality_metrics": {
+      "original": "A sensor's readings are known to have a linear relationship with the actual values, but with some noise. You have a set of measured data points (xi​,y,​) and want to find the best-fit line y=mx+c to calibrate the sensor. What is the goal of using least squares in this context?",
+      "total_variants": 5,
+      "avg_similarity": 0.859
+    }
+  },
+  {
+    "core_id": 5,
+    "original_stem": "During the training of a neural network, you use gradient descent to minimize a loss function. What does this process involve?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "Explain the steps involved when using gradient descent to reduce the loss function during the training phase of a neural network.",
+      "In the context of training a neural network, how is the minimization of a loss function achieved through the process of gradient descent?",
+      "To optimize a neural network, the gradient descent method is used to minimize a loss function. Describe the mechanics of this optimization process.",
+      "Describe the procedure for applying gradient descent to find the minimum of a loss function while training a neural network.",
+      "Imagine you are training a neural network. Walk through the key steps of using gradient descent to lower the value of the loss function."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "ANN",
+    "quality_metrics": {
+      "original": "During the training of a neural network, you use gradient descent to minimize a loss function. What does this process involve?",
+      "total_variants": 5,
+      "avg_similarity": 0.832
+    }
+  },
+  {
+    "core_id": 6,
+    "original_stem": "A rain gauge measures the rainfall rate r(t)= 2*t mm/hour, where t is time in hours. What is the total rainfall (in mm) from t=0 to t=3 hours?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "The rate of rainfall is given by the function r(t)= 2*t mm/hour, where t represents time in hours. Calculate the total amount of rain (in mm) that falls between t=0 and t=3 hours.",
+      "Given that the rainfall rate is measured as r(t)= 2*t mm/hour, where t is time in hours, what is the total rainfall (in mm) that is accumulated from t=0 to t=3 hours?",
+      "A weather station's gauge records a rainfall rate of r(t)= 2*t mm/hour, with t being the time in hours. How much total rain (in mm) was collected during the first 3 hours, from t=0 to t=3?",
+      "The instantaneous rainfall rate is r(t)= 2*t mm/hour, where t is time in hours. In contrast to this rate, what is the total cumulative rainfall (in mm) for the interval from t=0 to t=3 hours?",
+      "Using the rainfall rate function r(t)= 2*t mm/hour, where t is the time in hours, find the total rainfall (in mm) that accumulates between t=0 and t=3 hours."
+    ],
+    "difficulty": "medium",
+    "type": "Application",
+    "concept_tag": "Math",
+    "quality_metrics": {
+      "original": "A rain gauge measures the rainfall rate r(t)= 2*t mm/hour, where t is time in hours. What is the total rainfall (in mm) from t=0 to t=3 hours?",
+      "total_variants": 5,
+      "avg_similarity": 0.87
+    }
+  },
+  {
+    "core_id": 7,
+    "original_stem": "In a certain locality, 6% of men have diabetes and 3% of women have diabetes. The total population is divided in the ratio 3:2 in favour of women. If a person is selected at random from among all those with diabetes, what is the probability that the person is a man?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "A certain community has a population where women outnumber men by a ratio of 3 to 2. In this community, 6% of men and 3% of women have diabetes. If a person is randomly selected from the diabetic group, what is the likelihood they are male?",
+      "In a population composed of women and men in a 3:2 ratio, diabetes is known to affect 6% of the men and 3% of the women. If an individual with diabetes is randomly chosen, what is the probability of that person being a man?",
+      "A health organization is studying a locality where the ratio of women to men is 3:2 and the diabetes rates are 6% for men and 3% for women. For a study focusing only on people with diabetes, what is the probability that a randomly selected participant is a man?",
+      "Given that 6% of men and 3% of women have diabetes in a locality, and the population ratio of women to men is 3:2, what proportion of the diabetic population is male?",
+      "Calculate the probability that a person is a man, given that they have been diagnosed with diabetes. The population statistics show a 3:2 ratio of women to men, with a diabetes prevalence of 6% in men and 3% in women."
+    ],
+    "difficulty": "medium",
+    "type": "Application",
+    "concept_tag": "Probabilities",
+    "quality_metrics": {
+      "original": "In a certain locality, 6% of men have diabetes and 3% of women have diabetes. The total population is divided in the ratio 3:2 in favour of women. If a person is selected at random from among all those with diabetes, what is the probability that the person is a man?",
+      "total_variants": 5,
+      "avg_similarity": 0.887
+    }
+  },
+  {
+    "core_id": 8,
+    "original_stem": "A spam filter uses Bayes' Theorem to classify emails. Given the probability of an email being spam and the filter's accuracy, how does it update its belief about an email being spam after analyzing its content?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "How does a spam filter utilizing Bayes' Theorem modify its probability assessment for an email being spam after it scans the content, considering the initial spam likelihood and the filter's performance accuracy?",
+      "When an email is classified by a Bayesian spam filter, how is the initial probability of it being spam updated based on content analysis, given the filter's known accuracy?",
+      "In a practical email filtering system using Bayes' Theorem, what is the procedure for calculating the revised probability of an email being spam after its contents are inspected, starting from a base probability and the filter's accuracy?",
+      "How does a Bayesian spam filter transition from a prior probability of an email being spam to a posterior probability after analyzing its content, factoring in the filter's known accuracy?",
+      "Describe the process by which a spam filter, governed by Bayes' Theorem, revises its initial belief that an email is spam after it has analyzed the content, taking into account the filter's accuracy."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "Probabilities",
+    "quality_metrics": {
+      "original": "A spam filter uses Bayes' Theorem to classify emails. Given the probability of an email being spam and the filter's accuracy, how does it update its belief about an email being spam after analyzing its content?",
+      "total_variants": 5,
+      "avg_similarity": 0.857
+    }
+  },
+  {
+    "core_id": 9,
+    "original_stem": "A lottery ticket costs $2. There's a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. Let X be the random variable representing your profit. What is the expected profit from buying one ticket?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "For a $2 lottery ticket with a 1% chance to win $100, a 5% chance to win $10, and a 94% chance of winning nothing, what is the anticipated average profit per ticket, where profit is defined by the random variable X?",
+      "The expected profit from a single lottery ticket needs to be calculated, where X is the random variable for profit. The ticket is sold for $2, and the prizes awarded are $100 (1% probability), $10 (5% probability), and $0 (94% probability).",
+      "To assess the value of a $2 lottery ticket, determine its expected profit. The ticket has a 1% chance of winning $100 and a 5% chance of winning $10, with a 94% chance of no prize. The random variable X represents your net profit.",
+      "Calculate the expected profit, represented by the random variable X, from buying one lottery ticket. The ticket costs $2, the probability of winning $100 is 1%, the probability of winning $10 is 5%, and the probability of winning nothing is 94%.",
+      "Imagine a game where you pay $2 for a ticket that offers a 1% chance at a $100 prize and a 5% chance at a $10 prize (94% chance of no prize). If the random variable X represents the profit, what is the expected outcome of buying one ticket?"
+    ],
+    "difficulty": "medium",
+    "type": "Application",
+    "concept_tag": "Probabilities",
+    "quality_metrics": {
+      "original": "A lottery ticket costs $2. There's a 1% chance of winning $100, a 5% chance of winning $10, and a 94% chance of winning nothing. Let X be the random variable representing your profit. What is the expected profit from buying one ticket?",
+      "total_variants": 5,
+      "avg_similarity": 0.887
+    }
+  },
+  {
+    "core_id": 10,
+    "original_stem": "What’s the Standard deviation for the following sample data 2,4,6,8,10 and 12",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "Calculate the standard deviation for the sample dataset consisting of 2, 4, 6, 8, 10, and 12.",
+      "For the sample data set 2, 4, 6, 8, 10, and 12, what value is obtained for the standard deviation?",
+      "Given a sample of measurements recorded as 2, 4, 6, 8, 10, and 12, determine the standard deviation to understand its variability.",
+      "Find the standard deviation of the provided sample numbers: 2, 4, 6, 8, 10, and 12.",
+      "The standard deviation for the sample data points 2, 4, 6, 8, 10, and 12 is ______."
+    ],
+    "difficulty": "medium",
+    "type": "Application",
+    "concept_tag": "Statistics",
+    "quality_metrics": {
+      "original": "What’s the Standard deviation for the following sample data 2,4,6,8,10 and 12",
+      "total_variants": 5,
+      "avg_similarity": 0.892
+    }
+  },
+  {
+    "core_id": 11,
+    "original_stem": "A manufacturing process produces items with varying dimensions. The Central Limit Theorem is used to analyze the distribution of sample means. Why is this useful?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "What is the practical value of applying the Central Limit Theorem to the distribution of sample means when a manufacturing process yields items with variable dimensions?",
+      "For manufactured items with varying dimensions, the distribution of sample means is analyzed using the Central Limit Theorem. What is the primary advantage of this statistical method?",
+      "In a quality control context where manufactured items have inconsistent dimensions, how does using the Central Limit Theorem to study sample means provide a benefit?",
+      "Considering a production line where item dimensions fluctuate, why is the Central Limit Theorem a valuable tool for understanding the distribution of sample means?",
+      "Explain the utility of the Central Limit Theorem when it is applied to the distribution of sample means for manufactured products with dimensional variations."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "Statistics",
+    "quality_metrics": {
+      "original": "A manufacturing process produces items with varying dimensions. The Central Limit Theorem is used to analyze the distribution of sample means. Why is this useful?",
+      "total_variants": 5,
+      "avg_similarity": 0.843
+    }
+  },
+  {
+    "core_id": 12,
+    "original_stem": "If X and Y are uncorrelated variable then this implies:",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "What can be concluded when the variables {X} and {Y} are uncorrelated?",
+      "What is implied by the fact that variables {X} and {Y} are uncorrelated?",
+      "In a dataset where variables {X} and {Y} are uncorrelated, what does this information tell us about their relationship?",
+      "Compared to a situation where variables are correlated, what is the main consequence if {X} and {Y} are uncorrelated?",
+      "The statement that variables {X} and {Y} are uncorrelated means that ______."
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge",
+    "concept_tag": "Statistics",
+    "quality_metrics": {
+      "original": "If X and Y are uncorrelated variable then this implies:",
+      "total_variants": 5,
+      "avg_similarity": 0.841
+    }
+  },
+  {
+    "core_id": 13,
+    "original_stem": "A software company is running an A/B test to compare two versions of their homepage: Version A (current design) and Version B (new design). After conducting the test with a sample of users, they calculate a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "A tech firm conducted an A/B experiment to evaluate two homepage designs: the existing Version A and the new Version B. The experiment yielded a p-value of 0.02. How should this p-value be interpreted in the context of the test's outcome?",
+      "An A/B test was conducted by a software company to compare their current homepage (Version A) with a new design (Version B). A p-value of 0.02 was calculated from the user data. Based on this p-value, what can be concluded about the test results?",
+      "A software company tested a new homepage design (Version B) against their current one (Version A) and got a p-value of 0.02. In practical terms, what does this p-value suggest about the performance difference between the two versions?",
+      "In comparing a current homepage (Version A) to a new design (Version B), a software company's A/B test produced a p-value of 0.02. What does this value signify about the difference observed between the two versions?",
+      "Consider a scenario where a software company's A/B test between two homepage versions (A and B) results in a p-value of 0.02. Explain the meaning of this p-value regarding the difference between the current and new designs."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "Statistics",
+    "quality_metrics": {
+      "original": "A software company is running an A/B test to compare two versions of their homepage: Version A (current design) and Version B (new design). After conducting the test with a sample of users, they calculate a p-value of 0.02. What does this p-value indicate about the results of the A/B test?",
+      "total_variants": 5,
+      "avg_similarity": 0.862
+    }
+  },
+  {
+    "core_id": 14,
+    "original_stem": "Which of the following are keywords in python ?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "From the options provided, identify the reserved words in the Python language.",
+      "Which of the following terms are designated as keywords by the Python interpreter?",
+      "When programming in Python, which of the words listed below cannot be used as variable names because they are keywords?",
+      "Select the terms from the following list that are considered keywords in Python, as opposed to regular identifiers.",
+      "Examine the list and choose all the words that are official Python keywords."
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge",
+    "concept_tag": "Other",
+    "quality_metrics": {
+      "original": "Which of the following are keywords in python ?",
+      "total_variants": 5,
+      "avg_similarity": 0.747
+    }
+  },
+  {
+    "core_id": 15,
+    "original_stem": "Suppose d = {“Ben”:40, “Ten”:45}. To obtain the number of entries in the dictionary, which command do we use?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "Given the dictionary d = {“Ben”:40, “Ten”:45}, what command returns the total number of key-value pairs?",
+      "For the dictionary d = {“Ben”:40, “Ten”:45}, the number of entries can be obtained by using which command?",
+      "If you have a dictionary d = {“Ben”:40, “Ten”:45} and need to know its size, what command should be used?",
+      "With the dictionary d = {“Ben”:40, “Ten”:45}, identify the correct command to count the number of items it contains.",
+      "To get the total number of entries for the dictionary d = {“Ben”:40, “Ten”:45}, you would use the command ______."
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge",
+    "concept_tag": "Other",
+    "quality_metrics": {
+      "original": "Suppose d = {“Ben”:40, “Ten”:45}. To obtain the number of entries in the dictionary, which command do we use?",
+      "total_variants": 5,
+      "avg_similarity": 0.853
+    }
+  },
+  {
+    "core_id": 16,
+    "original_stem": "You are designing a system with different types of sensors. Using Object-Oriented Programming (OOP) principles, how would you best represent these sensors?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "When constructing a system that utilizes several kinds of sensors, what is the ideal method for modeling them based on Object-Oriented Programming (OOP) concepts?",
+      "For a system being designed with a variety of sensor types, how should these sensors be represented using the principles of Object-Oriented Programming (OOP)?",
+      "To build a flexible and maintainable system that integrates multiple sensor types, what Object-Oriented Programming (OOP) structure would you implement to represent them?",
+      "Considering a system that must accommodate various sensors, what would be a superior Object-Oriented Programming (OOP) design for their representation compared to a non-hierarchical approach?",
+      "Describe the Object-Oriented Programming (OOP) design you would use to effectively model a collection of different sensor types for a new system."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "Other",
+    "quality_metrics": {
+      "original": "You are designing a system with different types of sensors. Using Object-Oriented Programming (OOP) principles, how would you best represent these sensors?",
+      "total_variants": 5,
+      "avg_similarity": 0.881
+    }
+  },
+  {
+    "core_id": 17,
+    "original_stem": "You want to extract all email addresses from a webpage's HTML content. What Python module is most suitable for this task?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "For the task of extracting every email address from a webpage's HTML source, which Python module is the most appropriate to use?",
+      "What Python module is considered most suitable when all email addresses need to be extracted from a webpage's HTML content?",
+      "If you need to build a Python tool to scrape all email addresses from a webpage's HTML, which library would be the best choice?",
+      "When comparing Python libraries for parsing HTML, which one stands out as the most effective for finding and extracting email addresses?",
+      "Imagine you have the complete HTML of a webpage. What is the recommended Python module for collecting all the email addresses it contains?"
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge",
+    "concept_tag": "Natural Language Processing",
+    "quality_metrics": {
+      "original": "You want to extract all email addresses from a webpage's HTML content. What Python module is most suitable for this task?",
+      "total_variants": 5,
+      "avg_similarity": 0.876
+    }
+  },
+  {
+    "core_id": 18,
+    "original_stem": "If Z is a NumPy array, What does the following code do? Z[(4 < Z) & (Z < 8)] *= -1",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "For a given NumPy array `Z`, explain the purpose of the code snippet: `Z[(4 < Z) & (Z < 8)] *= -1`.",
+      "What transformation is applied to the elements of the NumPy array `Z` by the statement `Z[(4 < Z) & (Z < 8)] *= -1`?",
+      "Describe the outcome on the NumPy array `Z` after executing the command `Z[(4 < Z) & (Z < 8)] *= -1`.",
+      "How do the values in the NumPy array `Z` that are between 4 and 8 change compared to those outside this range after running `Z[(4 < Z) & (Z < 8)] *= -1`?",
+      "Explain, step-by-step, how the NumPy expression `Z[(4 < Z) & (Z < 8)] *= -1` modifies the array `Z`."
+    ],
+    "difficulty": "medium",
+    "type": "Analysis",
+    "concept_tag": "Math",
+    "quality_metrics": {
+      "original": "If Z is a NumPy array, What does the following code do? Z[(4 < Z) & (Z < 8)] *= -1",
+      "total_variants": 5,
+      "avg_similarity": 0.909
+    }
+  },
+  {
+    "core_id": 19,
+    "original_stem": "You have a large dataset in a CSV file and need to calculate the average sales per product category. Which Pandas function would you use?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "To determine the mean sales for each product category from a large CSV dataset, what is the appropriate Pandas function to employ?",
+      "For a large dataset loaded from a CSV file, how are average sales per product category calculated using a function in the Pandas library?",
+      "You are tasked with analyzing a large CSV of sales data. Which Pandas function would you implement to group the data by product category and find the average sales?",
+      "When calculating aggregate statistics like the average sales per product category in a large dataset, what is the primary Pandas function you should consider using?",
+      "To compute the average sales for each product category from a large CSV, identify the specific Pandas function that performs this group-and-aggregate operation."
+    ],
+    "difficulty": "medium",
+    "type": "Application",
+    "concept_tag": "Other",
+    "quality_metrics": {
+      "original": "You have a large dataset in a CSV file and need to calculate the average sales per product category. Which Pandas function would you use?",
+      "total_variants": 5,
+      "avg_similarity": 0.895
+    }
+  },
+  {
+    "core_id": 20,
+    "original_stem": "What command implies that we are making two figures side-by-side ?",
+    "original_answer": "",
+    "paraphrased_versions": [
+      "What is the command for creating a side-by-side arrangement of two figures?",
+      "The side-by-side placement of two figures is achieved using what command?",
+      "To display two figures horizontally next to each other, which command should be used?",
+      "Suppose you want to compare two plots visually; what command would you use to place them side-by-side?",
+      "The ______ command is used when you need to position two figures adjacent to one another."
+    ],
+    "difficulty": "medium",
+    "type": "Knowledge",
+    "concept_tag": "Other",
+    "quality_metrics": {
+      "original": "What command implies that we are making two figures side-by-side ?",
+      "total_variants": 5,
+      "avg_similarity": 0.76
+    }
+  }
+]

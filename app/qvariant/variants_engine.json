@@ -1,0 +1,32 @@
+{
+  "ETL Pipeline under delayed upstream data": {
+    "topic:": "ETL Pipeline under delayed upstream data",
+    "questions": [
+      "Your company's ETL pipeline is designed to process log data from various sources, with a daily batch job that runs at midnight to aggregate and load the data into a data warehouse for analysis. However, due to a recent surge in user activity, the upstream log collection system has been experiencing intermittent delays, resulting in some days' worth of data arriving up to 12 hours late. Describe how these delays would impact the downstream analytics and what adjustments you would make to the ETL pipeline to mitigate the effects of these delays, ensuring that the data warehouse remains as up-to-date and accurate as possible."
+    ]
+  },
+  "Realtime recommendation system under cold-start users": {
+    "topic:": "Realtime recommendation system under cold-start users",
+    "questions": [
+      "A new realtime recommendation system is deployed for cold-start users on a popular e-commerce platform, utilizing a hybrid approach combining content-based filtering and collaborative filtering. Initially, the system performs well, but after a sudden 5x increase in new user sign-ups due to a successful marketing campaign, the system starts to exhibit a strange behavior: the recommended products for these new users become increasingly generic and less personalized over time, despite the system having access to their initial profile information and early interaction data. Explain the possible reasons behind this degradation in recommendation quality and how you would investigate and address this issue."
+    ]
+  },
+  "Distributed queue under uneven producer load": {
+    "topic:": "Distributed queue under uneven producer load",
+    "questions": [
+      "A distributed queue system is handling a high volume of messages from multiple producers, with one producer generating messages at a rate 10 times faster than the others. The system is designed to process messages in the order they are received, but recently, the development team has noticed that messages from the slower producers are being processed with increasing latency, while messages from the fastest producer are being processed quickly. Describe the likely cause of this behavior and how it could be mitigated, considering the system's current configuration and the uneven producer load."
+    ]
+  },
+  "Graph database under high fan-out queries": {
+    "topic:": "Graph database under high fan-out queries",
+    "questions": [
+      "A social media company is using a graph database to store user relationships and interests, with an average of 100 friends per user and 50 interests per user. Recently, they introduced a new feature that allows users to view all their friends' interests, which has led to a significant increase in queries with high fan-out, resulting in a 5x increase in latency for these queries. However, the latency increase only occurs when the query involves users with more than 500 friends, and the database is still able to handle the increased load in terms of throughput. What could be the primary cause of this latency increase, and how would you investigate and address this issue without significantly altering the database schema or architecture?"
+    ]
+  },
+  "ML feature store under schema evolution": {
+    "topic:": "ML feature store under schema evolution",
+    "questions": [
+      "A company is using a machine learning (ML) feature store to serve features for a recommendation model in a high-traffic e-commerce platform. The feature store is designed to handle schema evolution, allowing new features to be added and existing ones to be modified without downtime. However, after a recent deployment that added several new features, the model's performance began to degrade, with a notable increase in latency and a slight decrease in prediction accuracy. The engineering team noticed that the feature store is experiencing intermittent failures when trying to retrieve features for a small subset of users, resulting in a \"features not found\" error. The team also observed that the affected users all have a common characteristic: they are relatively new to the platform and have limited interaction history. How would you explain the observed behavior and what potential issues with the ML feature store under schema evolution could be contributing to this problem?"
+    ]
+  }
+}

@@ -3,9 +3,9 @@
 import json
 import re
 from typing import List, Dict
-from config import Config
+from qpool.config import Config
 import logging 
-from utils import text_similarity
+from ..utils import text_similarity
 logging.basicConfig(level=logging.INFO)
 
 class LLMAgent:
