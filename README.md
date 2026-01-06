@@ -106,6 +106,8 @@ qpool/
 │   │   └── __init__.py
 │   └── __init__.py
 ├── main.py                              # FastAPI app entry point
+├── config.py                            # configuration for distractor generator
+├── requirements.txt                     # packages with their versions   
 └── README.md                     # This file
 ```
 
@@ -125,7 +127,53 @@ qpool/
 - Tone control: neutral, formal, casual
 - Complexity levels: beginner, intermediate, advanced
 
-### 3. Question Metadata
+### 3 .AI Powered Scenerio Adder
+- Generate questions adding scenerio to core question without changing their concepts and answers.
+- Uses Groq llama-70b-versatile model
+- Controls scenerio in various sectors like education,health,finance which can be passed to model as a paramters.
+
+
+### 4 . Agent Based Distractor Generator
+The system follows a multi-agent, intelligent classification approach with validation. Here's the flow
+Core Steps:
+
+Answer Classification → Categorize the correct answer as:
+
+Pure Numeric (integers, floats, fractions, π)
+Numeric-like (values with units/words: "78%", "Approximately 68")
+Textual (conceptual, theoretical, coding answers)
+Agent Selection & Generation → Based on answer type and question type.
+
+The agents made for it are as:
+- NumericAgent: Handles pure numeric answers using mathematical error patterns (off-by-one, arithmetic mistakes, fraction errors)
+- LLMAgent: Uses Groq API to generate misconception-based distractors for textual/complex answers
+- HybridAgent: Database-first fallback approach — tries misconceptions DB first, then LLM if needed
+
+Key Features:
+Key Features:
+- Smart fallback chain: Database → LLM → Numeric patterns
+- Misconceptions-driven: Distractors represent real student mistakes, not random wrong answers
+- Type-aware: Different strategies for math vs. conceptual questions
+
+### 5. Qvariant for unfamiliar context
+It's a system that creates scenario-based, hard-thinking questions — not simple factual questions.
+Core Steps:
+- Take a Topic → Input: "topics/Learning Objectives"
+
+Generate the Question → AI creates ONE realistic but tricky scenario:
+
+Describes a real system with a hidden problem
+Appears simple on surface
+Requires deep reasoning to solve
+NOT just asking "what is X?" or "define Y?"
+Create Multiple Choice Answers → AI generates:
+1 Correct Answer = True explanation of the hidden bottleneck
+3 Wrong Answers = Common misconceptions students would have
+All 4 sound equally confident & plausible
+
+
+
+### 5. Question Metadata
 Each question includes:
 - `core_id`: Unique identifier
 - `stem`: Question text
@@ -133,7 +181,7 @@ Each question includes:
 - `type`: Question type (mathematical, conceptual, theoretical)
 - `difficulty`: Level (easy, medium, hard)
 - `concept_tag`: Educational concept category
-- `variables`: Parameter ranges for generation
+- `variables`: Parameter ranges for  template based question generation
 
 ## Installation
 
@@ -145,6 +193,7 @@ Each question includes:
 
 1. **Clone the repository:**
    ```bash
+   git clone <repo>
    cd qpool
    ```
 
@@ -171,7 +220,7 @@ Each question includes:
    uvicorn main:app --reload
    ```
 4. **Configure  streamlit :**
-changed path to demo inside qpool
+change path to demo inside qpool and then run
  ```bash
   streamlit run  app.py
    ```
@@ -196,7 +245,7 @@ changed path to demo inside qpool
 }
 ```
 
-### Output (generated_questions.json)
+### Output 
 
 ```json
 {
@@ -210,7 +259,7 @@ changed path to demo inside qpool
 }
 ```
 
-### Paraphrased Output (final_questions_gemini.json)
+### Paraphrased Output 
 
 ```json
 {
@@ -220,6 +269,7 @@ changed path to demo inside qpool
     "Determine the derivative of the function f(x) = 2x² + 4.",
     "What is the derivative with respect to x for f(x) = 2x² + 4?",
     "Calculate d/dx of f(x) = 2x² + 4."
+    
   ],
   "difficulty": "easy",
   "concept_tag": "derivatives",
@@ -229,6 +279,96 @@ changed path to demo inside qpool
   }
 }
 ```
+
+### Scenerio output
+```json
+{
+  "core_id": "DSA001",
+  "original_stem": "What is the time complexity of the binary search algorithm in a sorted dataset?",
+  "scenerio_versions": [
+        "A hospital stores patient records in a sorted database by patient ID. To quickly locate a specific patient’s record, which algorithm should be used, and what is its time complexity?",
+        "A digital library organizes books by ISBN in ascending order. To find a specific book efficiently, which algorithm would be most suitable, and what is its time complexity?",
+        "An online store maintains a sorted list of product SKUs. To check if a product is in stock, which algorithm should be applied, and what is its time complexity?",
+        "A space research center keeps a sorted list of star coordinates. To locate a specific star, which algorithm is optimal, and what is its time complexity?"
+    
+  ],
+  "difficulty": "easy",
+  "concept_tag": "Binary_Search/DSA",
+  "quality_metrics": {
+    "average_similarity": 0.85,
+    
+  }
+}
+```
+
+### Distractor Generator Output:
+```json
+{
+      "core_id": "DSA020",
+      "stem": "What is the worst-case time complexity of binary search?",
+      "answer": "O(log n)",
+      "type": "theoretical",
+      "difficulty": "easy",
+      "concept_tag": "searching_algorithms",
+      "distractors": [
+        {
+          "text": "O(1)",
+          "type": "theoretical",
+          "source": "llm",
+          "rationale": "incorrectly assuming that binary search can always find the target in constant time, regardless of the size of the input",
+          "_sim": 0.5
+        },
+        {
+          "text": "O(n^2)",
+          "type": "theoretical",
+          "source": "llm",
+          "rationale": "mistaking binary search for an algorithm with quadratic time complexity, such as bubble sort",
+          "_sim": 0.5714285714285714
+        },
+        {
+          "text": "O(n)",
+          "type": "theoretical",
+          "source": "llm",
+          "rationale": "confusing binary search with linear search, which has a time complexity of O(n)",
+          "_sim": 0.6666666666666666
+        }
+      ]
+    }
+
+```
+
+### Qvariant for Unfamiliar context  Output:
+```json
+  {
+    "id": "q_98e8485e",
+    "topic": "Linear Regression under outlier data points",
+    "type": "scenario_mcq",
+    "question": "A data scientist is building a linear regression model to predict house prices based on their size. The dataset contains 1000 samples, but upon closer inspection, it's noticed that 10 of the data points have house prices that are significantly higher than the rest, likely due to being located in a highly exclusive neighborhood. When the model is trained on the entire dataset, the coefficient of determination (R-squared) is 0.6. However, when the 10 outlier data points are removed, the R-squared increases to 0.8. What is the most likely reason for this improvement in model fit?",
+    "correct_answer": {
+      "id": "opt_correct",
+      "text": "The presence of the outlier data points was causing the model to overfit to these extreme values, resulting in a poorer fit to the rest of the data. By removing the outliers, the model is able to focus on the underlying pattern in the majority of the data, leading to an improvement in the R-squared value."
+    },
+    "distractors": [
+      {
+        "id": "opt_d1",
+        "text": "The removal of the outlier data points reduced the overall variance in the dataset, allowing the model to capture more of the signal and resulting in a higher R-squared value.",
+        "misconception": "Confusing the concept of variance with the concept of model fit"
+      },
+      {
+        "id": "opt_d2",
+        "text": "The model was originally suffering from underfitting due to the limited number of data points, but the removal of the outliers allowed the model to capture more complex patterns in the data, leading to an improvement in the R-squared value.",
+        "misconception": "Misunderstanding the relationship between model complexity and the number of data points"
+      },
+      {
+        "id": "opt_d3",
+        "text": "The outlier data points were causing the model to have a biased estimate of the regression coefficients, but the removal of these points allowed the model to converge to the true population parameters, resulting in a higher R-squared value.",
+        "misconception": "Confusing the concept of bias in model estimates with the concept of model fit"
+      }
+    ]
+  }
+```
+
+
 
 ## Key Modules
 

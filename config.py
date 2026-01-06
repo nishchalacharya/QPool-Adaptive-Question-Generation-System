@@ -25,8 +25,8 @@ class Config:
     
     # Distractor settings
     MAX_DISTRACTORS_PER_QUESTION =4
-    MIN_SIMILARITY = 0.1
-    MAX_SIMILARITY = 0.85
+    MIN_SIMILARITY = 0.05
+    MAX_SIMILARITY = 0.9
     
     # File paths
     MISCONCEPTIONS_DB_PATH = "distractor_db.json"
