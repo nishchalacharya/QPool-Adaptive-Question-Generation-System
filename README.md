@@ -19,7 +19,7 @@ QPool is an automated system for generating and paraphrasing educational questio
 - **Metadata-Rich Output** – Difficulty, concept tags, source tracking, quality metrics
 - **FastAPI Backend** – Ready for integration into web apps or automation pipelines
 
-## Fixed  Pipeline (Current Flow)
+## Pipeline (Current Flow)
 
 The generation pipeline now follows a clean, user-controlled 
 **3-step process**:
@@ -160,7 +160,7 @@ Key Features:
 - Smart fallback chain: Database → LLM → Numeric patterns
 - Misconceptions-driven: Distractors represent real student mistakes, not random wrong answers
 - Type-aware: Different strategies for math vs. conceptual questions
-- Evaluation: Uses Sequence Matcher to check similar misconceptions distractors and Validate if generated distractors is true answer.
+- Evaluation: Uses Sequence Matcher to check similar misconceptions distractors.Also Validate if generated distractors is true answer.
 
 ### 5. Qvariant for unfamiliar context
 It's a system that creates scenario-based, hard-thinking questions — not simple factual questions.
@@ -424,7 +424,7 @@ change path to demo inside qpool and then run
 
 ### Groq API
 - Get API key from [Groq Console](https://console.groq.com)
-- Models:  `llama-3.1-70b-versatile`
+- Models:  `llama-3.3-70b-versatile`
 
 ## Performance Notes
 
