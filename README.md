@@ -19,7 +19,7 @@ QPool is an automated system for generating and paraphrasing educational questio
 - **Metadata-Rich Output** – Difficulty, concept tags, source tracking, quality metrics
 - **FastAPI Backend** – Ready for integration into web apps or automation pipelines
 
-## Fixed & Improved Pipeline (Current Flow)
+## Fixed  Pipeline (Current Flow)
 
 The generation pipeline now follows a clean, user-controlled 
 **3-step process**:
@@ -83,8 +83,8 @@ qpool/
 │   │   └── __init__.py
 │   ├── paraphrasing/
 │   │   ├── paraphrase_manager.py    # Orchestrates paraphrasing (batches, retries)
-│   │   ├── paraphrasing_engine.py   # Direct calls to Gemini & Groq
-│   │   ├── paraphrase_utils.py      # Prompt building, parsing, cleaning
+│   │   ├── paraphrasing_engine.py   # Direct calls to Gemini & Groq(recommended gemini 2.5pro model)
+│   │   ├── paraphrase_utils.py      # parsing, cleaning prompt and checking paraphrased semantic meaning with base to validate 
 │   │   └── __init__.py
 │   ├── scenario_generation/
 │   │   ├── scenario_manager.py      # Main orchestrator for real-world scenarios
@@ -92,6 +92,7 @@ qpool/
 │   │   └── __init__.py
 │   ├── distractor_generation/
 │   │   ├── distractor_manager.py    # Main orchestrator for distractors
+        ├── utils.py    # Evaluation fxns like Sequence Matcher,correct answer to validate distractors
 │   │   ├── agents/
 │   │   │   ├── __init__.py
 │   │   │   ├── hybrid_agent.py      # Checks DB for misconceptions → fallback to LLM
@@ -100,15 +101,19 @@ qpool/
 │   │   └── __init__.py
 │   ├── qvariant/
 │   │   ├── qvariant_manager.py      # Orchestrator for question variants
-│   │   ├── qvariant_engine.py       # For subjective/non-MCQ variants (Gemini/Groq)
+│   │   ├── qvariant_engine.py       # For subjective/non-MCQ variants (Groq)
 │   │   ├── q_variant_mcq_engine.py  # For MCQ variants + correct/incorrect options
+        ├── qvariant_streamlit.py    # streamlit file for its demo
 │   │   ├── utils.py                 # Shared utilities for qvariant module
 │   │   └── __init__.py
 │   └── __init__.py
 ├── main.py                              # FastAPI app entry point
-├── config.py                            # configuration for distractor generator
+├── config.py                            # configuration for distractor generator 
+├── demo/
+│   └── app.py                           # streamlit file 
 ├── requirements.txt                     # packages with their versions   
 └── README.md                     # This file
+
 ```
 
 ## Features
@@ -126,6 +131,7 @@ qpool/
   - **Groq**: Fast inference alternative
 - Tone control: neutral, formal, casual
 - Complexity levels: beginner, intermediate, advanced
+- Evaluation used: Sentence Transformer to capture semantic meaning between paraphrased versions and real one and filter wrong ones.
 
 ### 3 .AI Powered Scenerio Adder
 - Generate questions adding scenerio to core question without changing their concepts and answers.
@@ -154,6 +160,7 @@ Key Features:
 - Smart fallback chain: Database → LLM → Numeric patterns
 - Misconceptions-driven: Distractors represent real student mistakes, not random wrong answers
 - Type-aware: Different strategies for math vs. conceptual questions
+- Evaluation: Uses Sequence Matcher to check similar misconceptions distractors and Validate if generated distractors is true answer.
 
 ### 5. Qvariant for unfamiliar context
 It's a system that creates scenario-based, hard-thinking questions — not simple factual questions.
@@ -413,11 +420,11 @@ change path to demo inside qpool and then run
 
 ### Gemini API
 - Get API key from [Google AI Studio](https://makersuite.google.com/app/apikey)
-- Models: `gemini-pro`, `gemini-2.5-pro`
+- Models:  `gemini-2.5-pro`
 
 ### Groq API
 - Get API key from [Groq Console](https://console.groq.com)
-- Models: `mixtral-8x7b-32768`, `llama-2-70b-chat`
+- Models:  `llama-3.1-70b-versatile`
 
 ## Performance Notes
 
